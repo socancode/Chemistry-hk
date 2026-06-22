@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSE Chemistry Question Renderer</title>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        .question-card {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #eef0f2;
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            border-bottom: 1px solid #e8edf0;
+            padding-bottom: 12px;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+        }
+        .question-meta {
+            color: #1f6feb;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        .question-meta-secondary {
+            color: #555;
+            font-size: 0.9rem;
+        }
+        .question-id {
+            display: none;
+        }
+        .question-text img {
+            display: block;
+            max-width: 50% !important;
+            width: auto !important;
+            height: auto !important;
+            margin: 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            background: #fff;
+        }
+        /* Ensure images inside HTML tables or inline styles are constrained */
+        .question-text table img,
+        .question-text img[style] {
+            max-width: 50% !important;
+            width: auto !important;
+            height: auto !important;
+        }
+        /* Custom inline image row/grid for DSE layout fine-tuning */
+        .question-text .image-row,
+        .question-text .image-grid {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+        .question-text .image-row {
+            justify-content: space-between;
+        }
+        .question-text .image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .question-text table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+        }
+        .question-text table th,
+        .question-text table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .question-text table caption,
+        .question-text table th {
+            text-align: center;
+        }
+        .question-text .image-box,
+        .option-text .image-box {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .question-text .image-box img,
+        .option-text .image-box img {
+            max-width: 100% !important;
+            width: auto !important;
+            height: 180px !important;
+            object-fit: contain;
+            margin: 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            background: #fff;
+        }
+        .question-text .image-caption,
+        .option-text .image-caption {
+            margin-top: 8px;
+            font-size: 0.95rem;
+            color: #444;
+        }
+        .options-container {
+            margin-top: 15px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+        /* Style for grid alignment when options contain images */
+        .options-grid-layout {
+            grid-template-columns: 1fr 1fr;
+        }
+        .option-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            background: #fafafa;
+        }
+        .option-label {
+            font-weight: bold;
+            margin-right: 15px;
+            min-width: 20px;
+        }
+        .option-text {
+            flex-grow: 1;
+        }
+        .option-text img {
+            display: block;
+            max-width: 100% !important;
+            height: auto !important;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Chemistry : Public Exam Past Paper (HK)</h1>
+    <div id="questions-container"></div>
+
+    <script>
+        const container = document.getElementById('questions-container');
+
+        function renderQuestions(questionsData) {
+            questionsData.forEach(q => {
+                const card = document.createElement('div');
+                card.className = 'question-card';
+
+                const header = document.createElement('div');
+                header.className = 'question-header';
+
+                const topicBlock = document.createElement('div');
+                topicBlock.className = 'question-meta';
+                const topicText = q.topic || 'No topic';
+                const subtopicText = q.sub_topic || q.subtopic || '';
+                topicBlock.innerText = subtopicText ? `${topicText}: ${subtopicText}` : topicText;
+
+                const detailBlock = document.createElement('div');
+                detailBlock.className = 'question-meta';
+                const examText = q.exam || 'Exam';
+                const yearText = q.year || '';
+                const questionNoText = q.question_no ? `#${q.question_no}` : '';
+                detailBlock.innerText = `${examText} ${yearText}${questionNoText}`.trim();
+
+                header.appendChild(topicBlock);
+                header.appendChild(detailBlock);
+                card.appendChild(header);
+
+                const textDiv = document.createElement('div');
+                textDiv.className = 'question-text';
+                textDiv.innerHTML = marked.parse(q.question_text);
+                card.appendChild(textDiv);
+
+                const optionsDiv = document.createElement('div');
+                optionsDiv.className = 'options-container';
+
+                if (Object.values(q.options).some(val => val.includes('!['))) {
+                    optionsDiv.classList.add('options-grid-layout');
+                }
+
+                for (const [key, value] of Object.entries(q.options)) {
+                    const optItem = document.createElement('div');
+                    optItem.className = 'option-item';
+
+                    const optLabel = document.createElement('span');
+                    optLabel.className = 'option-label';
+                    optLabel.innerText = `${key}.`;
+
+                    const optText = document.createElement('span');
+                    optText.className = 'option-text';
+                    optText.innerHTML = marked.parseInline(value);
+
+                    optItem.appendChild(optLabel);
+                    optItem.appendChild(optText);
+                    optionsDiv.appendChild(optItem);
+                }
+
+                card.appendChild(optionsDiv);
+                container.appendChild(card);
+            });
+        }
+
+        async function loadQuestions() {
+            try {
+                const response = await fetch('questions.json');
+                if (!response.ok) {
+                    throw new Error(`Failed to load questions.json: ${response.status} ${response.statusText}`);
+                }
+                const questionsData = await response.json();
+                renderQuestions(questionsData);
+            } catch (error) {
+                container.innerHTML = `<div style="color: red; font-weight: bold;">Error loading questions: ${error.message}</div>`;
+                console.error(error);
+            }
+        }
+
+        async function loadQuestions() {
+            try {
+                const response = await fetch('questions.json');
+                if (!response.ok) {
+                    throw new Error(`Failed to load questions.json: ${response.status} ${response.statusText}`);
+                }
+                const questionsData = await response.json();
+                renderQuestions(questionsData);
+
+                if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+                    await window.MathJax.typesetPromise([container]);
+                }
+            } catch (error) {
+                container.innerHTML = `<div style="color: red; font-weight: bold;">Error loading questions: ${error.message}</div>`;
+                console.error(error);
+            }
+        }
+
+        loadQuestions();
+    </script>
+</body>
+</html>

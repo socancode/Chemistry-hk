@@ -1,0 +1,2770 @@
+[
+  {
+    "question_id": "CE90_07",
+    "exam": "CE",
+    "year": "1990",
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The reaction between lead(II) nitrate solution and sodium hydrogencarbonate solution can be represented by the equation below:\n\n Pb<sup>2+</sup>(aq) + 2HCO<sub>3</sub><sup>-</sup>(aq) → PbCO<sub>3</sub>(<b>x</b>) + H<sub>2</sub>O(<b>y</b>) + CO<sub>2</sub>(<b>z</b>)\n\nIf the lead(II) nitrate solution is in excess, which of the following represents the state of each substance in the above equation?",
+    "options": {
+      "A": "<b>x</b>: aq, <b>y</b>: aq, <b>z</b>: aq",
+      "B": "<b>x</b>: aq, <b>y</b>: l, <b>z</b>: g",
+      "C": "<b>x</b>: s, <b>y</b>: aq, <b>z</b>: g",
+      "D": "<b>x</b>: s, <b>y</b>: l, <b>z</b>: g"
+    }
+  },
+  {
+    "question_id": "CE90_09",
+    "exam": "CE",
+    "year": "1990",
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The molecular formula of a gas is X<sub>3</sub>. If the Avogadro's Number is L mol<sup>-1</sup>, how many molecules are there in 96g of X<sub>3</sub>\n\n(Relative atomic mass of X = 16.0)",
+    "options": {
+      "A": "L/2",
+      "B": "2L",
+      "C": "3L",
+      "D": "6L"
+    }
+  },
+  {
+    "question_id": "CE90_10",
+    "exam": "CE",
+    "year": "1990",
+    "question_no": "10",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "If 2g of carbon dioxide gas contain x molecules, how many molecules are present in 2g of helium gas?\n\n(Relative atomic masses: He = 4.0, C = 12.0, O = 16.0)",
+    "options": {
+      "A": "x",
+      "B": "5.5x",
+      "C": "7x",
+      "D": "11x"
+    }
+  },
+  {
+    "question_id": "CE90_31",
+    "exam": "CE",
+    "year": "1990",
+    "question_no": "31",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "16.1g of a hydrated metal sulphate was heated to constant mass. After cooling to room temperature, the residual anhydrous metal sulphate weighed 7.1g.\n\nHow many moles of water of crystallization are there in one mole of the hydrated metal sulphate? (Relative molecular masses: anhydrous metal sulphate = 142.0, water = 18.0)",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "7",
+      "D": "10"
+    }
+  },
+  {
+    "question_id": "CE90_45",
+    "exam": "CE",
+    "year": "1990",
+    "question_no": "45",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Magnesium chloride solution gives a white precipitate with lead(II) nitrate solution.\n\n**2nd statement:** Magnesium is higher than lead in the metal reactivity series.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE90_49",
+    "exam": "CE",
+    "year": "1990",
+    "question_no": "49",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Sea water can corrode ships more quickly than fresh water.\n\n**2nd statement:** Sodium chloride in sea water speeds up the corrosion of iron.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE91_08",
+    "exam": "CE",
+    "year": "1991",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "X, Y and Z are metals. Y can displace X from a solution of the nitrate of X. Oxides of X and Y can be reduced by hydrogen but not the oxide of Z. Which of the following arrangements represents the correct descending order of reactivity of the metals?",
+    "options": {
+      "A": "Z > Y > X",
+      "B": "X > Y > Z",
+      "C": "Z > X > Y",
+      "D": "X > Z > Y"
+    }
+  },
+  {
+    "question_id": "CE91_09",
+    "exam": "CE",
+    "year": "1991",
+    "question_no": "09",
+    "topic": "Redox and Cells",
+    "sub_topic": "Simple Chemical Cells",
+    "question_type": "Multiple-Choice",
+    "question_text": "![CE91_09](assets/images/CE91_09.png)\n\nWhich of the following combinations would produce the largest current flowing from metal X to metal Y in the external circuit?",
+    "options": {
+      "A": "<b>Metal X</b>: Fe, <b>Metal Y</b>: Cu",
+      "B": "<b>Metal X</b>: Mg, <b>Metal Y</b>: Ag",
+      "C": "<b>Metal X</b>: Ag, <b>Metal Y</b>: Zn",
+      "D": "<b>Metal X</b>: Cu, <b>Metal Y</b>: Pb"
+    }
+  },
+  {
+    "question_id": "CE91_11",
+    "exam": "CE",
+    "year": "1991",
+    "question_no": "11",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "2.60g of a metal X combine with 1.20g of oxygen to form an oxide in which the oxidation number of X is +3. What is the relative atomic mass of X?\n\n(Relative atomic mass: O = 16.0)",
+    "options": {
+      "A": "11.6",
+      "B": "34.7",
+      "C": "52.0",
+      "D": "104"
+    }
+  },
+  {
+    "question_id": "CE91_31",
+    "exam": "CE",
+    "year": "1991",
+    "question_no": "31",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following substances, when heated, can react with oxygen?\n\n(1) sodium\n(2) sulphur\n(3) iron",
+    "options": {
+      "A": "(2) only",
+      "B": "(1) and (2) only",
+      "C": "(1) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE92_01",
+    "exam": "CE",
+    "year": "1992",
+    "question_no": "01",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Rubidium (Rb) is a group I element below potassium in the Periodic Table. Which of the following statements about rubidium is correct?",
+    "options": {
+      "A": "Rubidium forms an acidic oxide.",
+      "B": "Rubidium is more reactive than potassium.",
+      "C": "Rubidium can be obtained from its oxide by reaction with carbon.",
+      "D": "The formula for rubidium chloride is RbCl<sub>2</sub>."
+    }
+  },
+  {
+    "question_id": "CE92_06",
+    "exam": "CE",
+    "year": "1992",
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "0.01 mol of C<sub>2</sub>H<sub>5</sub>OH is burnt completely in oxygen. What are the numbers of moles of carbon dioxide and water formed respectively?",
+    "options": {
+      "A": "<b>Carbon dioxide</b>: 0.01, <b>water</b>: 0.03",
+      "B": "<b>Carbon dioxide</b>: 0.02, <b>water</b>: 0.03",
+      "C": "<b>Carbon dioxide</b>: 0.02, <b>water</b>: 0.06",
+      "D": "<b>Carbon dioxide</b>: 0.04, <b>water</b>: 0.06"
+    }
+  },
+  {
+    "question_id": "CE92_07",
+    "exam": "CE",
+    "year": "1992",
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following gases, each having a mass of 10.0g, has the greatest number of molecules at room temperature and pressure?\n\n(Relative atomic masses: C = 12.0; N = 14.0; O = 16.0; F = 19.0; Ne = 20.2)",
+    "options": {
+      "A": "nitrogen",
+      "B": "fluorine",
+      "C": "neon",
+      "D": "carbon monoxide"
+    }
+  },
+  {
+    "question_id": "CE92_31",
+    "exam": "CE",
+    "year": "1992",
+    "question_no": "31",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "![Experiment Set-up](assets/images/CE92_31.png)\n\nIn the above experiment, a gas is evolved and burns at the jet. Metal X is probably",
+    "options": {
+      "A": "zinc.",
+      "B": "aluminium.",
+      "C": "magnesium.",
+      "D": "copper."
+    }
+  },
+  {
+    "question_id": "CE92_33",
+    "exam": "CE",
+    "year": "1992",
+    "question_no": "33",
+    "topic": "Metals",
+    "sub_topic": "Properties of Transition Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following ions is/are coloured?\n\n(1) Pb<sup>2+</sup>(aq)\n(2) Cr<sup>3+</sup>(aq)\n(3) MnO<sub>4</sub><sup>-</sup>(aq)",
+    "options": {
+      "A": "(1) only",
+      "B": "(3) only",
+      "C": "(1) and (2) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE92_34",
+    "exam": "CE",
+    "year": "1992",
+    "question_no": "34",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following metals can be obtained by reducing their oxides with carbon?\n\n(1) iron\n(2) calcium\n(3) lead",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE93_08",
+    "exam": "CE",
+    "year": "1993",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The molecular formula of a gaseous element X is X<sub>2</sub>. If the relative atomic mass of X is 19, what is the number of molecules in 114g of the gas?\n\n(Avogadro's number = 6.022 × 10<sup>23</sup>)",
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "3 x 6.022 × 10<sup>23</sup>",
+      "D": "6 x 6.022 × 10<sup>23</sup>"
+    }
+  },
+  {
+    "question_id": "CE93_20",
+    "exam": "CE",
+    "year": "1993",
+    "question_no": "20",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Direction: Q.20 and Q.21 refer to the following experiment:\n\nThree different pairs of metal wires are placed separately in petri dishes (as shown in the diagram below) containing a mixture of gelatin, potassium hexacyanoferrate(III) solution and phenolphthalein solution.\n\n<table style='width:100%; border-collapse:collapse;'><tr><td style='width:33.33%; text-align:center; vertical-align:top; padding:10px;'><img src='assets/images/CE93_20_1.png' alt='Dish 1' style='max-width:100%; height:auto; display:block; margin:0 auto 8px;'/><div style='font-style:italic; margin-top:4px;'>Dish I</div></td><td style='width:33.33%; text-align:center; vertical-align:top; padding:10px;'><img src='assets/images/CE93_20_2.png' alt='Dish II' style='max-width:100%; height:auto; display:block; margin:0 auto 8px;'/><div style='font-style:italic; margin-top:4px;'>Dish II</div></td><td style='width:33.33%; text-align:center; vertical-align:top; padding:10px;'><img src='assets/images/CE93_20_3.png' alt='Dish III' style='max-width:100%; height:auto; display:block; margin:0 auto 8px;'/><div style='font-style:italic; margin-top:4px;'>Dish III</div></td></tr></table>\n\nWhich of the following statements are correct?\n\n(1) The iron wire in Dish I does not corrode readily.\n\n(2) The iron wire in Dish II corrodes readily.\n\n(3) The iron wires in Dish III do not corrode.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE93_21",
+    "exam": "CE",
+    "year": "1993",
+    "question_no": "21",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "In Dish II, which of the following colours will develop around the iron wire and the copper wire?",
+    "options": {
+      "A": "<b>Metal X</b>: Fe, <b>Metal Y</b>: Cu",
+      "B": "<b>Metal X</b>: Mg, <b>Metal Y</b>: Ag",
+      "C": "<b>Metal X</b>: Ag, <b>Metal Y</b>: Zn",
+      "D": "<b>Metal X</b>: Cu, <b>Metal Y</b>: Pb"
+    }
+  },
+  {
+    "question_id": "CE93_46",
+    "exam": "CE",
+    "year": "1993",
+    "question_no": "46",
+    "topic": "Metals",
+    "sub_topic": "Compounds of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Sodium carbonate is not decomposed by heat.\n\n**2nd statement:** Sodium carbonate is an ionic compound.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE94_08",
+    "exam": "CE",
+    "year": "1994",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following contains the same number of atoms as 2.20g of carbon dioxide?\n\n(Relative atomic masses: H = 1.0, C = 12.0, N = 14.0, O = 16.0, S = 32.0, Cl = 35.5)",
+    "options": {
+      "A": "1.70g of ammonia",
+      "B": "2.25g of nitrogen monoxide",
+      "C": "2.80g of sulphur dioxide",
+      "D": "3.55g of chlorine"
+    }
+  },
+  {
+    "question_id": "CE94_18",
+    "exam": "CE",
+    "year": "1994",
+    "question_no": "18",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The formula of hydrated magnesium sulphate crystals is MgSO<sub>4</sub> $\\cdot$ xH<sub>2</sub>O. When 3.80g of the hydrated crystals are heated, 2.00g of anhydrous magnesium sulphate are produced. What is the value of x?\n\n(Relative atomic mass: H = 1.0, O = 16.0, Mg = 24.0, S = 32.0)",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    }
+  },
+  {
+    "question_id": "CE94_44",
+    "exam": "CE",
+    "year": "1994",
+    "question_no": "44",
+    "topic": "Metals",
+    "sub_topic": "Compounds of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following methods can be used to distinguish between solid sodium carbonate and calcium carbonate?\n\n(1) Heating the solid and testing the gaseous product with lime water.\n\n(2) Testing the solubility of the solid in water.\n\n(3) Conducting a flame test on the solid.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE95_05",
+    "exam": "CE",
+    "year": "1995",
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following methods can be used to extract lead from lead(II) oxide?",
+    "options": {
+      "A": "heating lead(II) oxide in the absence of air",
+      "B": "heating lead(II) oxide in the presence of air",
+      "C": "heating lead(II) oxide with copper at high temperature",
+      "D": "heating lead(II) oxide with carbon at high temperature"
+    }
+  },
+  {
+    "question_id": "CE95_18",
+    "exam": "CE",
+    "year": "1995",
+    "question_no": "18",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Metal X reacts with dilute hydrochloric acid to liberate hydrogen, but metal Y and metal Z have no reaction with the dilute acid. The oxide of metal Y decomposes on heating but the oxide of metal Z does not.\n\nWhich of the following arrangements represents the order of increasing reactivity of the three metals?",
+    "options": {
+      "A": "X < Y < Z",
+      "B": "Y < Z < X",
+      "C": "X < Z < Y",
+      "D": "Z < Y < X"
+    }
+  },
+  {
+    "question_id": "CE95_45",
+    "exam": "CE",
+    "year": "1995",
+    "question_no": "45",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** When a piece of iron wire coupled with a piece of tin wire is left in the air for a long period of time, the iron wire does not corrode.\n\n**2nd statement:** Tin prevents iron from corrosion by sacrificial protection.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE96_08",
+    "exam": "CE",
+    "year": "1996",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Zinc blocks are often attached to the steel legs of off-shore oil platforms because",
+    "options": {
+      "A": "zinc can protect steel from corrosion.",
+      "B": "zinc is more resistant to corrosion than steel.",
+      "C": "zinc is harder than steel.",
+      "D": "zinc does not react with crude oil."
+    }
+  },
+  {
+    "question_id": "CE96_35",
+    "exam": "CE",
+    "year": "1996",
+    "question_no": "35",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "In which of the following processes will lead be produced?\n\n(1) the electrolysis of molten lead(II) bromide\n\n(2) heating lead(II) oxide strongly\n\n(3) adding magnesium to lead(II) nitrate solution",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE96_47",
+    "exam": "CE",
+    "year": "1996",
+    "question_no": "47",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** The resistance of aluminium to corrosion can be enhanced by anodization.\n\n**2nd statement:** During anodization, aluminium oxide on the metal surface is reduced to aluminium.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE97_28",
+    "exam": "CE",
+    "year": "1997",
+    "question_no": "28",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What mass of copper is obtained when 0.40 mol of copper(II) oxide are completely reduced by carbon?\n\n(Relative atomic masses: O = 16.0, Cu = 63.5)",
+    "options": {
+      "A": "12.7g",
+      "B": "15.9g",
+      "C": "25.4g",
+      "D": "31.8g"
+    }
+  },
+  {
+    "question_id": "CE97_32",
+    "exam": "CE",
+    "year": "1997",
+    "question_no": "32",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following metal oxides can be reduced to the metal when heated with carbon?\n\n(1) aluminium oxide\n\n(2) lead(II) oxide\n\n(3) iron(III) oxide",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE97_41",
+    "exam": "CE",
+    "year": "1997",
+    "question_no": "41",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Aluminium is used to make window frames because\n\n(1) it is strong\n\n(2) it can resist corrosion\n\n(3) it is the most abundant metallic element in the earth crust\n\nWhich of the above statements are correct?",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE97_47",
+    "exam": "CE",
+    "year": "1997",
+    "question_no": "47",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** The reaction of sodium with water produce hydrogen.\n\n**2nd statement:** The reaction of sodium with water is exothermic.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE97_48",
+    "exam": "CE",
+    "year": "1997",
+    "question_no": "48",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** The body of a motor car will corrode faster if common salts is sprinkled on roads after a heavy snow.\n\n**2nd statement:** Common salt and water form a conducting solution.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE98_02",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "02",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The formula for ozone is O<sub>3</sub>. If one mole of ozone contains x atoms, how many atoms will one mole of oxygen gas contain?",
+    "options": {
+      "A": "x/3",
+      "B": "2x/3",
+      "C": "3x/2",
+      "D": "3x"
+    }
+  },
+  {
+    "question_id": "CE98_10",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "10",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The formula for hydrated iron(II) sulphate is FeSO<sub>4</sub> $\\cdot$ xH<sub>2</sub>O. On strong heating, 20.1g of the sulphate produces 9.1g of water. What is the value of x?\n\n(Relative atomic masses: H = 1.0, O = 16.0, S = 32.1, Fe = 56.0)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    }
+  },
+  {
+    "question_id": "CE98_11",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "11",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following experiment.\n\n![Experiment with Delivery Tube](assets/images/CE98_11.png)\n\nDuring the experiment, a gas is liberated. The gas can burn at the end of the delivery tube. X is probably",
+    "options": {
+      "A": "copper.",
+      "B": "lead.",
+      "C": "silver.",
+      "D": "zinc."
+    }
+  },
+  {
+    "question_id": "CE98_19",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "19",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "In each of the four solutions shown below, a strip of zinc is added.\n\n<table><tr><td style='text-align:center; vertical-align:top; padding:8px;'><img src='assets/images/CE98_19_1.png' alt='Tube 1' style='max-width:100%; height:auto;'/><br/><em>Tube I</em></td><td style='text-align:center; vertical-align:top; padding:8px;'><img src='assets/images/CE98_19_2.png' alt='Tube II' style='max-width:100%; height:auto;'/><br/><em>Tube II</em></td></tr><tr><td style='text-align:center; vertical-align:top; padding:8px;'><img src='assets/images/CE98_19_3.png' alt='Tube III' style='max-width:100%; height:auto;'/><br/><em>Tube III</em></td><td style='text-align:center; vertical-align:top; padding:8px;'><img src='assets/images/CE98_19_4.png' alt='Tube IV' style='max-width:100%; height:auto;'/><br/><em>Tube IV</em></td></tr></table>\n\nWhich of the following combinations is correct?",
+    "options": {
+      "A": "Tube I: no change",
+      "B": "Tube II: brown coating on zinc",
+      "C": "Tube III: no change",
+      "D": "Tube IV: grey coating on zinc"
+    }
+  },
+  {
+    "question_id": "CE98_20",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "20",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The following equation represents the reaction of an oxide of lead with hydrogen:\n\nPb<sub>3</sub>O<sub>4</sub> (s) + 4 H<sub>2</sub> (g) → 3 Pb (s) + 4 H<sub>2</sub>O (l)\n\nWhat mass of lead would be obtained if 68.5g of the oxide was consumed in the reaction?\n\n(Relative atomic masses: O = 16.0, Pb = 207.0)",
+    "options": {
+      "A": "20.7g",
+      "B": "41.4g",
+      "C": "62.1g",
+      "D": "82.8g"
+    }
+  },
+  {
+    "question_id": "CE98_27",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "27",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following chemical equation:\n\nZn + p MnO<sub>2</sub> + q NH<sub>4</sub><sup>+</sup> → Zn<sup>2+</sup> + <b>x</b> Mn<sub>2</sub>O<sub>3</sub> + <b>y</b> NH<sub>3</sub> + <b>z</b> H<sub>2</sub>O\n\nWhich of the following combinations is correct?",
+    "options": {
+      "A": "<b>x</b>: 1, <b>y</b>: 2, <b>z</b>: 1",
+      "B": "<b>x</b>: 1, <b>y</b>: 3, <b>z</b>: 2",
+      "C": "<b>x</b>: 2, <b>y</b>: 3, <b>z</b>: 2",
+      "D": "<b>x</b>: 2, <b>y</b>: 2, <b>z</b>: 3"
+    }
+  },
+  {
+    "question_id": "CE98_44",
+    "exam": "CE",
+    "year": "1998",
+    "question_no": "44",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Upon heating, a mixture of iron and sulphur gives a black substance. Which of the following statements concerning the black substance are correct?\n\n(1) It is insoluble in water.\n\n(2) It can be attracted by a bar magnet.\n\n(3) It reacts with dilute hydrochloric acid to give a gas with a pungent smell.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE99_02",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "02",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "One mole of calcium bromide contains",
+    "options": {
+      "A": "1 mole of molecules.",
+      "B": "2 moles of cations.",
+      "C": "2 moles of anions.",
+      "D": "3 moles of atoms."
+    }
+  },
+  {
+    "question_id": "CE99_08",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Iron can be produced from iron(III) oxide by the following reaction:\n\nFe<sub>2</sub>O<sub>3</sub> (s) + 3 CO (g) → 2 Fe (s) + 3 CO<sub>2</sub> (g)\n\nWhat mass of iron(III) oxide is required to produce 2.1g of iron?\n\n(Relative atomic masses: O = 16.0, Fe = 56.0)",
+    "options": {
+      "A": "3.0g",
+      "B": "4.5g",
+      "C": "6.0g",
+      "D": "9.0g"
+    }
+  },
+  {
+    "question_id": "CE99_17",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "17",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The compound X<sub>2</sub>S contains 58.9% of X by mass. What is the relative atomic mass of X? (Relative atomic mass: S = 32.0)",
+    "options": {
+      "A": "11.5",
+      "B": "23.0",
+      "C": "39.0",
+      "D": "46.0"
+    }
+  },
+  {
+    "question_id": "CE99_21",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "21",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following chemical equation:\n\n2 HNO<sub>3</sub> + <b>x</b> FeSO<sub>4</sub> + <b>y</b> H<sub>2</sub>SO<sub>4</sub> → <b>z</b> Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 4 H<sub>2</sub>O + 2 NO\n\nWhich of the following combinations is correct?",
+    "options": {
+      "A": "<b>x</b>: 2, <b>y</b>: 1, <b>z</b>: 1",
+      "B": "<b>x</b>: 4, <b>y</b>: 3, <b>z</b>: 2",
+      "C": "<b>x</b>: 6, <b>y</b>: 2, <b>z</b>: 3",
+      "D": "<b>x</b>: 6, <b>y</b>: 3, <b>z</b>: 3"
+    }
+  },
+  {
+    "question_id": "CE99_22",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "22",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "In which of the following situations is iron prevented from rusting by sacrificial protection?",
+    "options": {
+      "A": "Iron plates are jointed together with copper rivets.",
+      "B": "Iron pipes are connected to lead blocks.",
+      "C": "Iron sheets are plated with zinc.",
+      "D": "Iron cans are coated with tin."
+    }
+  },
+  {
+    "question_id": "CE99_31",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "31",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following metal oxides CANNOT be reduced by heating with carbon?\n\n(1) magnesium oxide\n\n(2) lead(II) oxide\n\n(3) iron(III) oxide",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE99_46",
+    "exam": "CE",
+    "year": "1999",
+    "question_no": "46",
+    "topic": "Metals",
+    "sub_topic": "Properties of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Metals have good thermal conductivity.\n\n**2nd statement:** Metals are composed of giant lattices of positive ions surrounded by valence electrons which are free to move throughout the lattices.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE00_03",
+    "exam": "CE",
+    "year": "2000",
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Iron cans used for canning food are usually coated with tin instead of zinc. This is because",
+    "options": {
+      "A": "tin is more reactive than zinc.",
+      "B": "tin ions are non-toxic but zinc ions are toxic.",
+      "C": "tin forms an alloy with iron and this alloy is corrosion resistant.",
+      "D": "tin prevents iron cans from rusting by sacrificial protection."
+    }
+  },
+  {
+    "question_id": "CE00_04",
+    "exam": "CE",
+    "year": "2000",
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Metal X forms an oxide. 27.53g of this oxide contains 24.96g of X. What is the mole ratio of X to oxygen in the oxide?\n\n(Relative atomic masses: O = 16.0, X = 207.0)",
+    "options": {
+      "A": "1:1",
+      "B": "1:2",
+      "C": "2:3",
+      "D": "3:4"
+    }
+  },
+  {
+    "question_id": "CE00_33",
+    "exam": "CE",
+    "year": "2000",
+    "question_no": "33",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "In an experiment, a piece of calcium metal was added to a beaker of water. Which of the following statements concerning the experiment is/are correct?\n\n(1) The calcium metal sinks to the bottom of the beaker.\n\n(2) The calcium metal burnt with brick red flame.\n\n(3) At the end of the experiment, an alkaline solution was formed in the beaker.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE00_50",
+    "exam": "CE",
+    "year": "2000",
+    "question_no": "50",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Aluminium was used earlier than iron in the history of mankind.\n\n**2nd statement:** Aluminium is more abundant than iron in the earth crust.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE01_26",
+    "exam": "CE",
+    "year": "2001",
+    "question_no": "26",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What is the percentage by mass of chromium in potassium dichromate?\n\n(Relative atomic mass: O = 16.0, K = 39.1, Cr = 52.0)",
+    "options": {
+      "A": "17.7",
+      "B": "25.1",
+      "C": "35.4",
+      "D": "40.8"
+    }
+  },
+  {
+    "question_id": "CE01_30",
+    "exam": "CE",
+    "year": "2001",
+    "question_no": "30",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which iron nail in the test tubes shown below would rust most slowly?",
+    "options": {
+      "A": "![Tube A](.//assets/images/CE01_30_A.png)",
+      "B": "![Tube B](.//assets/images/CE01_30_B.png)",
+      "C": "![Tube C](.//assets/images/CE01_30_C.png)",
+      "D": "![Tube D](.//assets/images/CE01_30_D.png)"
+    }
+  },
+  {
+    "question_id": "CE01_38",
+    "exam": "CE",
+    "year": "2001",
+    "question_no": "38",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "In which of the following experiments would a metal be produced?\n\n(1) heating silver oxide\n\n(2) heating iron pyrite\n\n(3) heating a mixture of lead(II) oxide and carbon powder",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE01_49",
+    "exam": "CE",
+    "year": "2001",
+    "question_no": "49",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Lithium is the most reactive element in Group I of the Periodic Table.\n\n**2nd statement:** Among the Group I elements, lithium loses electrons most readily.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE02_03",
+    "exam": "CE",
+    "year": "2002",
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "An oxide of element X has the formula X<sub>2</sub>O<sub>3</sub>. 10.2g of this oxide contains 5.4g of X. What is the relative atomic mass of X?\n\n(Relative atomic mass: O = 16.0)",
+    "options": {
+      "A": "12.0",
+      "B": "18.0",
+      "C": "27.0",
+      "D": "36.0"
+    }
+  },
+  {
+    "question_id": "CE02_08",
+    "exam": "CE",
+    "year": "2002",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning aluminium is correct?",
+    "options": {
+      "A": "Aluminium is used to make stainless steel.",
+      "B": "The strength of aluminium can be enhanced by anodization.",
+      "C": "Aluminium is the most abundant element in the earth's crust.",
+      "D": "When aluminium is exposed to air, a layer of aluminium oxide is formed on its surface."
+    }
+  },
+  {
+    "question_id": "CE02_14",
+    "exam": "CE",
+    "year": "2002",
+    "question_no": "14",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Ammonium dichromate, (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, decomposes on heating to give chromium(III) oxide, water and nitrogen. What mass of water is obtained when 126g of ammonium dichromate undergoes complete decomposition?\n\n(Relative atomic masses: H = 1.0, N = 14.0, O = 16.0, Cr = 52.0)",
+    "options": {
+      "A": "9g",
+      "B": "18g",
+      "C": "36g",
+      "D": "72g"
+    }
+  },
+  {
+    "question_id": "CE02_23",
+    "exam": "CE",
+    "year": "2002",
+    "question_no": "23",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following gases contains the greatest number of molecules at room temperature and pressure?\n\n(Relative atomic masses: H = 1.0, N = 14.0, O = 16.0, Cl = 35.5)",
+    "options": {
+      "A": "2.0g of hydrogen",
+      "B": "16.0g of oxygen",
+      "C": "18.0g of ammonia",
+      "D": "60.0g of chlorine"
+    }
+  },
+  {
+    "question_id": "CE02_26",
+    "exam": "CE",
+    "year": "2002",
+    "question_no": "26",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "When a piece of copper is dropped into an aqueous solution of compound X, the copper gradually dissolve. X is probably",
+    "options": {
+      "A": "magnesium chloride",
+      "B": "lead(II) nitrate",
+      "C": "silver nitrate",
+      "D": "ammonium chloride"
+    }
+  },
+  {
+    "question_id": "CE02_27",
+    "exam": "CE",
+    "year": "2002",
+    "question_no": "27",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following objects is least likely to contain titanium?",
+    "options": {
+      "A": "missile",
+      "B": "water tap",
+      "C": "bicycle frame",
+      "D": "artificial hip joint"
+    }
+  },
+  {
+    "question_id": "CE03_01",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "01",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following pairs of elements in Group I and VII of the Periodic Table would react with each other most vigorously?",
+    "options": {
+      "A": "Group I: lithium, Group VII: fluorine",
+      "B": "Group I: lithium, Group VII: iodine",
+      "C": "Group I: potassium, Group VII: fluorine",
+      "D": "Group I: potassium, Group VII: iodine"
+    }
+  },
+  {
+    "question_id": "CE03_02",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "02",
+    "topic": "Metals",
+    "sub_topic": "Compounds of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following substances, upon heating in a test tube, would undergo a chemical change?",
+    "options": {
+      "A": "Water",
+      "B": "calcium oxide",
+      "C": "sodium chloride",
+      "D": "hydrated copper(II) sulphate"
+    }
+  },
+  {
+    "question_id": "CE03_05",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following methods can be used to obtain aluminium from aluminium oxide?",
+    "options": {
+      "A": "reducing the oxide with carbon",
+      "B": "heating the oxide strongly",
+      "C": "electrolysis of the molten oxide",
+      "D": "heating the oxide with iron powder"
+    }
+  },
+  {
+    "question_id": "CE03_11",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "11",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "A sample of MgSO<sub>4</sub> $\\cdot$ xH<sub>2</sub>O(s) of mass 123.2g contains 63.0g of water of crystallization. What is the value of x?\n\n(Relative atomic masses: H = 1.0, O = 16.0, Mg = 24.3, S = 32.1)",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    }
+  },
+  {
+    "question_id": "CE03_28",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "28",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following gases contains the greatest number of molecules?\n\n(Relative atomic masses: H = 1.0, C = 12.0, O = 16.0, Ne = 20.2, Cl = 35.5)",
+    "options": {
+      "A": "50.0g of neon",
+      "B": "50.0g of oxygen",
+      "C": "50.0g of hydrogen chloride",
+      "D": "50.0g of carbon monoxide"
+    }
+  },
+  {
+    "question_id": "CE03_09",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which iron nail in the beakers shown below would undergo corrosion most readily?",
+    "options": {
+      "A": "![Beaker A](assets/images/CE03_09_A.png)",
+      "B": "![Beaker B](assets/images/CE03_09_B.png)",
+      "C": "![Beaker C](assets/images/CE03_09_C.png)",
+      "D": "![Beaker D](assets/images/CE03_09_D.png)"
+    }
+  },
+  {
+    "question_id": "CE03_42",
+    "exam": "CE",
+    "year": "2003",
+    "question_no": "42",
+    "topic": "Metals",
+    "sub_topic": "Properties of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "Iron pyrite (FeS<sub>2</sub>) looks like gold and its common name is \"fool's gold\". Which of the following methods can be used to distinguish iron pyrite from gold?\n\n(1) comparing their densities\n\n(2) comparing their electrical conductivity\n\n(3) comparing the effect of heat on them",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE05SP_08",
+    "exam": "CE Special",
+    "year": "2005",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What is the formula mass of magnesium fluoride?",
+    "options": {
+      "A": "43.3",
+      "B": "62.3",
+      "C": "67.6",
+      "D": "81.3"
+    }
+  },
+  {
+    "question_id": "CE05SP_21",
+    "exam": "CE Special",
+    "year": "2005",
+    "question_no": "21",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Both aluminium and iron can be extracted from their oxides. Which of the following combinations shows the commonly used extraction methods?",
+    "options": {
+      "A": "Aluminium: heating with carbon, Iron: heating with carbon",
+      "B": "Aluminium: heating with carbon, Iron: electrolysis",
+      "C": "Aluminium: electrolysis, Iron: heating with carbon",
+      "D": "Aluminium: electrolysis, Iron: electrolysis"
+    }
+  },
+  {
+    "question_id": "CE05SP_29",
+    "exam": "CE Special",
+    "year": "2005",
+    "question_no": "29",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Iron was used earlier than copper in the history of mankind.\n\n**2nd statement:** Iron is more reactive than copper in the earth crust.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE05SP_32",
+    "exam": "CE Special",
+    "year": "2005",
+    "question_no": "32",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Lead forms an oxide. 27.53g of this oxide of lead contains 24.96g of lead. What is the empirical formula of this oxide?",
+    "options": {
+      "A": "PbO",
+      "B": "PbO<sub>2</sub>",
+      "C": "Pb<sub>2</sub>O<sub>3</sub>",
+      "D": "Pb<sub>3</sub>O<sub>4</sub>"
+    }
+  },
+  {
+    "question_id": "CE05SP_41",
+    "exam": "CE Special",
+    "year": "2005",
+    "question_no": "41",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning anodization of aluminium articles is/are correct?\n\n(1) During the anodization process, aluminium articles are connected to the negative pole of the power supply.\n\n(2) Anodization can increase the thickness of the oxide layer on aluminium articles.\n\n(3) After anodization, aluminium articles will not easily be corroded.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE04_12",
+    "exam": "CE",
+    "year": "2004",
+    "question_no": "12",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The relative atomic mass of element X is 74.9. It forms an oxide containing 24.3% of oxygen by mass. What is the mole ratio of X to oxygen in the oxide?",
+    "options": {
+      "A": "1:2",
+      "B": "1:3",
+      "C": "2:3",
+      "D": "2:5"
+    }
+  },
+  {
+    "question_id": "CE04_16",
+    "exam": "CE",
+    "year": "2004",
+    "question_no": "16",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Magnesium can be obtained from magnesium oxide by",
+    "options": {
+      "A": "electrolysis of the molten oxide.",
+      "B": "heating the oxide strongly.",
+      "C": "heating the oxide with carbon.",
+      "D": "heating the oxide with zinc powder."
+    }
+  },
+  {
+    "question_id": "CE04_26",
+    "exam": "CE",
+    "year": "2004",
+    "question_no": "26",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What is the percentage by mass of nitrogen in the fertilizer (NH<sub>4</sub>)<sub>2</sub>HPO<sub>4</sub>?",
+    "options": {
+      "A": "10.6%",
+      "B": "12.3%",
+      "C": "21.2%",
+      "D": "24.6%"
+    }
+  },
+  {
+    "question_id": "CE04_35",
+    "exam": "CE",
+    "year": "2004",
+    "question_no": "35",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "A piece of sodium is on fire in the laboratory. Which of the following methods can be used to put out the fire?\n\n(1) Using sand to cover the burning sodium\n\n(2) Spraying foam from a foam extinguisher onto the burning sodium\n\n(3) Spraying powder from a powder extinguisher onto the burning sodium",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE04_48",
+    "exam": "CE",
+    "year": "2004",
+    "question_no": "48",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Lead can displace iron from iron(II) nitrate solution.\n\n**2nd statement:** Lead occupies a higher position in the electrochemical series than iron.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE05_10",
+    "exam": "CE",
+    "year": "2005",
+    "question_no": "10",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Directions: Q.10 and Q.11 refer to the following experiment.\n\nRust indicator solution was poured into the following glass dishes to cover the iron nails, which were wrapped with different metal strips. The dishes were allowed to stand in air for some time.\n\n<table style='width:100%; border-collapse:collapse;'><tr><td style='text-align:center; vertical-align:top; padding:4px; width:25%;'><img src='assets/images/CE05_10_1.png' alt='dish 1' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>silver strip dish 1</div></td><td style='text-align:center; vertical-align:top; padding:4px; width:25%;'><img src='assets/images/CE05_10_2.png' alt='dish 2' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>zinc strip dish 2</div></td><td style='text-align:center; vertical-align:top; padding:4px; width:25%;'><img src='assets/images/CE05_10_3.png' alt='dish 3' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>copper strip dish 3</div></td><td style='text-align:center; vertical-align:top; padding:4px; width:25%;'><img src='assets/images/CE05_10_4.png' alt='dish 4' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>magnesium strip dish 4</div></td></tr></table>\n\nIf the iron nail rusts, what would the colour of the rust indicator be around the nail?",
+    "options": {
+      "A": "yellow",
+      "B": "brown",
+      "C": "red",
+      "D": "blue"
+    }
+  },
+  {
+    "question_id": "CE05_11",
+    "exam": "CE",
+    "year": "2005",
+    "question_no": "11",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "In which of the dishes would the iron nail rust?",
+    "options": {
+      "A": "dish I only",
+      "B": "dish 2 only",
+      "C": "dish 1 and dish 3 only",
+      "D": "dish 2 and dish 4 only"
+    }
+  },
+  {
+    "question_id": "CE05_23",
+    "exam": "CE",
+    "year": "2005",
+    "question_no": "23",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following samples of gases contains the smallest number of molecules?\n\n(Relative atomic masses: H = 1.0, C = 12.0, N = 14.0, O = 16.0, S = 32.1)",
+    "options": {
+      "A": "10g of NO<sub>2</sub>",
+      "B": "10g of CO<sub>2</sub>",
+      "C": "10g of H<sub>2</sub>S",
+      "D": "10g of C<sub>2</sub>H<sub>4<sub>"
+    }
+  },
+  {
+    "question_id": "CE06_08",
+    "exam": "CE",
+    "year": "2006",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following equation:\n\n<b>x</b> VO<sub>2</sub><sup>+</sup>(aq) + <b>y</b> H<sup>+</sup>(aq})+ 2 I<sup>-</sup>(aq) $\\longrightarrow$ <b>x</b> VO<sup>2+</sup>(aq) + <b>z</b> H<sub>2</sub>O(l) + I<sub>2</sub>(aq)\n\n(V is the symbol for the element vanadium.)\n\nWhich of the following combinations is correct?",
+    "options": {
+      "A": "<b>x</b>: 1, <b>y</b>: 2, <b>z</b>: 1",
+      "B": "<b>x</b>: 1, <b>y</b>: 4, <b>z</b>: 2",
+      "C": "<b>x</b>: 2, <b>y</b>: 4, <b>z</b>: 2",
+      "D": "<b>x</b>: 3, <b>y</b>: 6, <b>z</b>: 3"
+    }
+  },
+  {
+    "question_id": "CE06_09",
+    "exam": "CE",
+    "year": "2006",
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following properties is considered the most important one when choosing an alloy for making fuse in electric plugs?",
+    "options": {
+      "A": "low melting point",
+      "B": "high electrical conductivity",
+      "C": "good ductility",
+      "D": "high mechanical strength"
+    }
+  },
+  {
+    "question_id": "CE06_13",
+    "exam": "CE",
+    "year": "2006",
+    "question_no": "13",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "X and Y are two different metals. Which of the following shows that Y is more reactive than X?",
+    "options": {
+      "A": "X forms an ion with a charge of +2 while Y forms an ion with a charge of +1.",
+      "B": "X reacts with dilute hydrochloric acid but Y does not.",
+      "C": "X can displace Y from an aqueous solution of a salt of Y.",
+      "D": "The oxide of X undergoes decomposition upon strong heating but the oxide of Y does not."
+    }
+  },
+  {
+    "question_id": "CE06_18",
+    "exam": "CE",
+    "year": "2006",
+    "question_no": "18",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Element X forms two oxides XO and XO<sub>2</sub>. If 1 mole of XO contains n atoms, 2 moles of XO<sub>2</sub> would contain",
+    "options": {
+      "A": "3n/2 atoms",
+      "B": "2n atoms",
+      "C": "3n atoms",
+      "D": "6n atoms"
+    }
+  },
+  {
+    "question_id": "CE06_34",
+    "exam": "CE",
+    "year": "2006",
+    "question_no": "34",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following changes occur after an aluminium article has been anodized?",
+    "options": {
+      "A": "Its electrical conductivity increases.",
+      "B": "Its tensile strength increases.",
+      "C": "It becomes more easily dyed.",
+      "D": "It becomes more easily oxidized."
+    }
+  },
+  {
+    "question_id": "CE06_37",
+    "exam": "CE",
+    "year": "2006",
+    "question_no": "37",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The relative atomic mass of metal X is 55.8, 23.90g of X is allowed to react with excess oxygen until X is completely oxidized. The mass of the metal oxides obtained is 34.18g. What is the empirical formula of the oxide? (Relative atomic mass: O = 16.0)",
+    "options": {
+      "A": "XO",
+      "B": "X<sub>2</sub>O<sub>3</sub>",
+      "C": "X<sub>3</sub>O<sub>2</sub>",
+      "D": "X<sub>3</sub>O<sub>4</sub>"
+    }
+  },
+  {
+    "question_id": "CE07_05",
+    "exam": "CE",
+    "year": "2007",
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Metal Y and calcium are both in the same group of the Periodic Table. When equal mass of Y and calcium respectively reacts with excess hydrochloric acid under the same condition, Y gives more hydrogen than calcium does. Which of the following deductions is correct?",
+    "options": {
+      "A": "The reactivity of Y is higher than that of calcium.",
+      "B": "The metallic bond in Y is weaker than that in calcium.",
+      "C": "The atomic number of Y is greater than that of calcium.",
+      "D": "The relative atomic mass of Y is smaller than that of calcium."
+    }
+  },
+  {
+    "question_id": "CE07_07",
+    "exam": "CE",
+    "year": "2007",
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "X, Y and Z are metals. The table below shows the observations when each of them is put into copper(II) sulphate solution:\n\n* Metal X: No observable change\n* Metal Y: Brown solid formed and colourless gas evolved\n* Metal Z: Brown solid formed\n\nWhich of the following arrangement correctly represents the ascending order of reactivity of the metals?",
+    "options": {
+      "A": "X < Z < Y",
+      "B": "Y < Z < X",
+      "C": "Z < X < Y",
+      "D": "X < Y < Z"
+    }
+  },
+  {
+    "question_id": "CE07_11",
+    "exam": "CE",
+    "year": "2007",
+    "question_no": "11",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "D, J, R and Y represent four different compounds. D and J react according to the following equation:\n\nD + 2J $\\longrightarrow$ R + 2Y\n\nd grams of D react with j grams of J to give r grams of R and y grams of Y. What is the value of y?",
+    "options": {
+      "A": "d + j - r",
+      "B": "d + 2j - r",
+      "C": "2(d + j - r)",
+      "D": "(d + 2j - r)/2"
+    }
+  },
+  {
+    "question_id": "CE07_34",
+    "exam": "CE",
+    "year": "2007",
+    "question_no": "34",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What mass of iron can be obtained by complete reduction of 7.18g of iron(III) oxide?\n\n(Relative atomic masses: Fe = 55.8, O = 16.0)",
+    "options": {
+      "A": "2.51g",
+      "B": "3.86g",
+      "C": "5.02g",
+      "D": "5.58g"
+    }
+  },
+  {
+    "question_id": "CE07_38",
+    "exam": "CE",
+    "year": "2007",
+    "question_no": "38",
+    "topic": "Metals",
+    "sub_topic": "Compounds of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following methods is most suitable for preparing a sample of lead(II) sulphate?",
+    "options": {
+      "A": "Adding lead to dilute sulphuric acid",
+      "B": "Adding lead to copper(II) sulphate solution",
+      "C": "Adding lead(II) oxide to dilute sulphuric acid",
+      "D": "Adding lead(II) nitrate solution to dilute sulphuric acid"
+    }
+  },
+  {
+    "question_id": "CE07_48",
+    "exam": "CE",
+    "year": "2007",
+    "question_no": "48",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** Galvanized iron is used for making food cans.\n\n**2nd statement:** Zinc can prevent iron from rusting by sacrificial protection.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE08_04",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the ionic equation below:\n\n2MnO<sub>4</sub><sup>-</sup> + xSn<sup>2+</sup> + yH<sup>+</sup> $\\longrightarrow$ 2Mn<sup>2+</sup> + xSn<sup>4+</sup> + 8H<sub>2</sub>O\n\nWhat is the value of x?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "7"
+    }
+  },
+  {
+    "question_id": "CE08_10",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "10",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following has the greatest number of ions?",
+    "options": {
+      "A": "5 moles of iron(III) sulphate",
+      "B": "6 moles of aluminium fluoride",
+      "C": "7 moles of lead(II) nitrate",
+      "D": "8 moles of magnesium sulphate"
+    }
+  },
+  {
+    "question_id": "CE08_12",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "12",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Green patches appear on the surface of a metallic statue in a museum. It can be deduced that the statue may contain",
+    "options": {
+      "A": "tin.",
+      "B": "iron.",
+      "C": "silver.",
+      "D": "copper."
+    }
+  },
+  {
+    "question_id": "CE08_15",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "15",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "X and Z are metals. X reacts with Z(NO<sub>3</sub>)<sub>2</sub> solution according to the following equation:\n\nX (s) + Z<sup>2+</sup> (aq) $\\longrightarrow$ X<sup>2+</sup> (aq) + Z (s)\n\nWhich of the following deductions is correct?",
+    "options": {
+      "A": "Both X and Z can react with water.",
+      "B": "The reactivity of Z is higher than that of X.",
+      "C": "X acts as a reducing agent in the reaction.",
+      "D": "Z acts as the negative pole when X and Z are used as electrodes in a chemical cell with sodium chloride solution as electrolyte."
+    }
+  },
+  {
+    "question_id": "CE08_16",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "16",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "The oxidation number of metal M in its oxide is +2. Complete reduction of 11.9g of this oxide by hydrogen gas produces metal M and 2.7g of water. What is the relative atomic mass of M?\n\n(Relative atomic masses: H = 1.0, O = 16.0)",
+    "options": {
+      "A": "9.3",
+      "B": "24.3",
+      "C": "63.3",
+      "D": "137.3"
+    }
+  },
+  {
+    "question_id": "CE08_26",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "26",
+    "topic": "Chemistry Basics",
+    "sub_topic": "Laboratory Techniques",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following pieces of apparatus:\n\n![Apparatus layout](assets/images/CE08_26.png)\n\nWhich of the following processes can be performed by normal use of some or all of the above apparatus?\n\n(1) refluxing a reacting mixture\n\n(2) separating two immiscible liquids\n\n(3) performing a simple distillation",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE08_31",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "31",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Organic compound Q has the following composition by mass: C: 37.5%, H: 12.5%, O: 50.0%. What is the possible chemical formula of Q?\n\n(Relative atomic masses: H = 1.0, C = 12.0, O = 16.0)",
+    "options": {
+      "A": "CH<sub>3</sub>OH",
+      "B": "C<sub>2</sub>H<sub>5</sub>OH",
+      "C": "HCOOH",
+      "D": "CH<sub>3</sub>COOH"
+    }
+  },
+  {
+    "question_id": "CE08_34",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "34",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "From which of the following processes can lead be obtained in a school laboratory?",
+    "options": {
+      "A": "Lead(II) oxide is heated strongly.",
+      "B": "Lead(II) oxide is mixed with carbon.",
+      "C": "Dilute lead(II) nitrate solution is electrolyzed.",
+      "D": "Zinc is added to dilute lead(II) nitrate solution."
+    }
+  },
+  {
+    "question_id": "CE08_50",
+    "exam": "CE",
+    "year": "2008",
+    "question_no": "50",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** When equal mass of Mg and Zn granules is added separately to excess dilute H<sub>2</sub>SO<sub>4</sub>, a greater amount of gas will be produced by Mg than Zn.\n\n**2nd statement:** Mg is more reactive than Zn.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE09_05",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What is the percentage by mass of oxygen in Na<sub>2</sub>CO<sub>3</sub> $\\cdot$ 10H<sub>2</sub>O?\n\n(Relative atomic masses: H = 1.0, C = 12.0, O = 16.0, Na = 23.0)",
+    "options": {
+      "A": "72.7",
+      "B": "55.9",
+      "C": "22.4",
+      "D": "16.8"
+    }
+  },
+  {
+    "question_id": "CE09_06",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following rust prevention method does NOT match with the iron-made object?",
+    "options": {
+      "A": "painting -> gate",
+      "B": "greasing -> machinery parts",
+      "C": "zinc plating -> food can",
+      "D": "chromium plating -> car bumper"
+    }
+  },
+  {
+    "question_id": "CE09_08",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "08",
+    "topic": "Redox and Cells",
+    "sub_topic": "Simple Chemical Cells",
+    "question_type": "Multiple-Choice",
+    "question_text": "Directions: Q.8 (CE09_08) and Q.9 (CE09_09) refer to the following diagram.\n\n![Cell layout](assets/images/CE09_08.png)\n\nWhich of the following observations can be made in the above set-up?",
+    "options": {
+      "A": "There is no observable change.",
+      "B": "Gas bubbles appear on the zinc plate.",
+      "C": "Gas bubbles appear on the copper plate.",
+      "D": "The sulphuric acid gradually turns blue."
+    }
+  },
+  {
+    "question_id": "CE09_09",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "09",
+    "topic": "Redox and Cells",
+    "sub_topic": "Simple Chemical Cells",
+    "question_type": "Multiple-Choice",
+    "question_text": "What will occur when the circuit is closed in the setup from Q.8 (CE09_08)?",
+    "options": {
+      "A": "Both metal plates gradually dissolve.",
+      "B": "The sulphuric acid gradually turns blue.",
+      "C": "The hydrogen ions in the solution are reduced to hydrogen gas.",
+      "D": "Electrons flow from the copper plate to the zinc plate in the external circuit."
+    }
+  },
+  {
+    "question_id": "CE09_20",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "20",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following half equations are involved when iron rusts?\n\n(1) Fe $\\longrightarrow$ Fe<sup>3+</sup> + 3e<sup>-</sup>\n\n(2) Fe $\\longrightarrow$ Fe<sup>2+</sup> + 2e<sup>-</sup>\n\n(3) Fe<sup>2+</sup> $\\longrightarrow$ Fe<sup>3+</sup> + e<sup>-</sup>",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE09_33",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "33",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "An oxide of metal M reacts completely with carbon to give 12.6g of metal M and 2.38dm<sup>3</sup> of carbon dioxide measured at room temperature and pressure. What is the chemical formula of the oxide?\n\n(Relative atomic masses: M = 63.5, O = 16.0; Molar volume of gas at room temperature and pressure = 24dm<sup>3</sup>)",
+    "options": {
+      "A": "MO",
+      "B": "MO<sub>2</sub>",
+      "C": "M<sub>2</sub>O",
+      "D": "M<sub>2</sub>O<sub>3</sub>"
+    }
+  },
+  {
+    "question_id": "CE09_41",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "41",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Anodized aluminium is more commonly used than iron for making window frames. This is because:\n\n(1) the cost for extracting aluminium is lower than the cost for extracting iron.\n\n(2) anodized aluminium is more corrosion resistant than iron.\n\n(3) anodized aluminium is harder than iron.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE09_46",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "46",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following information is needed in order to deduce the molecular formula of a compound from its empirical formula?\n\n(1) relative molecular mass of the compound\n\n(2) percentage by mass of each constituent element\n\n(3) relative atomic mass of each constituent element",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE09_47",
+    "exam": "CE",
+    "year": "2009",
+    "question_no": "47",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning the anodization of an aluminium object are correct?\n\n(1) The electrolyte used can be dilute sulphuric acid.\n\n(2) A layer of aluminium oxide is formed on the surface of the object.\n\n(3) The aluminium object should be connected to the negative terminal of the power supply.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE10_03",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Compounds of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "X<sup>2+</sup> ion has an electronic arrangement of 2.8.8. Which of the following statements concerning this carbonate of X is INCORRECT?",
+    "options": {
+      "A": "It is a white solid.",
+      "B": "It is insoluble in water.",
+      "C": "It decomposes on heating.",
+      "D": "It produces a brick red flame in flame test."
+    }
+  },
+  {
+    "question_id": "CE10_04",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Assuming that the total volume of 20 drops of water is 1.0 cm<sup>3</sup>, what is the number of molecules in 1 drop of water?\n\n(Avogadro's constant = 6.02 × 10<sup>23</sup> mol<sup>-1</sup>; density of water = 1.0 g cm<sup>-3</sup>; Relative atomic masses: H = 1.0, O = 16.0)",
+    "options": {
+      "A": "1.7 x 10<sup>21</sup>",
+      "B": "3.3 x 10<sup>21</sup>",
+      "C": "3.0 x 10<sup>22</sup>",
+      "D": "3.3 x 10<sup>22</sup>"
+    }
+  },
+  {
+    "question_id": "CE10_06",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following components of air is NOT obtained industrially from fractional distillation of liquid air?",
+    "options": {
+      "A": "Ar",
+      "B": "CO<sub>2</sub>(g)",
+      "C": "N<sub>2</sub>(g)",
+      "D": "O<sub>2</sub>(g)"
+    }
+  },
+  {
+    "question_id": "CE10_08",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "08",
+    "topic": "Chemistry Basics",
+    "sub_topic": "Atomic Structure",
+    "question_type": "Multiple-Choice",
+    "question_text": "Naturally occurring magnesium has three isotopes: <sup>24</sup>Mg, <sup>25</sup>Mg and <sup>26</sup>Mg. The relative abundance of the <sup>25</sup>Mg isotope is 10%. What is the relative abundance of the <sup>26</sup>Mg isotope?\n\n(Relative atomic mass: Mg = 24.3)",
+    "options": {
+      "A": "10%",
+      "B": "15%",
+      "C": "23%",
+      "D": "85%"
+    }
+  },
+  {
+    "question_id": "CE10_14",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "14",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "What mass of methane upon complete combustion gives 0.90g of water?\n\n(Relative atomic masses: H = 1.0, C = 12.0, O = 16.0)",
+    "options": {
+      "A": "0.40g",
+      "B": "0.45g",
+      "C": "0.75g",
+      "D": "0.80g"
+    }
+  },
+  {
+    "question_id": "CE10_16",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "16",
+    "topic": "Chemistry Basics",
+    "sub_topic": "Laboratory Techniques",
+    "question_type": "Multiple-Choice",
+    "question_text": "A boiling tube contains hot saturated copper(II) sulphate solution. Large crystals of the salt can be obtained by",
+    "options": {
+      "A": "placing the boiling tube in a test tube rack on a bench.",
+      "B": "placing the boiling tube under running tap water.",
+      "C": "placing the boiling tube in a ice-water bath.",
+      "D": "heating the solution to dryness."
+    }
+  },
+  {
+    "question_id": "CE10_21",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "21",
+    "topic": "Metals",
+    "sub_topic": "Compounds of Metals",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following substances contain(s) mainly calcium carbonate?\n\n(1) rock salt\n\n(2) limestone\n\n(3) oyster shell",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE10_22",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "22",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning potassium and calcium is/are correct?\n\n(1) The reducing power of potassium is stronger than that of calcium.\n\n(2) The hardness of potassium is higher than that of calcium.\n\n(3) The density of potassium is greater than that of calcium.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE10_26",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "26",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following safety measures should be taken when investigating the reaction between sodium and water?\n\n(1) Use forceps to pick sodium.\n\n(2) Use a small piece of sodium.\n\n(3) Use a small amount of water.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "CE10_23",
+    "exam": "CE",
+    "year": "2010",
+    "question_no": "23",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "A certain oxide of manganese contains 49.5% of manganese by mass. What is the empirical formula of this oxide?\n\n(Relative atomic masses: O = 16.0, Mn = 54.9)",
+    "options": {
+      "A": "MnO",
+      "B": "MnO<sub>2</sub>",
+      "C": "Mn<sub>2</sub>O<sub>2</sub>",
+      "D": "Mn<sub>2</sub>O<sub>7</sub>"
+    }
+  },
+  {
+    "question_id": "CE11_04",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "One mole of ethane and one mole of ethene have the same",
+    "options": {
+      "A": "mass.",
+      "B": "number of atoms.",
+      "C": "number of molecules.",
+      "D": "number of bonded electrons."
+    }
+  },
+  {
+    "question_id": "CE11_08",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "An ore contains 80% of the zinc sulphate by mass. Assuming that the other components in this ore do not contain zinc, what mass of the ore is required to extract 0.70g of zinc?\n\n(Relative atomic masses: S = 32.1, Zn = 65.4)",
+    "options": {
+      "A": "0.88g",
+      "B": "1.04g",
+      "C": "1.30g",
+      "D": "1.76g"
+    }
+  },
+  {
+    "question_id": "CE11_23",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "23",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "In an experiment, excess zinc granules are added to a solution containing copper(II) ions and magnesium ions. After complete reaction, the reaction mixture is filtered. Which of the following statements concerning the experiment is/are correct?\n\n(1) The residue contains magnesium metal.\n\n(2) The residue contains copper metal.\n\n(3) The filtrate contains zinc ions.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "CE11_30",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "30",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** When excess magnesium ribbons are added to iron(II) sulphate solution, the solution gradually changes from pale green to yellow.\n\n**2nd statement:** When magnesium ribbons are added to iron(II) sulphate solution, a displacement reaction occurs.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is true but the 2nd statement is false.",
+      "D": "The 1st statement is false but the 2nd statement is true."
+    }
+  },
+  {
+    "question_id": "CE11_36",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "36",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "In order to prevent rusting, zinc blocks can be attached to the surface of steel ships. This is because",
+    "options": {
+      "A": "zinc is stronger oxidizing agent than iron.",
+      "B": "zinc prevents iron from losing electrons.",
+      "C": "zinc separates iron from air and water.",
+      "D": "zinc removes oxygen from rust."
+    }
+  },
+  {
+    "question_id": "CE11_38",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "38",
+    "topic": "Metals",
+    "sub_topic": "Reacting masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Hydrocarbon X contains 80% of carbon by mass. What is the empirical formula of X?\n\n(Relative atomic masses: H = 1.0, C = 12.0)",
+    "options": {
+      "A": "CH",
+      "B": "CH<sub>2</sub>",
+      "C": "CH<sub>3</sub>",
+      "D": "CH<sub>4</sub>"
+    }
+  },
+  {
+    "question_id": "CE11_46",
+    "exam": "CE",
+    "year": "2011",
+    "question_no": "46",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following are the advantages of using anodized aluminium to make drink cans?\n\n(1) The drink cans can be dyed more easily.\n\n(2) The hardness of the drink cans can be increased.\n\n(3) The corrosion resistance of the drink cans can be enhanced.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "DSE11SP_05",
+    "exam": "DSE Special",
+    "year": "2011",
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Rust indicator containing potassium hexacyanoferrate(III) solution was poured into the following glass dishes to cover the iron nails, which were wrapped with different metal strips. The dishes were allowed to stand in air for some time.\n\n<table style='width:100%; border-collapse:collapse;'><tr><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_05_1.png' alt='dish 1' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>silver strip dish 1</div></td><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_05_2.png' alt='dish 2' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>zinc strip dish 2</div></td><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_05_3.png' alt='dish 3' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>copper strip dish 3</div></td><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_05_4.png' alt='dish 4' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>magnesium strip dish 4</div></td></tr></table>\n\nIf the iron nail rusts, what would the color of the rust indicator be around the nail?",
+    "options": {
+      "A": "Yellow",
+      "B": "Brown",
+      "C": "Red",
+      "D": "Blue"
+    }
+  },
+  {
+    "question_id": "DSE11SP_06",
+    "exam": "DSE Special",
+    "year": "2011",
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Rust indicator containing potassium hexacyanoferrate(III) solution was poured into the following glass dishes to cover the iron nails, which were wrapped with different metal strips. The dishes were allowed to stand in air for some time.\n\n<table style='width:100%; border-collapse:collapse;'><tr><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_06_1.png' alt='dish 1' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>silver strip dish 1</div></td><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_06_2.png' alt='dish 2' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>zinc strip dish 2</div></td><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_06_3.png' alt='dish 3' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>copper strip dish 3</div></td><td style='width:25%; text-align:center; vertical-align:top; padding:4px;'><img src='assets/images/DSE11SP_06_4.png' alt='dish 4' style='max-width:100%; height:auto; display:block; margin:0 auto 4px;'/><div style='font-style:italic; margin-top:4px;'>magnesium strip dish 4</div></td></tr></table>\n\nIn which of the dishes would the iron nail rust?",
+    "options": {
+      "A": "Dish 1 only",
+      "B": "Dish 2 only",
+      "C": "Dish 1 and Dish 3 only",
+      "D": "Dish 2 and Dish 4 only"
+    }
+  },
+  {
+    "question_id": "DSE12_03",
+    "exam": "DSE",
+    "year": 2012,
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "In an oxide of metal M, the mass percentage of M is 55.0%. What is the chemical formula of this oxide? (Relative atomic masses: O = 16.0, M = 39.1)",
+    "options": {
+      "A": "MO<sub>2</sub>",
+      "B": "M<sub>2</sub>O",
+      "C": "M<sub>2</sub>O<sub>2</sub>",
+      "D": "M<sub>2</sub>O<sub>3</sub>"
+    }
+  },
+  {
+    "question_id": "DSE12_09",
+    "exam": "DSE",
+    "year": 2012,
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning an aluminium ore consisting mainly of Al<sub>2</sub>O<sub>3</sub> is correct? (Relative atomic masses: O = 16.0, Al = 27.0)",
+    "options": {
+      "A": "Carbon can be used to extract aluminium from this ore.",
+      "B": "The abundance of this ore in the earth crust is very low.",
+      "C": "This ore contains more than 55% of aluminium by mass.",
+      "D": "Aluminium can be extracted from this ore due to the advancement of technology in apply electricity."
+    }
+  },
+  {
+    "question_id": "DSE12_16",
+    "exam": "DSE",
+    "year": 2012,
+    "question_no": "16",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following combinations is/are correct?<br><table><tr><th style=\"padding: 8px; text-align: left;\">Object</th><th style=\"padding: 8px;\">Corresponding corrosion prevention method / principle</th></tr><tr><td style=\"padding: 8px; text-align: left;\">(1) Aluminium window frames</td><td style=\"padding: 8px;\">Cathodic protection</td></tr><tr><td style=\"padding: 8px; text-align: left;\">(2) Galvanized iron buckets</td><td style=\"padding: 8px;\">Sacrificial protection</td></tr><tr><td style=\"padding: 8px; text-align: left;\">(3) Tin-plated iron cans</td><td style=\"padding: 8px;\">Alloying</td></tr></table>",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "DSE13_23",
+    "exam": "DSE",
+    "year": 2013,
+    "question_no": "23",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** When iron and copper are separated immersed in hexane completely, iron corrodes faster than copper.\n\n **2nd statement:** Iron can be oxidized more readily than copper.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is false but the 2nd statement is true.",
+      "D": "Both statements are false."
+    }
+  },
+  {
+    "question_id": "DSE13_05",
+    "exam": "DSE",
+    "year": 2013,
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following methods can be used to obtain magnesium from magnesium compounds?",
+    "options": {
+      "A": "Electrolysis of a molten magnesium compound",
+      "B": "Electrolysis of an aqueous solution of a magnesium compound",
+      "C": "Heating magnesium oxide with carbon",
+      "D": "Heating magnesium oxide strongly"
+    }
+  },
+  {
+    "question_id": "DSE13_07",
+    "exam": "DSE",
+    "year": 2013,
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Both the <b>frame</b> and <b>gear system</b> of a bicycle are made of steel. Which of the following combinations can be used to prevent these parts of the bicycle from rusting?",
+    "options": {
+      "A": "<b>Frame</b>: painting, <b>Gear system</b>: greasing",
+      "B": "<b>Frame</b>: painting, <b>Gear system</b>: galvanizing",
+      "C": "<b>Frame</b>: tin-plating, <b>Gear system</b>: greasing",
+      "D": "<b>Frame</b>: tin-plating, <b>Gear system</b>: galvanizing"
+    }
+  },
+  {
+    "question_id": "DSE13_13",
+    "exam": "DSE",
+    "year": 2013,
+    "question_no": "13",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Titanium (Ti) is a metal. 2.66g of a sample of titanium powder is heated in excess oxygen until the metal is completely oxidized. The mass of the oxide formed is 4.44 g, which of the following is the empirical formula of the oxide formed? (Relative atomic masses: O = 16.0, Ti = 47.9)",
+    "options": {
+      "A": "TiO",
+      "B": "Ti<sub>2</sub>O<sub>3</sub>",
+      "C": "Ti<sub>3</sub>O<sub>4</sub>",
+      "D": "TiO<sub>2</sub>"
+    }
+  },
+  {
+    "question_id": "DSE13_06",
+    "exam": "DSE",
+    "year": 2013,
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the set-ups shown below can best be used to anodize an aluminum object?",
+    "options": {
+      "A": "![Set-up A](assets/images/DSE13_06_A.png)",
+      "B": "![Set-up B](assets/images/DSE13_06_B.png)",
+      "C": "![Set-up C](assets/images/DSE13_06_C.png)",
+      "D": "![Set-up D](assets/images/DSE13_06_D.png)"
+    }
+  },
+  {
+    "question_id": "DSE13_19",
+    "exam": "DSE",
+    "year": 2013,
+    "question_no": "19",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements about limestone is/are correct?\n\n(1) It gives a golden yellow flame in a flame test.\n\n(2) It gives a colorless gas when heated strongly.\n\n(3) It dissolves in dilute sulphuric acid to give a clear solution.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "DSE14_03",
+    "exam": "DSE",
+    "year": 2014,
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "The diagram below shows three iron nails of the same size and shape each immersed in a liquid.\n\n<div class=\"image-row\">\n<div class=\"image-box\"><img src=\"assets/images/DSE14_03_1.png\" alt=\"Liquid X\"/><div class=\"image-caption\">Liquid X</div></div>\n<div class=\"image-box\"><img src=\"assets/images/DSE14_03_2.png\" alt=\"Liquid Y\"/><div class=\"image-caption\">Liquid Y</div></div>\n<div class=\"image-box\"><img src=\"assets/images/DSE14_03_3.png\" alt=\"Liquid Z\"/><div class=\"image-caption\">Liquid Z</div></div>\n</div>\n\nWhich of the following arrangements represents the ascending order of rate of corrosion of the iron nails?",
+    "options": {
+      "A": "Z < Y < X",
+      "B": "Y < Z < X",
+      "C": "Z < X < Y",
+      "D": "X < Z < Y"
+    }
+  },
+  {
+    "question_id": "DSE14_04",
+    "exam": "DSE",
+    "year": 2014,
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Refer to the following chemical equation: \n\nFe<sub>2</sub>O<sub>3</sub>(s) + 3CO(g) $\\longrightarrow$ 2Fe(s) + 3CO<sub>2</sub>(g)\n\n N moles of Fe<sub>2</sub>O<sub>3</sub> are allowed to react with 2 N moles of CO under suitable conditions until the reaction stops. How many moles of Fe are formed?",
+    "options": {
+      "A": "N",
+      "B": "2 N",
+      "C": "2/3 N",
+      "D": "4/3 N"
+    }
+  },
+  {
+    "question_id": "DSE14_05",
+    "exam": "DSE",
+    "year": 2014,
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "Hydrated salt X·nH₂O contains 51.16% of water by mass. Given that the molar mass of X is 120.3g, what is n? (Relative atomic masses: H = 1.0, O = 16.0)",
+    "options": {
+      "A": "2",
+      "B": "5",
+      "C": "7",
+      "D": "10"
+    }
+  },
+  {
+    "question_id": "DSE14_18",
+    "exam": "DSE",
+    "year": 2014,
+    "question_no": "18",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "In an experiment, a small piece of potassium is added to a trough of water containing phenolphthalein. Which of the following statements concerning the experiment are correct?\n\n(1) An exothermic reaction occurs.\n\n(2) A colorless solution is formed.\n\n(3) The metal burns with a lilac flame.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "DSE14_14",
+    "exam": "DSE",
+    "year": 2014,
+    "question_no": "14",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "As shown in the diagram below, the glowing splint relights when solid Z is heated. Which of the following chemicals may Z be?![Apparatus Diagram](assets/images/DSE14_14.png)",
+    "options": {
+      "A": "HgO",
+      "B": "Al<sub>2</sub>O<sub>3</sub>",
+      "C": "CaCO<sub>3</sub>",
+      "D": "MgCO<sub>3</sub>"
+    }
+  },
+  {
+    "question_id": "DSE15_02",
+    "exam": "DSE",
+    "year": 2015,
+    "question_no": "02",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following processes would NOT give oxygen?",
+    "options": {
+      "A": "Heating mercury(II) oxide strongly",
+      "B": "Electrolysis of dilute sulphuric acid",
+      "C": "Fractional distillation of liquefied air",
+      "D": "Passing steam over heated magnesium"
+    }
+  },
+  {
+    "question_id": "DSE15_05",
+    "exam": "DSE",
+    "year": 2015,
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "A gel containing NaCl(aq), K<sub>3</sub>Fe(CN)<sub>6</sub>(aq) and phenolphthalein is yellow in color. An iron nail is put into the gel and corrodes after a period of time. Which of the following colors would NOT be observed in the gel after the iron nail corrodes?",
+    "options": {
+      "A": "Blue",
+      "B": "Pink",
+      "C": "Grey",
+      "D": "Yellow"
+    }
+  },
+  {
+    "question_id": "DSE15_07",
+    "exam": "DSE",
+    "year": 2015,
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following set-ups:\n\n<div class=\"image-grid\">\n<div class=\"image-box\"><img src=\"assets/images/DSE15_07_1.png\" alt=\"Set-up 1\"/><div class=\"image-caption\">(1) Set-up 1</div></div>\n<div class=\"image-box\"><img src=\"assets/images/DSE15_07_2.png\" alt=\"Set-up 2\"/><div class=\"image-caption\">(2) Set-up 2</div></div>\n<div class=\"image-box\"><img src=\"assets/images/DSE15_07_3.png\" alt=\"Set-up 3\"/><div class=\"image-caption\">(3) Set-up 3</div></div>\n<div class=\"image-box\"><img src=\"assets/images/DSE15_07_4.png\" alt=\"Set-up 4\"/><div class=\"image-caption\">(4) Set-up 4</div></div>\n</div>\n\nWhich hook would corrode first?",
+    "options": {
+      "A": "Iron hook (1)",
+      "B": "Iron hook (2)",
+      "C": "Copper hook (3)",
+      "D": "Copper hook (4)"
+    }
+  },
+  {
+    "question_id": "DSE15_21",
+    "exam": "DSE",
+    "year": 2015,
+    "question_no": "21",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following observations would be expected when some calcium granules are put in cold water inside a test tube?\n\n(1) A cloudy mixture is formed.\n\n(2) The test tube becomes warm.\n\n(3) Colourless gas bubbles are formed.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "DSE16_03",
+    "exam": "DSE",
+    "year": 2016,
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the following information concerning metal Y:\n\n(1) Y reacts vigorously with water.\n\n(2) Y forms an oxide with chemical formula Y<sub>2</sub>O.\n\n(3) An atom of Y has five occupied electron shells.<br><br>Y may be:",
+    "options": {
+      "A": "silver (Ag).",
+      "B": "caesium (Cs).",
+      "C": "strontium (Sr).",
+      "D": "rubidium (Rb)."
+    }
+  },
+  {
+    "question_id": "DSE16_04",
+    "exam": "DSE",
+    "year": 2016,
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the experimental set-up.![Experiment Diagram](https://cdn-mineru.openxlab.org.cn/result/2026-06-21/481e82cb-4673-429e-8016-e8bfeb3d3c80/8d4cd972ed0ed44477fa926e5089ccf51c6ceea6ac0d69e9e805ffa1a50baed3.jpg) Which of the following would NOT be X?",
+    "options": {
+      "A": "Iron",
+      "B": "Zinc",
+      "C": "Copper",
+      "D": "Magnesium"
+    }
+  },
+  {
+    "question_id": "DSE16_05",
+    "exam": "DSE",
+    "year": 2016,
+    "question_no": "05",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Tin plating is used to prevent iron cans from rusting because:",
+    "options": {
+      "A": "tin provides sacrificial protection to iron.",
+      "B": "tin layer prevent iron from exposure to air.",
+      "C": "tin is higher than iron in the metal reactivity series.",
+      "D": "tin and iron form an alloy which does not corrode."
+    }
+  },
+  {
+    "question_id": "DSE16_09",
+    "exam": "DSE",
+    "year": 2016,
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "1 mol of a hydrocarbon requires 9 mol of oxygen for complete combustion. Which of the following may be this hydrocarbon?",
+    "options": {
+      "A": "C<sub>6</sub>H<sub>6</sub>",
+      "B": "C<sub>6</sub>H<sub>10</sub>",
+      "C": "C<sub>6</sub>H<sub>12</sub>",
+      "D": "C<sub>6</sub>H<sub>14</sub>"
+    }
+  },
+  {
+    "question_id": "DSE16_23",
+    "exam": "DSE",
+    "year": 2016,
+    "question_no": "23",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "**1st statement:** During anodization, the aluminium oxide on the surface of aluminium is reduced to metal.\n\n **2nd statement:** The corrosion resistance of aluminium can be enhanced by anodization.",
+    "options": {
+      "A": "Both statements are true and the 2nd statement is a correct explanation of the 1st statement.",
+      "B": "Both statements are true but the 2nd statement is NOT a correct explanation of the 1st statement.",
+      "C": "The 1st statement is false but the 2nd statement is true.",
+      "D": "Both statements are false."
+    }
+  },
+  {
+    "question_id": "DSE17_03",
+    "exam": "DSE",
+    "year": 2017,
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "A hydrocarbon burns completely in oxygen to give 17.6g of carbon dioxide and 3.6g of water. Which of the following is the empirical formula of the hydrocarbon?",
+    "options": {
+      "A": "CH",
+      "B": "CH<sub>2</sub>",
+      "C": "C<sub>2</sub>H<sub>2</sub>",
+      "D": "C<sub>2</sub>H<sub>5</sub>"
+    }
+  },
+  {
+    "question_id": "DSE17_09",
+    "exam": "DSE",
+    "year": 2017,
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following processes would NOT produce metal?",
+    "options": {
+      "A": "Heating zinc oxide",
+      "B": "Heating copper(II) oxide with carbon",
+      "C": "Electrolysis of molten lithium chloride",
+      "D": "Heating iron(III) oxide with carbon monoxide"
+    }
+  },
+  {
+    "question_id": "DSE17_13",
+    "exam": "DSE",
+    "year": 2017,
+    "question_no": "13",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "In which of the following cases would the iron nail corrode fastest?",
+    "options": {
+      "A": "![Case A](assets/images/DSE17_13_A.png)",
+      "B": "![Case B](assets/images/DSE17_13_B.png)",
+      "C": "![Case C](assets/images/DSE17_13_C.png)",
+      "D": "![Case D](assets/images/DSE17_13_D.png)"
+    }
+  },
+  {
+    "question_id": "DSE17_19",
+    "exam": "DSE",
+    "year": 2017,
+    "question_no": "19",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning anhydrous copper(II) sulphate powder are correct?\n\n(1) It is white in color.\n\n(2) It dissolves in water to give a blue solution.\n\n(3) It can be obtained from heating hydrated copper(II) sulphate crystals.",
+    "options": {
+      "A": "(1) and (2) only",
+      "B": "(1) and (3) only",
+      "C": "(2) and (3) only",
+      "D": "(1), (2) and (3)"
+    }
+  },
+  {
+    "question_id": "DSE18_03",
+    "exam": "DSE",
+    "year": 2018,
+    "question_no": "03",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "A certain mass of a sample of Ag<sub>2</sub>O(s) is strongly heated in a test tube. Which of the following shows the relationships of the mass of the contents (m) in the test tube with time (t) from the start of heating?",
+    "options": {
+      "A": "![Graph A](assets/images/DSE18_03_A.png)",
+      "B": "![Graph B](assets/images/DSE18_03_B.png)",
+      "C": "![Graph C](assets/images/DSE18_03_C.png)",
+      "D": "![Graph D](assets/images/DSE18_03_D.png)"
+    }
+  },
+  {
+    "question_id": "DSE18_04",
+    "exam": "DSE",
+    "year": 2018,
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "If 8.0g of sulphur dioxide gas contains n molecules, how many molecules does 2.0g of oxygen gas contain?",
+    "options": {
+      "A": "2.0 n",
+      "B": "4.0 n",
+      "C": "0.25 n",
+      "D": "0.50 n"
+    }
+  },
+  {
+    "question_id": "DSE18_06",
+    "exam": "DSE",
+    "year": 2018,
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Dilute sodium hydroxide solution is added to a 0.1 M solution until in excess. Which of the following combinations is correct?",
+    "options": {
+      "A": "Zinc sulphate | White precipitate formed (soluble in excess)",
+      "B": "Calcium nitrate | White precipitate formed",
+      "C": "Lead(II) nitrate | Yellow precipitate formed",
+      "D": "Iron(III) sulphate | Dirty green precipitate formed"
+    }
+  },
+  {
+    "question_id": "DSE18_07",
+    "exam": "DSE",
+    "year": 2018,
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following statements concerning iron and magnesium is correct?",
+    "options": {
+      "A": "Iron is ductile but magnesium is not.",
+      "B": "Iron corrodes less readily than magnesium.",
+      "C": "The abundance of magnesium is higher than that of iron in the earth crust.",
+      "D": "Both magnesium and iron can have more than one oxidation number in their oxides."
+    }
+  },
+  {
+    "question_id": "DSE18_09",
+    "exam": "DSE",
+    "year": 2018,
+    "question_no": "09",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "X, Y and Z are different metals. When they are placed separately in NaCl(aq), only Y gives colorless gas bubbles. When each of their oxides is heated strongly, only the oxide of X gives a colorless gas. Which of the following shows the decreasing order of reactivity of these three metals?",
+    "options": {
+      "A": "Y > Z > X",
+      "B": "X > Y > Z",
+      "C": "Y > X > Z",
+      "D": "Z > Y > X"
+    }
+  },
+  {
+    "question_id": "DSE19_06",
+    "exam": "DSE",
+    "year": 2019,
+    "question_no": "06",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "2.53g of NaHCO<sub>3</sub>(s) was heated until no further changes and 1.59g of a solid remained. Which of the following equations matches with the experimental result? (Relative atomic masses: H = 1.0, C = 12.0, O = 16.0, Na = 23.0)",
+    "options": {
+      "A": "NaHCO<sub>3</sub>(s) $\\longrightarrow$ NaOH(s) + CO<sub>2</sub>(g)",
+      "B": "2NaHCO<sub>3</sub>(s) $\\longrightarrow$ Na<sub>2</sub>O<sub>2</sub>(s) + 2CO<sub>2</sub>(g) + H<sub>2</sub>(g)",
+      "C": "2NaHCO<sub>3</sub>(s) $\\longrightarrow$ Na<sub>2</sub>CO<sub>3</sub>(s) + H<sub>2</sub>O(g) + CO<sub>2</sub>(g)",
+      "D": "2NaHCO<sub>3</sub>(s) $\\longrightarrow$ Na<sub>2</sub>O(s) + H<sub>2</sub>O(g) + 2CO<sub>2</sub>(g)"
+    }
+  },
+  {
+    "question_id": "DSE19_08",
+    "exam": "DSE",
+    "year": 2019,
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Reacting Masses",
+    "question_type": "Multiple-Choice",
+    "question_text": "39.2g of an oxide of rubidium (Rb) contains 28.5g of rubidium. What is the empirical formula of this oxide? (Relative atomic masses: O = 16.0, Rb = 85.5)",
+    "options": {
+      "A": "RbO",
+      "B": "RbO<sub>2</sub>",
+      "C": "Rb<sub>2</sub>O",
+      "D": "Rb<sub>2</sub>O<sub>2</sub>"
+    }
+  },
+  {
+    "question_id": "DSE19_15",
+    "exam": "DSE",
+    "year": 2019,
+    "question_no": "15",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following methods can slow down the corrosion of an iron-made object?\n\n(1) Connect it to a piece of lead.\n\n(2) Plate a layer of copper coating completely onto its surface.\n\n(3) Connect it to the cathode of a chemical cell.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "DSE19_17",
+    "exam": "DSE",
+    "year": 2019,
+    "question_no": "17",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following metal oxides can be reduced to a metal when heated with carbon using a Bunsen burner?\n\n(1) Lead(II) oxide\n\n(2) Magnesium oxide\n\n(3) Copper(II) oxide",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "DSE20_07",
+    "exam": "DSE",
+    "year": 2020,
+    "question_no": "07",
+    "topic": "Metals",
+    "sub_topic": "Occurrence and Extraction",
+    "question_type": "Multiple-Choice",
+    "question_text": "Refer to the information in the table below:<br><table><tr><th>Material</th><th>Rank order of Hardness<br>(1 = hardest)</th><th>Density / g cm<sup>-3</sup></th><th>Rank order of Price<br>(1 = cheapest)</th></tr><tr><td>P</td><td>4</td><td>8.9</td><td>4</td></tr><tr><td>Q</td><td>3</td><td>7.8</td><td>1</td></tr><tr><td>R</td><td>2</td><td>10.5</td><td>3</td></tr><tr><td>S</td><td>1</td><td>2.7</td><td>2</td></tr></table><br>Which is the best material to make aircraft body?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    }
+  },
+  {
+    "question_id": "DSE20_08",
+    "exam": "DSE",
+    "year": 2020,
+    "question_no": "08",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Consider the experimental set-up.![Rust Test Set-Up](assets/images/DSE20_08.png) In which of the combinations would the iron nail rust the fastest?",
+    "options": {
+      "A": "Gas X: hydrogen, Liquid Y: petrol",
+      "B": "Gas X: hydrogen, Liquid Y: distilled water",
+      "C": "Gas X: oxygen, Liquid Y: petrol",
+      "D": "Gas X: oxygen, Liquid Y: distilled water"
+    }
+  },
+  {
+    "question_id": "DSE20_15",
+    "exam": "DSE",
+    "year": 2020,
+    "question_no": "15",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "The observations of heating three metal carbonates are shown below:<br><table><tr><th>Metal carbonate</th><th>Observation</th></tr><tr><td>X<sub>2</sub>CO<sub>3</sub></td><td>A gas was given out and a shiny silvery solid was formed.</td></tr><tr><td>Y<sub>2</sub>CO<sub>3</sub></td><td>There was no observable change.</td></tr><tr><td>ZCO<sub>3</sub></td><td>A gas was given out and a yellow solid was formed.</td></tr></table><br>Which of the following shows the decreasing order of reactivity of the metals?",
+    "options": {
+      "A": "Z > Y > X",
+      "B": "Y > X > Z",
+      "C": "Z > X > Y",
+      "D": "Y > Z > X"
+    }
+  },
+  {
+    "question_id": "DSE20_17",
+    "exam": "DSE",
+    "year": 2020,
+    "question_no": "17",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Which of the following ways is / are acceptable in the storage of the chemical concerned?\n\n(1) Store concentrated H<sub>2</sub>SO<sub>4</sub>(l) in a copper container.\n\n(2) Store concentrated AgNO<sub>3</sub>(aq) in a brown glass container.\n\n(3) Store concentrated Pb(NO<sub>3</sub>)<sub>2</sub>(aq) in an iron container.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  },
+  {
+    "question_id": "DSE21_04",
+    "exam": "DSE",
+    "year": 2021,
+    "question_no": "04",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "M, Q and R are three different metals. When their oxides are separately heated, only the oxide of M gives a metallic lustre. When their carbonates are separately heated with a Bunsen burner, only the carbonate of R gives no observable changes. Which of the following shows the increasing order of reactivity of the metals?",
+    "options": {
+      "A": "R < Q < M",
+      "B": "R < M < Q",
+      "C": "M < R < Q",
+      "D": "M < Q < R"
+    }
+  },
+  {
+    "question_id": "DSE21_18",
+    "exam": "DSE",
+    "year": 2021,
+    "question_no": "18",
+    "topic": "Metals",
+    "sub_topic": "Corrosion and Protection",
+    "question_type": "Multiple-Choice",
+    "question_text": "Both aluminium and iron form oxides on their surfaces when they are exposed in air. The oxide of aluminium can prevent the aluminium from further corrosion, but the oxide of iron cannot prevent the iron from further corrosion. What is / are the reason(s)?\n\n(1) The oxide of aluminium adheres firmly on the aluminium surface while the oxide of iron adheres loosely on the iron surface.\n\n(2) The oxide of aluminium is insoluble in water while the oxide of iron is soluble in water.\n\n(3) The oxide of aluminium has a giant ionic structure while the oxide of iron does not.",
+    "options": {
+      "A": "(1) only",
+      "B": "(2) only",
+      "C": "(1) and (3) only",
+      "D": "(2) and (3) only"
+    }
+  }
+]

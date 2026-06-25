@@ -172,17 +172,191 @@
             height: auto !important;
             margin-top: 5px;
         }
+        .filter-panel {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+            align-items: start;
+        }
+        .filter-control {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 220px;
+        }
+        .filter-control label {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #333;
+        }
+        .filter-control select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            background: #fff;
+            min-width: 220px;
+            max-width: 100%;
+        }
+        .reset-button {
+            padding: 10px 14px;
+            border: 1px solid #d9534f;
+            background: #f9e2e2;
+            color: #a94442;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+            min-width: 140px;
+            justify-self: start;
+            align-self: end;
+        }
+        .reset-button:hover {
+            background: #f3c2c2;
+            transform: translateY(-1px);
+        }
+        /* Right-align marks like (1 mark), (2 marks) in structured questions */
+        .marks {
+            float: right;
+            font-weight: 600;
+            color: #333;
+            margin-left: 8px;
+        }
+        /* Ensure paragraphs containing floated marks clear correctly */
+        .question-text p {
+            overflow: auto;
+        }
     </style>
 </head>
 <body>
 
-    <h1>Chemistry : Public Exam Past Paper (HK)</h1>
+    <h1>Chemistry : Public Exam Questions</h1>
+    <div id="filter-panel" class="filter-panel"></div>
     <div id="questions-container"></div>
 
     <script>
         const container = document.getElementById('questions-container');
+        const filterPanel = document.getElementById('filter-panel');
+        let allQuestions = [];
+        let topicSubtopicMap = {};
+        const fixedYearOptions = Array.from({ length: 2025 - 1990 + 1 }, (_, i) => String(1990 + i));
+        const otherValue = 'Other';
+
+        function createFilterControl(name, labelText) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'filter-control';
+
+            const label = document.createElement('label');
+            label.htmlFor = name;
+            label.innerText = labelText;
+
+            const select = document.createElement('select');
+            select.id = name;
+            select.name = name;
+            select.innerHTML = '<option value="">All</option>';
+            select.addEventListener('change', applyFilters);
+
+            wrapper.appendChild(label);
+            wrapper.appendChild(select);
+            return { wrapper, select };
+        }
+
+        function normalizeOptionValue(value) {
+            return String(value || '').trim();
+        }
+
+        function updateSelectOptions(select, values) {
+            const currentValue = select.value;
+            const normalized = new Map();
+            values.forEach(value => {
+                const normalizedValue = normalizeOptionValue(value);
+                if (!normalizedValue) return;
+                const key = normalizedValue.toLowerCase();
+                if (!normalized.has(key)) {
+                    normalized.set(key, normalizedValue);
+                }
+            });
+            const uniqueValues = Array.from(normalized.values());
+            select.innerHTML = '<option value="">All</option>';
+            uniqueValues.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+            uniqueValues.forEach(value => {
+                const option = document.createElement('option');
+                option.value = value;
+                option.textContent = value;
+                select.appendChild(option);
+            });
+            if (currentValue && uniqueValues.includes(currentValue)) {
+                select.value = currentValue;
+            }
+        }
+
+        function getUniqueValues(questions, field) {
+            return Array.from(new Set(questions
+                .map(q => q[field] || '')
+                .filter(Boolean)));
+        }
+
+        function buildTopicSubtopicMap(questions) {
+            topicSubtopicMap = {};
+            questions.forEach(q => {
+                const topic = q.topic || otherValue;
+                const subtopic = q.sub_topic || otherValue;
+                if (!topicSubtopicMap[topic]) {
+                    topicSubtopicMap[topic] = new Set();
+                }
+                topicSubtopicMap[topic].add(subtopic);
+            });
+        }
+
+        function getSubtopicsForTopic(topic) {
+            if (!topic || topic === otherValue) {
+                const results = new Set();
+                Object.values(topicSubtopicMap).forEach(subtopics => {
+                    subtopics.forEach(sub => results.add(sub));
+                });
+                return Array.from(results).filter(Boolean).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+            }
+            const subtopics = topicSubtopicMap[topic] || new Set();
+            return Array.from(subtopics).filter(Boolean).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+        }
+
+        function isOtherValue(value, knownValues) {
+            return !value || !knownValues.has(value);
+        }
+
+        function applyFilters() {
+            const selectedExam = document.getElementById('filter-exam').value;
+            const selectedYear = document.getElementById('filter-year').value;
+            const selectedType = document.getElementById('filter-question_type').value;
+            const selectedTopic = document.getElementById('filter-topic').value;
+            const selectedSubtopic = document.getElementById('filter-sub_topic').value;
+
+            const filtered = allQuestions.filter(q => {
+                if (selectedExam && q.exam !== selectedExam) return false;
+                if (selectedYear && q.year !== selectedYear) return false;
+                if (selectedType && q.question_type !== selectedType) return false;
+                const questionTopic = q.topic || otherValue;
+                const questionSubtopic = q.sub_topic || otherValue;
+                if (selectedTopic && questionTopic !== selectedTopic) return false;
+                if (selectedSubtopic && questionSubtopic !== selectedSubtopic) return false;
+                return true;
+            });
+
+            renderQuestions(filtered);
+        }
+
+        function clearQuestions() {
+            container.innerHTML = '';
+        }
 
         function renderQuestions(questionsData) {
+            clearQuestions();
+            if (!questionsData.length) {
+                container.innerHTML = '<p>No questions match the current filters.</p>';
+                return;
+            }
+
             questionsData.forEach(q => {
                 const card = document.createElement('div');
                 card.className = 'question-card';
@@ -201,7 +375,7 @@
                 const examText = q.exam || 'Exam';
                 const yearText = q.year || '';
                 const questionNoText = q.question_no ? `#${q.question_no}` : '';
-                detailBlock.innerText = `${examText} ${yearText}${questionNoText}`.trim();
+                detailBlock.innerText = `${examText} ${yearText} ${questionNoText}`.trim();
 
                 header.appendChild(topicBlock);
                 header.appendChild(detailBlock);
@@ -209,50 +383,94 @@
 
                 const textDiv = document.createElement('div');
                 textDiv.className = 'question-text';
-                textDiv.innerHTML = marked.parse(q.question_text);
+                textDiv.innerHTML = marked.parse(q.question_text || '');
                 card.appendChild(textDiv);
 
-                const optionsDiv = document.createElement('div');
-                optionsDiv.className = 'options-container';
+                const options = q.options || {};
+                const optionKeys = Object.keys(options);
+                if (optionKeys.length) {
+                    const optionsDiv = document.createElement('div');
+                    optionsDiv.className = 'options-container';
 
-                if (Object.values(q.options).some(val => val.includes('!['))) {
-                    optionsDiv.classList.add('options-grid-layout');
+                    if (optionKeys.some(key => String(options[key]).includes('!['))) {
+                        optionsDiv.classList.add('options-grid-layout');
+                    }
+
+                    optionKeys.forEach(key => {
+                        const value = options[key];
+                        const optItem = document.createElement('div');
+                        optItem.className = 'option-item';
+
+                        const optLabel = document.createElement('span');
+                        optLabel.className = 'option-label';
+                        optLabel.innerText = `${key}.`;
+
+                        const optText = document.createElement('span');
+                        optText.className = 'option-text';
+                        optText.innerHTML = marked.parseInline(String(value));
+
+                        optItem.appendChild(optLabel);
+                        optItem.appendChild(optText);
+                        optionsDiv.appendChild(optItem);
+                    });
+
+                    card.appendChild(optionsDiv);
                 }
 
-                for (const [key, value] of Object.entries(q.options)) {
-                    const optItem = document.createElement('div');
-                    optItem.className = 'option-item';
-
-                    const optLabel = document.createElement('span');
-                    optLabel.className = 'option-label';
-                    optLabel.innerText = `${key}.`;
-
-                    const optText = document.createElement('span');
-                    optText.className = 'option-text';
-                    optText.innerHTML = marked.parseInline(value);
-
-                    optItem.appendChild(optLabel);
-                    optItem.appendChild(optText);
-                    optionsDiv.appendChild(optItem);
-                }
-
-                card.appendChild(optionsDiv);
                 container.appendChild(card);
             });
         }
 
-        async function loadQuestions() {
-            try {
-                const response = await fetch('questions.json');
-                if (!response.ok) {
-                    throw new Error(`Failed to load questions.json: ${response.status} ${response.statusText}`);
-                }
-                const questionsData = await response.json();
-                renderQuestions(questionsData);
-            } catch (error) {
-                container.innerHTML = `<div style="color: red; font-weight: bold;">Error loading questions: ${error.message}</div>`;
-                console.error(error);
+        function createFilterPanel() {
+            const examControl = createFilterControl('filter-exam', 'Exam');
+            const yearControl = createFilterControl('filter-year', 'Year');
+            const typeControl = createFilterControl('filter-question_type', 'Question Type');
+            const topicControl = createFilterControl('filter-topic', 'Topic');
+            const subtopicControl = createFilterControl('filter-sub_topic', 'Sub-topic');
+
+            filterPanel.appendChild(examControl.wrapper);
+            filterPanel.appendChild(yearControl.wrapper);
+            filterPanel.appendChild(typeControl.wrapper);
+            filterPanel.appendChild(topicControl.wrapper);
+            filterPanel.appendChild(subtopicControl.wrapper);
+
+            topicControl.select.addEventListener('change', () => {
+                updateSubtopicFilter(topicControl.select.value);
+                applyFilters();
+            });
+
+            const resetButton = document.createElement('button');
+            resetButton.type = 'button';
+            resetButton.className = 'reset-button';
+            resetButton.innerText = 'Reset filters';
+            resetButton.addEventListener('click', () => {
+                [examControl.select, yearControl.select, typeControl.select, topicControl.select, subtopicControl.select].forEach(select => {
+                    select.value = '';
+                });
+                applyFilters();
+            });
+            filterPanel.appendChild(resetButton);
+        }
+
+        function updateSubtopicFilter(selectedTopic) {
+            const subtopicSelect = document.getElementById('filter-sub_topic');
+            const subtopics = getSubtopicsForTopic(selectedTopic);
+            updateSelectOptions(subtopicSelect, subtopics);
+            const allSubtopicOptions = ['All', ...subtopics, otherValue];
+            if (!allSubtopicOptions.includes(subtopicSelect.value)) {
+                subtopicSelect.value = '';
             }
+        }
+
+        function populateFilterOptions(questionsData) {
+            updateSelectOptions(document.getElementById('filter-exam'), getUniqueValues(questionsData, 'exam'));
+            updateSelectOptions(document.getElementById('filter-year'), fixedYearOptions);
+            const questionTypes = getUniqueValues(questionsData, 'question_type');
+            updateSelectOptions(document.getElementById('filter-question_type'), questionTypes);
+            updateSelectOptions(document.getElementById('filter-topic'), [...new Set([...getUniqueValues(questionsData, 'topic'), otherValue])]);
+            buildTopicSubtopicMap(questionsData);
+            updateSubtopicFilter(document.getElementById('filter-topic').value);
+            updateSelectOptions(document.getElementById('filter-sub_topic'), [...new Set([...getSubtopicsForTopic(''), otherValue])]);
         }
 
         async function loadQuestions() {
@@ -261,8 +479,11 @@
                 if (!response.ok) {
                     throw new Error(`Failed to load questions.json: ${response.status} ${response.statusText}`);
                 }
-                const questionsData = await response.json();
-                renderQuestions(questionsData);
+                allQuestions = await response.json();
+
+                createFilterPanel();
+                populateFilterOptions(allQuestions);
+                applyFilters();
 
                 if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
                     await window.MathJax.typesetPromise([container]);

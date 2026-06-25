@@ -2766,5 +2766,49 @@
       "C": "(1) and (3) only",
       "D": "(2) and (3) only"
     }
+  },
+  {
+    "question_id": "DSE22_11",
+    "exam": "DSE",
+    "year": 2022,
+    "question_no": "11",
+    "topic": "Redox and Cells",
+    "sub_topic": "Electrolysis",
+    "question_type": "Multiple-Choice",
+    "question_text": "In the electrolysis of 1.0 M CuSO<sub>4</sub>(aq), copper cathode and carbon anode are used. Which of the following combinations is correct?",
+    "options": {
+      "A": "<b>Cathode</b>: Copper dissolves; <b>Anode</b>: Oxygen is formed",
+      "B": "<b>Cathode</b>: Copper dissolves; <b>Anode</b>: Sulphur dioxide is formed",
+      "C": "<b>Cathode</b>: Copper is deposited; <b>Anode</b>: Oxygen is formed",
+      "D": "<b>Cathode</b>: Copper is deposited; <b>Anode</b>: Sulphur dioxide is formed"
+    }
+  },
+  {
+    "question_id": "DSE22_15",
+    "exam": "DSE",
+    "year": 2022,
+    "question_no": "15",
+    "topic": "Metals",
+    "sub_topic": "Reactivity",
+    "question_type": "Multiple-Choice",
+    "question_text": "P, Q and R are three different metals. When dilute HCl(aq) is added to these metals separately, only Q and R give a colourless gas. When zinc is added to aqueous solutions of their chlorides separately, only the chloride of R shows no observable change. Which of the following shows the increasing order of the reducing power of the metals?",
+    "options": {
+      "A": "R < Q < P",
+      "B": "Q < P < R",
+      "C": "P < Q < R",
+      "D": "P < R < Q"
+    }
+  }   
+,
+  {
+    "question_id": "DSE22_01",
+    "exam": "DSE",
+    "year": "2022",
+    "question_no": "01",
+    "topic": "Chemical Kinetics",
+    "sub_topic": "Rate equations",
+    "question_type": "Structured Question",
+    "question_text": "The chemical kinetics of the following reaction at a certain temperature was studied:\n\n<p>S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) + 2 H<sup>+</sup>(aq) → SO<sub>2</sub>(g) + S(s) + H<sub>2</sub>O(l)</p>\n\n<p>Several trials of an experiment were performed under the same experimental conditions, except varying the initial concentration of S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) (represented by [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)<sub>0</sub>]), to measure the initial rate of formation of S(s) (represented by r<sub>0</sub>). The following graph shows the experimental results obtained from these trials:</p>\n\n<ol type=\"i\">\n<li>What is meant by the term 'initial rate'? <span class=\"marks\">(1 mark)</span></li>\n<li>The rate equation for the reaction is shown below :<p>Rate = k [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)]<sup>a</sup> [H<sup>+</sup>(aq)]<sup>b</sup></p><p>Given that the concentration of H<sup>+</sup>(aq) used was much higher than that of S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) in each trial, explain why the above rate equation can be modified as shown below:</p><p>Rate = k' [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)]<sup>a</sup> where k' is regarded as a constant. <span class=\"marks\">(2 marks)</span></p></li>\n<li>By using the dotted lines in the graph above, deduce the order of reaction with respect to S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) <span class=\"marks\">(3 marks)</span></li>\n<li>The experiment was repeated at 25°C and 35°C separately, while other experimental conditions were the same. The rate constant of the reaction at 25°C is k<sub>1</sub> and the rate constant of the reaction at 35°C is k<sub>2</sub>. The ratio of k<sub>2</sub> to k<sub>1</sub> is 1.9 : 1.0. Calculate the activation energy of the reaction, in kJ mol.<p>(Gas constant R = 8.31 J K<sup>-1</sup> mol<sup>-1</sup>; Arrhenius equation: log k = constant -E<sub>a</sub> / 2.3RT)<span class=\"marks\">(2 marks)</span></p> </li>\n</ol>",
+    "options": {}
   }
 ]

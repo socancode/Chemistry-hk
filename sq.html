@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>full</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+
+    @media print {
+      html {
+        background-color: white;
+      }
+
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+
+      p,
+      h2,
+      h3 {
+        orphans: 3;
+        widows: 3;
+      }
+
+      h2,
+      h3,
+      h4 {
+        page-break-after: avoid;
+      }
+    }
+
+    p {
+      margin: 1em 0;
+    }
+
+    a {
+      color: #1a1a1a;
+    }
+
+    a:visited {
+      color: #1a1a1a;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin-top: 1.4em;
+    }
+
+    h5,
+    h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+
+    h6 {
+      font-weight: normal;
+    }
+
+    ol,
+    ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+
+    li>ol,
+    li>ul {
+      margin-top: 0;
+    }
+
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+
+    .sourceCode {
+      background-color: transparent;
+      overflow: visible;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+
+    table caption {
+      margin-bottom: 0.75em;
+    }
+
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+
+    #TOC li {
+      list-style: none;
+    }
+
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+
+    #TOC>ul {
+      padding-left: 0;
+    }
+
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+
+    code {
+      white-space: pre-wrap;
+    }
+
+    span.smallcaps {
+      font-variant: small-caps;
+    }
+
+    div.columns {
+      display: flex;
+      gap: min(4vw, 1.5em);
+    }
+
+    div.column {
+      flex: auto;
+      overflow-x: auto;
+    }
+
+    div.hanging-indent {
+      margin-left: 1.5em;
+      text-indent: -1.5em;
+    }
+
+    ul.task-list[class] {
+      list-style: none;
+    }
+
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+
+    table {
+      display: table;
+      overflow: auto;
+      max-width: 100%;
+      border-collapse: collapse;
+      page-break-inside: avoid;
+    }
+
+    table th {
+      text-align: center;
+      font-weight: bold;
+    }
+
+    table td,
+    table th {
+      border: 1px solid #dfe2e5;
+      padding: 6px 13px;
+    }
+
+    table tr {
+      background-color: #fff;
+      border-top: 1px solid #c6cbd1;
+    }
+
+    table tr:nth-child(2n) {
+      background-color: #f6f8fa;
+    }
+  </style>
+</head>
+
+<body>
+  <h2 id="structural-questions">Chemistry: Structural Questions</h2>
+
+  <h2 id="ce90_05a">CE90_05a</h2>
+  The set-up below was used to investigate the corrosion of iron:
+  <p><img role="img" aria-label="image" src="assets/images/CE90_05a_L_G.png" alt="image" width="80%" /></p>
+  After some time, the solution from each tube was tested with
+  potassium hexacyanoferrate(III) solution. It was found that corrosion of
+  iron occurred only in tubes A and B.
+  <ol type="i">
+    <li>
+      <p>State the colour change when the solution from tube A was tested
+        with potassium hexacyanoferrate(III)solution.</p>
+    </li>
+    <li>
+      <p>When the iron nail in the tube B corroded,</p>
+      <ol type="1">
+        <li>
+          <p>indicate what cation and anion were produced, and</p>
+        </li>
+        <li>
+          <p>write the half equation to show the formation of each
+            ion.</p>
+        </li>
+      </ol>
+    </li>
+    <li>
+      <p>In which of the tubes would bubbles of gas be observed? Write an
+        equation for the reaction involved.</p>
+    </li>
+    <li>
+      <p>In which of the tubes would bubbles of gas be observed? Write an
+        equation for the reaction involved.</p>
+    </li>
+    <li>
+      <p>Explain why corrosion of iron did not occur in</p>
+      <ol type="1">
+        <li>
+          <p>tube C.</p>
+        </li>
+        <li>
+          <p>tube D.</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+  <p>(9 marks)</p>
+
+  <h2 id="ce91_02c">CE91_02c</h2>
+  <p>Iron sheets can be tin-plated by electrolysis of either tin(II) or
+    tin(IV) compounds before they are used to make food cans.</p>
+  <ol start="3" type="i">
+    <li>
+      <p>Give one reason to explain why iron is first tin-plated before
+        food cans are made from it.</p>
+    </li>
+    <li>
+      <p>If the tin-plated iron sheet has been scratched to expose the
+        iron, can it still be used to make a food can? Explain.</p>
+    </li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="ce91_04a">CE91_04a</h2>
+  <p>A student used the following set-up to determine the empirical
+    formula of an oxide of iron.</p>
+  <p><img role="img" aria-label="image" src="assets/images/CE91_04a_L_G.png" alt="image" width="30%" /></p>
+  <p>Before the experiment, the student was instructed to see whether the
+    iron powder was rusty and to remove any rust from it.</p>
+  <p>After weighing a sample of pure iron powder, the student then heated
+    it strongly in a crucible, opening and closing the lid from time to time
+    until the reaction was complete. He then reweighed the content after
+    cooling.</p>
+  <p>The following results were obtained:</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Mass of crucible + lid</td>
+        <td>25.27g</td>
+      </tr>
+      <tr>
+        <td>Mass of crucible + lid + iron powder before heating</td>
+        <td>26.16g</td>
+      </tr>
+      <tr>
+        <td>Mass of crucible + lid + content after cooling</td>
+        <td>26.50g</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="i">
+    <li>
+      <p>If the iron powder were rusty, describe briefly how the rust
+        could be removed chemically, Write an appropriate equation for the
+        reaction.</p>
+    </li>
+    <li>
+      <p>Give TWO reasons why the crucible lid was opened and closed from
+        time to time during heating.</p>
+    </li>
+    <li>
+      <p>Calculate the empirical formula of the oxide of iron from the
+        above data. (Relative atomic mass: O = 16.0, Fe = 56.0)</p>
+    </li>
+  </ol>
+  <p>(9 marks)</p>
+
+  <h2 id="ce92_01b">CE92_01b</h2>
+  <p>The table below gives some information about three metals A, B and
+    C:</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Metal</td>
+        <td>Rate of corrosion in moist air</td>
+        <td>Electrical conductivity</td>
+        <td>Strength of metal</td>
+        <td>Cost per tonne</td>
+      </tr>
+      <tr>
+        <td>A</td>
+        <td>Fast</td>
+        <td>Very good</td>
+        <td>Moderate</td>
+        <td>$13400</td>
+      </tr>
+      <tr>
+        <td>B</td>
+        <td>Fast</td>
+        <td>Good</td>
+        <td>Good</td>
+        <td>$13800</td>
+      </tr>
+      <tr>
+        <td>C</td>
+        <td>Slow</td>
+        <td>Very good</td>
+        <td>Moderate</td>
+        <td>$37000</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="i">
+    <li>Based on the information given above, explain which metal is most
+      suitable for making
+      <ol type="1">
+        <li>
+          <p>electrical cable.</p>
+        </li>
+        <li>
+          <p>window frames.</p>
+        </li>
+      </ol>
+    </li>
+    <li>
+      <p>Suggest one method to reduce the rate of corrosion of metal in
+        moist air.</p>
+    </li>
+    <li>
+      <p>Why can metals conduct electricity?</p>
+    </li>
+  </ol>
+  <p>(7 marks)</p>
+
+  <h2 id="ce92_04b">CE92_04b</h2>
+  <p>Silvery metal A reacts vigorously with water to form colourless
+    solution B. When B is subjected to the flame test, it gives a persistent
+    yellow flame. When B is added to copper(II) nitrate solution,
+    precipitate C is formed. C changes into black solid D upon strong
+    heating.</p>
+  <ol type="i">
+    <li>
+      <p>What is metal A? Write a balanced equation for the reaction
+        between A and water.</p>
+    </li>
+    <li>
+      <p>Describe how the flame test on B can be carried out in the
+        laboratory.</p>
+    </li>
+    <li>
+      <p>Write an ionic equation for the formation of C.</p>
+    </li>
+    <li>
+      <p>Give the name for D.</p>
+    </li>
+  </ol>
+  <p>(6 marks)</p>
+
+  <h2 id="ce93_01a">CE93_01a</h2>
+  <p>Aluminium and iron can be used in making window frames.</p>
+  <ol type="i">
+    <li>
+      <p>Describe an experiment to show that aluminium is more reactive
+        than iron.</p>
+    </li>
+    <li>
+      <p>Although aluminium is more reactive than iron, explain why most
+        window frames are now made of anodized aluminium instead of painted
+        iron.</p>
+    </li>
+  </ol>
+  <p>(5 marks)</p>
+
+  <h2 id="ce93_05a">CE93_05a</h2>
+  <p>The following table lists some reactions of iron(III) nitrate
+    solution:</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Reaction</td>
+        <td>Observation</td>
+        <td>Equation</td>
+      </tr>
+      <tr>
+        <td>(1) Zinc powder was added to<br> iron(III) nitrate solution.</td>
+        <td>-</td>
+        <td>Zn(s) + 2Fe<sub>3+</sub>(aq) → <br>Zn<sup>2+</sup>(aq) + 2Fe<sup>2+</sup>(aq)</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="i">
+    <li>What would be observed in reaction (1)? Explain your answer.</li>
+  </ol>
+  <p>(2 marks)</p>
+
+  <h2 id="ce94_01">CE94_01</h2>
+  <p>The table below lists some information about three metals X, Y and
+    Z.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Metal</td>
+        <td>X</td>
+        <td>Y</td>
+        <td>Z</td>
+      </tr>
+      <tr>
+        <td>Atomic number</td>
+        <td>12</td>
+        <td>20</td>
+        <td>—</td>
+      </tr>
+      <tr>
+        <td>Action of cold water</td>
+        <td>No apparent change</td>
+        <td>A colourless gas slowly evolves</td>
+        <td>No apparent change</td>
+      </tr>
+      <tr>
+        <td>Action of 0.1M hydrochloric acid</td>
+        <td>A colourless gas evolves</td>
+        <td>—</td>
+        <td>No apparent change</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="a">
+    <li>
+      <p>To which group in the Periodic Table does Y belong?</p>
+    </li>
+    <li>
+      <ol type="i">
+        <li>Write an equation for the reaction between X and 0.1M hydrochloric
+          acid. (An ionic equation will NOT be accepted for this question.)</li>
+        <li>
+          <p>Draw electronic structures for the TWO products formed in (i)
+            above, showing electrons in the outermost shell ONLY.</p>
+        </li>
+      </ol>
+    </li>
+    <li>
+      <p>What would be observed when Y is added to 0.1M hydrochloric
+        acid?</p>
+    </li>
+    <li>
+      <p>Based on the results of the reaction given in the above table,
+        arrange the three metals in descending order of reactivity. Explain your
+        answer.</p>
+    </li>
+  </ol>
+  <p>(8 marks)</p>
+
+  <h2 id="ce94_06a">CE94_06a</h2>
+  <p>The following experiment set-up was used to determine the empirical
+    formula of an oxide of copper.</p>
+  <p><img role="img" aria-label="image" src="assets/images/CE94_06a_L_G.png" alt="image" width="60%" /></p>
+  <p>In the experiment, 8.58 g of an oxide of copper, after complete
+    reaction, produced 7.62 g of copper.</p>
+  <ol type="i">
+    <li>
+      <p>Deduce the empirical formula of the oxide of copper.</p>
+    </li>
+    <li>
+      <p>Write an equation for the reaction that occurred in the
+        combustion tube.</p>
+    </li>
+    <li>
+      <p>State TWO potential hazards associated with this experiment, and
+        suggest a safety precaution for each hazard.</p>
+    </li>
+    <li>
+      <p>At the end of the reaction, heating was stopped. However, it was
+        necessary to continue pass the town gas through the combustion tube
+        until the tube had cooled down. Explain why.</p>
+    </li>
+  </ol>
+  <p>(Relative atomic masses: Cu = 63.5, O = 16.0)</p>
+  <p>(8 marks)</p>
+
+  <h2 id="ce95_01">CE95_01</h2>
+  <p>Rubidium (Rb) and potassium belong to the same group in the Periodic
+    Table. The relative atomic mass of rubidium is larger than that of
+    potassium.</p>
+  <ol type="a">
+    <li>
+      <p>Explain whether rubidium is more reactive than
+        potassium.</p>
+    </li>
+    <li>
+      <p>Write a chemical equation for the reaction between rubidium and
+        water. (State symbols should be given.)</p>
+    </li>
+    <li>
+      <p>Suggest how rubidium can be stored safely in the
+        laboratory.</p>
+    </li>
+    <li>
+      <p>Suggest ONE safety precaution for handling rubidium in the
+        laboratory.</p>
+    </li>
+  </ol>
+  <p>(5 marks)</p>
+
+  <h2 id="ce95_06b">CE95_06b</h2>
+  <p>The table below gives some information about five metals.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Metal</td>
+        <td>Abundance in the earth&#39;s crust (%)</td>
+        <td>Price per kg ($)</td>
+        <td>Relative resistance of corrosion<br>(1 = least resistant 4 = most
+          resistant)</td>
+        <td>Relative strength of metal<br>(1= lowest 3= highest)</td>
+      </tr>
+      <tr>
+        <td>Al</td>
+        <td>8.1</td>
+        <td>170</td>
+        <td>3</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>Cu</td>
+        <td>0.0055</td>
+        <td>140</td>
+        <td>3</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Au</td>
+        <td>0.0000004</td>
+        <td>1100000</td>
+        <td>4</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>Fe</td>
+        <td>5.0</td>
+        <td>20</td>
+        <td>1</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Zn</td>
+        <td>0.007</td>
+        <td>160</td>
+        <td>2</td>
+        <td>2</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="i">
+    <li>
+      <p>Although gold has a very low abundance in the earth’s crust, gold
+        was discovered by man a long time ago. Why?</p>
+    </li>
+    <li>
+      <p>Which of the metals in the above table is the most suitable to
+        make pipes for hot water? Explain your answer.</p>
+    </li>
+    <li>
+      <ol type="1">
+        <li>Aluminium does not corrode easily. Why?</li>
+        <li>Aluminium is a principal material for making aircraft but its
+          strength is relatively low. Suggest how the strength of aluminium can be
+          improved to make it suitable for making aircraft.</li>
+      </ol>
+    </li>
+    <li>
+      <ol type="1">
+        <li>Based on the information given in the table, suggest ONE factor that
+          affect the price of a metal.</li>
+        <li>Suggest ONE other factor (not indicated in the table) that can also
+          affect the price of a metal.</li>
+      </ol>
+    </li>
+  </ol>
+  <p>(9 marks)</p>
+
+  <h2 id="ce96-04">CE96_04</h2>
+  <p>Briefly describe an experiment, using the following apparatus and
+    materials, to show that air is necessary for the rusting of iron.</p>
+  <ul>
+    <li>2 test tubes, a test tube holder, a Bunsen burner</li>
+    <li>2 clean iron nails, paraffin oil and tap water</li>
+  </ul>
+  <p>(8 marks)</p>
+
+  <h2 id="ce97_01">CE97_01</h2>
+  <p>For each of the tasks listed in the table below, decide which
+    substance on the right is the best to use to accomplish the task.
+    Explain your answer in each case.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Task</td>
+        <td>Substances</td>
+      </tr>
+      <tr>
+        <td>(a) To attach a substance to the iron hull of a tanker to prevent
+          the full from rusting
+          <p><img role="img" aria-label="image" src="assets/images/CE97_01_L_G.png" alt="image" width="50%" /></p>
+        </td>
+        <td>Calcium,<br> Copper,<br> Zinc</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="ce98_01">CE98_01</h2>
+  <p>Lithium is a group I element in the Periodic Table. It occurs
+    naturally in two isotopic forms. The relative abundance of each of these
+    isotopes is shown in the table below:</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Isotope</td>
+        <td><sup>6</sup>Li</td>
+        <td><sup>7</sup>Li</td>
+      </tr>
+      <tr>
+        <td>Relative abundance (%)</td>
+        <td>7.4</td>
+        <td>92.6</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol start="3" type="a">
+    <li>
+      <p>A piece of freshly cut lithium metal is placed in air.</p>
+      <ol type="i">
+        <li>
+          <p>What would be observed on the surface of the metal after some
+            time? Write the relevant chemical equation.</p>
+        </li>
+        <li>Draw the electronic diagram of the product in (i), showing electrons
+          in the outermost shells only.</li>
+      </ol>
+    </li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="ce98_08b">CE98_08b</h2>
+  <p>The photograph below shows a can of fruit juice. The body of the can
+    is made of iron coated with another metal. The top of the can and the
+    right-pull are made of aluminium.</p>
+  <p>
+  <p><img role="img" aria-label="image" src="assets/images/CE98_08b_L_G.png" alt="image" width="50%" /></p>
+  <img role="img" aria-label="image" </p>
+  <ol type="i">
+    <li>
+      <ol type="1">
+        <li>Suggest ONE reason why the iron body is coated with another
+          metal.</li>
+        <li>Name ONE metal commonly used for coating the iron body.</li>
+      </ol>
+    </li>
+  </ol>
+  <ol start="2" type="i">
+    <li>
+      <p>Suggest ONE reason why aluminium, rather than iron, is used for
+        making the top of the can and the ring-pull.</p>
+    </li>
+    <li>
+      <p>Explain why it is not advisable to buy cans of fruit
+        juice</p>
+      <ol type="1">
+        <li>
+          <p>if the cans have scratches on the iron body;</p>
+        </li>
+        <li>
+          <p>if the cans are swollen.</p>
+        </li>
+      </ol>
+    </li>
+    <li>There is an increasing tendency for manufacturers to use cans made
+      entirely of aluminium for the storage of fruit juice. Suggest ONE
+      advantage and ONE disadvantage of using aluminium cans for the storage
+      of fruit juice.</li>
+  </ol>
+  <p>(9 marks)</p>
+
+  <h2 id="ce99_02">CE99_02</h2>
+  <p>For each of the following experiments, state ONE observable change
+    and write a chemical equation for the reaction involved.</p>
+  <ol start="2" type="a">
+    <li>
+      <p>A small piece of calcium is placed in a Bunsen flame.</p>
+    </li>
+    <li>
+      <p>A mixture of copper(II) oxide and carbon powder is heated in a
+        test tube.</p>
+    </li>
+  </ol>
+  <p>(4 marks)</p>
+
+  <h2 id="ce00_03">CE00_03</h2>
+  <p>Consider the following materials:</p>
+  <p>Aluminium, bronze, copper, lead, mild steel and titanium</p>
+  <p>For each of the tasks listed below, choose the ONE material which is
+    best to accomplish the task. Explain your choice in each case.</p>
+  <ol type="a">
+    <li>
+      <p>making electrical wiring</p>
+    </li>
+    <li>
+      <p>making overhead high voltage cables</p>
+    </li>
+  </ol>
+  <p>(4 marks)</p>
+
+  <h2 id="ce00_09a">CE00_09a</h2>
+  <p>X, Y and Z are three different metals. The table below shows the
+    results of two experiments carried out using the metals or their
+    oxides.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Experiment</td>
+        <td>X</td>
+        <td>Y</td>
+        <td>Z</td>
+      </tr>
+      <tr>
+        <td>Adding the metal to water</td>
+        <td>Effervescence</td>
+        <td>No observable change</td>
+        <td>No observable change</td>
+      </tr>
+      <tr>
+        <td>Heating the metal oxide</td>
+        <td>No observable change</td>
+        <td>Metal produced</td>
+        <td>No observable change</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="i">
+    <li>Based on the above information, arrange the three metals in order of
+      increasing reactivity. Explain your answer.</li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="ce01_05">CE01_05</h2>
+  <p>Explain why anodization, sacrificial protection and tin-plating can
+    protect metals from corrosion.</p>
+  <p>(9 marks)</p>
+
+  <h2 id="ce01_07a">CE01_07a</h2>
+  <p>The photograph below shows a diamond ring:</p>
+  <p>
+  <p><img role="img" aria-label="image" src="assets/images/CE01_07a_L_G.png" alt="image" width="50%" /></p>
+  </p>
+  <ol type="i">
+    <li>
+      <p>Explain why gold and diamond each has a high melting
+        point.</p>
+    </li>
+    <li>
+      <p>18-carat gold is an alloy of gold. Suggest ONE reason why
+        18-carat gold instead of pure gold is used in making the ring.<br>(You are NOT required to consider the price of
+        the materials.)</p>
+    </li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="ce01_08a">CE01_08a</h2>
+  <ol start="2" type="i">
+    <li>A part of the Periodic Table is shown below:
+      <p>
+      <p><img role="img" aria-label="image" src="assets/images/CE01_08a_L_G.png" alt="image" width="70%" /></p>
+      </p>
+      <p>For each of the following pairs of elements, suggest ONE reaction in
+        which both elements behave similarly. In each case, write a chemical
+        equation for the reaction involving either one of the elements.</p>
+      <ol type="1">
+        <li>magnesium and calcium</li>
+      </ol>
+    </li>
+  </ol>
+  <p>(2 marks)</p>
+
+  <h2 id="ce02_01">CE02_01</h2>
+  <p>Both ammonium dihydrogenphosphate and ammonium sulphate are
+    nitrogenous fertilizers.</p>
+  <ol start="2" type="a">
+    <li>List all the elements in ammonium dihydrogenphosphate.<br>(1 mark)</li>
+  </ol>
+  <ol start="3" type="a">
+    <li>
+      <ol type="i">
+        <li>Calculate the percentage by mass of nitrogen in ammonium
+          sulphate.<br>(2 marks)</li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="ce02_02">CE02_02</h2>
+  <p>For each of the following experiments, state an expected observation
+    and write a chemical equation for the reaction involved.</p>
+  <ol type="a">
+    <li>A magnesium ribbon is placed in a Bunsen flame.</li>
+  </ol>
+  <p>(2 marks)</p>
+
+  <h2 id="ce02_06a">CE02_06a</h2>
+  <p>Magnesium can be extracted from sea water which contains magnesium
+    ions. The extraction of magnesium from sea water involves three
+    stages.</p>
+  <p>Stage 1: Add slaked lime to sea water to precipitate magnesium ions
+    as magnesium hydroxide.</p>
+  <p>Stage 2: Heat the magnesium hydroxide obtained in a stream of
+    hydrogen chloride gas to give magnesium chloride.</p>
+  <p>Stage 3: Extract magnesium by electrolysis of the molten magnesium
+    chloride.</p>
+  <ol type="i">
+    <li>
+      <p>What substance is mainly present in slaked lime?</p>
+    </li>
+    <li>
+      <p>Write a chemical equation, with state symbols, for the reaction
+        in Stage 2.</p>
+    </li>
+    <li>
+      <p>Explain why molten magnesium chloride can conduct
+        electricity.</p>
+    </li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="ce02_07a">CE02_07a</h2>
+  <p>Calcite is a mineral which contains mainly calcium carbonate. An
+    experiment, consisting of the following five stages, was conducted to
+    determine the percentage by mass of calcium carbonate in a sample of
+    calcite.</p>
+  <p>Stage 1: Weigh the sample. Add dilute nitric acid to it until the
+    acid is in excess.</p>
+  <p>Stage 2: Filter the mixture obtained in Stage 1 to remove any
+    undissolved solid.</p>
+  <p>Stage 3: Add excess sodium sulphate solution to the filtrate to
+    precipitate out calcium sulphate.</p>
+  <p>Stage 4: Collect the calcium sulphate precipitate and wash it with
+    distilled water.</p>
+  <p>Stage 5: Allow the calcium sulphate to dry and weigh it.</p>
+  <ol type="i">
+    <li>
+      <p>Write a chemical equation for the reaction of calcium carbonate
+        with dilute nitric acid. Suggest how one can know that excess acid has
+        been added in Stage 1.</p>
+    </li>
+    <li>
+      <p>Draw a labelled diagram of the set-up used in the filtration
+        process in Stage 2.</p>
+    </li>
+    <li>
+      <p>Write the ionic equation for the reaction in Stage 3.</p>
+    </li>
+    <li>
+      <p>Explain why it is necessary to wash the precipitate with
+        distilled water in Stage 4.</p>
+    </li>
+    <li>
+      <p>The results obtained in the experiment are listed below:</p>
+      <p>Mass of the calcite sample = 7.98g</p>
+      <p>Mass of the calcium sulphate obtained = 10.52g</p>
+      <ol type="1">
+        <li>
+          <p>Calculate the percentage by mass of calcium carbonate in the
+            sample of calcite.</p>
+        </li>
+        <li>
+          <p>State ONE assumption in the calculation.</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <p>(Relative atomic masses: C = 12.0, O = 16.0, S = 32.0, Ca = 40.0)</p>
+  <p>(10 marks)</p>
+
+  <h2 id="ce02_08b">CE02_08b</h2>
+  <p>Both carbon and silicon are Group IV elements in the Periodic
+    Table.</p>
+  <ol start="4" type="i">
+    <li>Silicon can be obtained by heating silicon dioxide with carbon
+      strongly.</li>
+  </ol>
+  <ol type="1">
+    <li>
+      <p>Write a chemical equation for the reaction involved.</p>
+    </li>
+    <li>
+      <p>Suggest ONE use of silicon.</p>
+    </li>
+  </ol>
+  <p>(2 marks)</p>
+
+  <h2 id="ce03_02">CE03_02</h2>
+  <p>X, Y and Z are three different metals. The table below lists the
+    results of three experiments carried out using the metals or their
+    oxides.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Experiment</td>
+        <td>X</td>
+        <td>Y</td>
+        <td>Z</td>
+      </tr>
+      <tr>
+        <td>Adding metal to cold water</td>
+        <td>Formation of a colourless gas</td>
+        <td>No observable change</td>
+        <td>No observable change</td>
+      </tr>
+      <tr>
+        <td>Adding metal to copper(II) sulphate solution</td>
+        <td>Formation of a colourless gas and a reddish brown solid</td>
+        <td>Formation of reddish brown solid</td>
+        <td>No observable change</td>
+      </tr>
+      <tr>
+        <td>Heating metal oxide with carbon powder</td>
+        <td>No observable change</td>
+        <td>Formation of a solid with metallic lustre</td>
+        <td>Formation of a solid with metallic lustre</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="a">
+    <li>
+      <p>What is the colourless gas formed when X is added to cold water?
+        Suggest a test for the gas.</p>
+    </li>
+    <li>
+      <p>Name the type of reaction that occurs when the oxide of Y is
+        heated with carbon powder.</p>
+    </li>
+    <li>
+      <p>Arrange the three metals in order of increasing reactivity.
+        Explain your answer.</p>
+    </li>
+    <li>
+      <p>Why is a colourless gas formed when X is added to copper(II)
+        sulphate solution?</p>
+    </li>
+  </ol>
+  <p>(7 marks)</p>
+
+  <h2 id="ce04_01">CE04_01</h2>
+  <p>Calcium reacts with cold water to give a colourless gas.</p>
+  <ol type="a">
+    <li>
+      <p>Write a chemical equation for the reaction.</p>
+    </li>
+    <li>
+      <p>In a practical lesson, a student added a few pieces of calcium
+        granules into a beaker of cold water.</p>
+      <ol type="i">
+        <li>
+          <p>Draw a labelled diagram to show how the student could collect the
+            gas produced.</p>
+        </li>
+        <li>The student recorded the following observation in his laboratory
+          report:<p>'Evolution of the colourless gas was at first slow but became faster
+            after some time.'' Suggest an explanation for the student's observation.</p>
+        </li>
+      </ol>
+    </li>
+    <li>Potassium also reacts with cold water. State TWO differences in
+      observation when potassium and calcium are added separately to cold
+      water.</li>
+  </ol>
+  <p>(7 marks)</p>
+
+  <h2 id="ce04_08b">CE04_08b</h2>
+  <p>Corrosion of iron often results in the formation of rust on its
+    surface.</p>
+  <ol type="i">
+    <li>
+      <p>What is the chemical nature of rust?</p>
+    </li>
+    <li>
+      <p>State the essential conditions for the rusting of iron.</p>
+    </li>
+    <li>
+      <p>For each of the following iron objects, suggest a suitable method
+        to protect it from corrosion:</p>
+      <ol type="1">
+        <li>
+          <p>bicycle gear wheel</p>
+        </li>
+        <li>
+          <p>underground water pipe</p>
+        </li>
+      </ol>
+    </li>
+    <li>
+      <p>Explain why connecting the body of a car to the negative terminal
+        of the car battery can help protect the car body from
+        corrosion.</p>
+    </li>
+    <li>
+      <p>Although aluminium occupies a higher position than iron in the
+        electrochemical series, it is more resistant to corrosion than
+        iron.</p>
+      <ol type="1">
+        <li>
+          <p>Provide an explanation for the phenomenon.</p>
+        </li>
+        <li>
+          <p>Suggest a method to enhance the corrosion resistance of
+            aluminium.</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+  <p>(7 marks)</p>
+
+  <h2 id="ce05_02">CE05_02</h2>
+  <ol type="a">
+    <li>Upon strong heating, silver oxide (Ag₂O) undergoes decomposition as
+      represented by the following word equation:<p>silver oxide → silver + oxygen
+      </p>
+      <ol type="i">
+        <li>
+          <p>Transcribe the word equation into a chemical equation.</p>
+        </li>
+        <li>
+          <p>Explain why the decomposition is a redox reaction.</p>
+        </li>
+        <li>
+          <p>Calculate the mass of silver that would be obtained when 3.50g of silver oxide undergoes complete
+            decomposition.
+          </p>
+        </li>
+      </ol>
+      <p>(5 marks)</p>
+    </li>
+    <li>Copper(II) oxide can be reduced to copper using the set-up shown
+      below:
+      <p>
+      <p><img role="img" aria-label="image" src="assets/images/CE05_02_L_G.png" alt="image" width="70%" /></p>
+      </p>
+      <ol type="i">
+        <li>
+          <p>State an expected observation change in this experiment.</p>
+        </li>
+        <li>
+          <p>Suggest ONE way to show that a metal is formed in this
+            experiment.</p>
+        </li>
+        <li>
+          <p>Write a chemical equation for the reaction of copper(II) oxide
+            with hydrogen.</p>
+        </li>
+        <li>
+          <p>Suggest why it is necessary to burn the residual hydrogen in the
+            set-up.</p>
+        </li>
+      </ol>
+      <p>(4 marks)</p>
+    </li>
+    <li>Is it possible to deduce from the results of the experiments in (a)
+      and (b) that copper occupies a higher position in the metal reactivity
+      series than silver does? Explain your answer.
+      <p>(1 mark)</p>
+    </li>
+  </ol>
+
+  <h2 id="ce05_08">CE05_08</h2>
+  <p>Lead (Pb) is an element in Group IV of the Periodic Table.</p>
+  <ol type="a">
+    <li>
+      An oxide of lead, X, contains 90.6% of lead by mass. Calculate
+      the empirical formula of X. <p>(2 marks)</p>
+    </li>
+    <li>
+      <p>X is known to be a mixed oxide composed of PbO and PbO<sub>2</sub>. Based on your answer in (a), deduce the
+        mole ratio of PbO to PbO<sub>2</sub>
+        in X.
+      </p>
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="ce07_06">CE07_06</h2>
+  <p>Read the paragraph below and answer the questions that follow.</p>
+  <p>Magnesium is a useful metal. Scientists adopt different methods to
+    extract magnesium from magnesium oxide. In 1828, a scientist obtained
+    magnesium in two steps. In the first step, magnesium oxide recats with
+    chlorine and carbon to form magnesium chloride. In the second step, the
+    magnesium chloride formed reacts with potassium to give magnesium. In
+    1951, some scientists adopted another chemical process to obtain
+    magnesium from magnesium chloride. Potassium is not used in this
+    process, and there is even no need to use any other chemicals.</p>
+  <ol type="a">
+    <li>Write a chemical equation for the reaction that occurred in the
+      first step of the method used by the scientist in 1828.<p>(1 mark)</p>
+    </li>
+    <li>Name the type of reaction between potassium and magnesium chloride.
+      Why can potassium react with magnesium chloride to give magnesium?<p>(2 marks)</p>
+    </li>
+    <li>
+      <ol type="i">
+        <li>What would be the chemical process that can obtain magnesium from
+          magnesium chloride, without using potassium or other chemicals, in
+          1951?</li>
+        <li>What property does magnesium chloride possess so as to make the
+          chemical process possible?</li>
+      </ol>
+      <p>(2 marks)</p>
+    </li>
+    <li>Suggest one use of magnesium in daily life.
+      <p>(1 mark)</p>
+    </li>
+  </ol>
+
+  <h2 id="ce08-03">CE08 03</h2>
+  <p>Four iron-made objects are placed separately in gel with rust
+    indicator solution containing potassium hexacyanoferrate(III), and
+    allowed to stand in air for some time. Complete the following table by
+    writing down the observation and giving the relevant explanation for
+    each of the cases.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Case</td>
+        <td>Observation</td>
+        <td>Explanation</td>
+      </tr>
+      <tr>
+        <td>Iron-made object fully plated with zinc</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Iron-made object fully plated with tin</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Iron-made object fully plated with zinc, but part of the zinc
+          scratched to expose the iron underneath</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Iron-made object fully plated with tin, but part of the tin
+          scratched to expose the iron underneath</td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>(5 marks)</p>
+
+  <h2 id="ce09_02">CE09_02</h2>
+  <ol type="a">
+    <li>
+      <p>Magnesium can burn in air under strong heating.</p>
+      <ol type="i">
+        <li>
+          <p>State the expected observation when magnesium burns in
+            air.</p>
+        </li>
+        <li>Magnesium nitride is also formed when magnesium burns in air.
+          <ol type="1">
+            <li>
+              <p>State the chemical formula of magnesium nitride.</p>
+            </li>
+            <li>
+              <p>Draw the electronic diagram of magnesium nitride, showing
+                electrons in the outermost shells only.</p>
+            </li>
+          </ol>
+        </li>
+      </ol>
+      <p>(3 marks)</p>
+    </li>
+    <li>
+      <p>Carbon can be used to extract metals from certain metal
+        oxides.</p>
+      <ol type="i">
+        <li>
+          <p>Suggest how copper can be extracted from copper(II) oxide using
+            carbon. State the expected observation.</p>
+        </li>
+        <li>Explain whether carbon can also be used to extract magnesium from
+          magnesium oxide.</li>
+      </ol>
+      <p>(3 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="ce09_03">CE09_03</h2>
+  <p>Iron powder can be used to make ‘warm packs’ for keeping users warms.
+    A kind of warm pack is made by putting iron powder in a package which
+    allows air to pass through. The package also contains other substances
+    for speeding up the production of heat.</p>
+  <ol type="a">
+    <li>
+      <p>According to the given information, suggest why this kind of warm
+        pack can produce heat.</p>
+      <p>(2 marks)</p>
+    </li>
+    <li>
+      <p>Explain why iron powder, instead of a piece of iron with the same
+        mass, is put in the warm pack.</p>
+      <p>(1 mark)</p>
+    </li>
+    <li>The other substances in the package include moist sodium chloride.
+      Suggest why it can speed up the production of heat:<p>(1 mark)</p>
+    </li>
+  </ol>
+
+  <h2 id="ce09_13">CE09_13</h2>
+  <p>For question 13, candidates are required to give answers in paragraph
+    form. For this question, 6 marks will be awarded for chemical knowledge
+    and 3 marks for effective communication.</p>
+  <p>Electrolysis can be applied to enhance the corrosion resistance of
+    iron. Describe the chemical principle involved in this application. Your
+    description should include the chemical reactions involved, and the use
+    of appropriate electrodes and electrolyte.</p>
+  <p>(Diagrams are NOT required.)</p>
+  <p>(9 marks)</p>
+
+  <h2 id="ce10_01">CE10_01</h2>
+  <p>Both bromine (Br) and chlorine (Cl) are Group VII elements in the
+    Periodic Table.</p>
+  <ol type="a">
+    <li>What is the name commonly given to this group of elements?<p>(1 mark)</p>
+    </li>
+    <li>The electronic arrangement of bromine is 2, 8, p, q. p is _; q is_.
+      <p>(1 mark)</p>
+    </li>
+    <li>Explain, in terms of bonding and structure, why the boiling point of
+      bromine is higher than that of chlorine.<p>(2 marks)</p>
+    </li>
+    <li>
+      <p>Rubidium (Rb) is a Group I element in the Periodic Table. It
+        reacts with bromine to form an ionic compound,</p>
+      <ol type="i">
+        <li>
+          <p>Write a chemical equation for the reaction involved.</p>
+        </li>
+        <li>Write the electronic arrangement of a rubidium ion.</li>
+      </ol>
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="ce10_04">CE10_04</h2>
+  <p>Mg<sub>2</sub>O is an oxide of metal M. Upon heating, Mg<sub>2</sub>O decomposes to give M and oxygen only.
+  </p>
+  <ol type="a">
+    <li>Suggest a method for testing oxygen, and state the expected
+      observation.<p>(1 mark)</p>
+    </li>
+    <li>In an experiment, 3.48g of Mg<sub>2</sub>O completely decomposes to give 3.24g of M. Calculate the relative
+      atomic
+      mass of M.<p>(2 marks)</p>
+    </li>
+    <li>Explain whether M can react with dilute hydrochloric acid.</li>
+    <p>(1 mark)</p>
+  </ol>
+
+  <h2 id="ce11_02">CE11_02</h2>
+  <p>Under same experimental conditions, the same mass of ‘expired’ and
+    ‘fresh’ calcium granules were separately put into water as shown in the
+    diagrams below. The ‘expired’ calcium granules have been exposed in air
+    for a long time, while the ‘fresh’ calcium granules are newly
+    brought.
+  </p>
+  <p>
+    <img role="img" aria-label="image" src="assets/images/CE11_02_L_G.png" alt="image" />
+  </p>
+  </p>
+  <ol type="a">
+    <li>Name the gas collected, and write a chemical equation for the
+      reaction involved.<p>(2 marks)</p>
+    </li>
+    <li>Suggest why less gas was collected in the set-up of Diagram I than
+      in that of Diagram 2.<p>(1 mark)</p>
+    </li>
+    <li>Would the pH of the content in the beaker increase, decrease or
+      remain unchanged after the calcium granules were put into the water in
+      Diagram 2? Explain your answer.<p>(2 marks)</p>
+    </li>
+    <li>Suggest TWO potential hazards in performing the above
+      experiment.<p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="al02II_01">AL02(II)_01</h2>
+  <p>Devise an experiment, using chemicals and apparatus commonly
+    available in a school laboratory, to determine the number of water of
+    crystallization per formula unit of CaSO<sub>4</sub> in the sample of blackboard chalk.
+  </p>
+  <p>(4 marks)</p>
+
+  <h2 id="al04I_08d">AL04(I)_08d</h2>
+  <ol type="i">
+    <li>Explain why carbon dioxide extinguishers must not be used to put out
+      a piece of burning sodium.<p>(1 mark)</p>
+    </li>
+    <li>Suggest a proper way to put out a piece of burning sodium in the
+      laboratory.<p>(1 mark)</p>
+    </li>
+  </ol>
+
+  <h2 id="al04II_01">AL04(II)_01 (Modified)</h2>
+  <p>A gaseous compound A has the following composition by mass:</p>
+  <p>N 21.6%, O 49.2% and F 29.2%</p>
+  <ol type="a">
+    <li>Deduce the empirical formula of A.<p>(2 marks)</p>
+    </li>
+    <li>If the molecular mass of A is in the range of 60 to 70 and hence
+      deduce its molecular formula<p>(2 marks)</p>.</li>
+  </ol>
+
+  <h2 id="al11i_07">AL11(I)_07</h2>
+  <ol type="a">
+    <li>
+      <p>Copper(II) sulphate(VI) crystallizes from its aqueous solution as CuSO<sub>4</sub>·5H<sub>2</sub>O(s),
+      </p>
+      <ol type="i">
+        <li>
+          <p>The water of crystallization of the salt can be liberated upon
+            heating. Suggest a chemical test to show that water is being
+            liberated.</p>
+          <p>(1 mark)</p>
+        </li>
+        <li>Outline an experimental method to establish that the salt is
+          pentahydrate.</li>
+        <p>(3 marks)</p>
+        <li>When CuSO<sub>4</sub>·5H<sub>2</sub>O(s) is heated slowly such that the temperature rises steadily, it will
+          lose
+          four water molecules at about 110 °C, and then the last water molecule
+          at about 250 °C.
+          <p>Using the axes below, sketch the change of mass when a sample of CuSO<sub>4</sub>·5H<sub>2</sub>O(s) is
+            heated slowly.
+          </p>
+          <p>
+          <p><img role="img" aria-label="image" src="assets/images/AL11I_07_L_G.png" alt="image" width="70%" /></p>
+          </p>
+          <p>(2 marks)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="al12I_01">AL12(I)_01</h2>
+  <p>The potassium salt of the iron(III) ethanedioate (ethanedioate: C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) complex
+    has the
+    following composition by mass:</p>
+  <p>K, 26.8%; Fe, 12.8%; C, 16.5%; O, 43.9%</p>
+  <p></p>
+  </p>
+  <p>Calculate the empirical formula of this potassium salt.</p>
+  <p>(2 marks)</p>
+
+  <h2 id="al12II_02">AL12(II)_02</h2>
+  <p>Metal M forms a water-soluble bromide MBr<sub>2</sub>. The following gravimetric analysis experiment was conducted
+    to determine the formula mass of MBr<sub>2</sub>.
+  </p>
+  <p>A solution of MBr<sub>2</sub> was prepared by dissolving 0.400g MBr<sub>2</sub>(s) completely in deionized water.
+    The solution was acidified with HNO<sub>3</sub>(aq) and then treated with excess
+    AgNO<sub>3</sub>(aq). The AgBr(s) formed was separated from the mixture by filtration, washed and dried.
+    Its mass was found to be 0.816g.
+  </p>
+  <ol type="a">
+    <li>Given that the cation of M in MBr<sub>2</sub> does not react with
+      Ag<sup>+</sup> ions, calculate the formula mass of MBr<sub>2</sub>.
+      <p>(3 marks)</p>
+    </li>
+    <li>Calculate the relative atomic mass of M, and deduce what M is.
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="al13ii_05">AL13(II)_05</h2>
+  <ol start="2" type="a">
+    <li>Account for the difference in reactivity of Ca(s) and Ra(s) with
+      water.
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+
+  <h2 id="dse11sp_03">DSE11SP_03</h2>
+  <p>X, Y and Z are three different metals. The table below lists the
+    results of three experiments carried out using the metals or their
+    oxides.</p>
+  <table>
+    <tbody>
+      <tr>
+        <td>Experiment</td>
+        <td>X</td>
+        <td>Y</td>
+        <td>Z</td>
+      </tr>
+      <tr>
+        <td>Adding metal to cold water</td>
+        <td>formation of a colorless gas</td>
+        <td>no observable change</td>
+        <td>no observable change</td>
+      </tr>
+      <tr>
+        <td>Adding metal to copper(II) sulphate solution</td>
+        <td>formation of a colorless gas and a reddish brown solid</td>
+        <td>formation of a reddish brown solid</td>
+        <td>no observable change</td>
+      </tr>
+      <tr>
+        <td>Heating metal oxide with carbon powder</td>
+        <td>no observable change</td>
+        <td>formation of a solid with metallic lustre</td>
+        <td>formation of a solid with metallic lustre</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol type="a">
+    <li>
+      <p>What is the colourless gas formed when X is added to cold water?
+        Suggest a test for the gas. (2 marks)</p>
+    </li>
+    <li>
+      <p>Name the type of reaction that occurs when the oxide of Y is
+        heated with carbon powder. (1 mark)</p>
+    </li>
+    <li>
+      <p>Arrange the three metals in order of increasing reactivity.
+        Explain your answer. (3 marks)</p>
+    </li>
+    <li>
+      <p>Why is a colorless gas formed when X is added to copper(II)
+        sulphate solution? (1 mark)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse11sp_08">DSE11SP_08</h2>
+  <p>For each of the following experiments, state an expected observation
+    and write a chemical equation for the reaction involved.</p>
+  <ol type="a">
+    <li>adding dilute hydrochloric acid to zinc granules
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse12pp_05">DSE12PP_05</h2>
+  <p>The fuel used in the torch for the Beijing 2008 Olympic Games was an
+    alkane X with the following composition by mass:</p>
+  <p>C: 81.8%; H: 18.2%</p>
+  <ol type="a">
+    <li>Deduce what X could be.<p>(3 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse12_05">DSE12_05</h2>
+  <p>In order to prepare 50 dm<sup>3</sup> of 0.1 M CuSO<sub>4</sub>(aq), an inexperienced electroplating worker added
+    the required exact
+    amount of CuSO<sub>4</sub>⋅5H<sub>2</sub>O(s) to water in a plastic container. He then stirred the mixture with
+    an iron rod until the CuSO<sub>4</sub>⋅5H<sub>2</sub>O(s) dissolved completely. Finally, he sent a sample of the
+    solution to
+    the Quality Control Laboratory for analysis, but found that the
+    concentration of CuSO<sub>4</sub>(aq) was lower than 0.1 M.
+  </p>
+  <ol type="a">
+    <li>With the aid of a chemical equation, explain why the concentration
+      of the CuSO<sub>4</sub>(aq) prepared was lower than 0.1 M.
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse12_09">DSE12_09</h2>
+  <p>The diagram below shows an experimental set-up for investigating the
+    factors affecting rusting,</p>
+  <p><img role="img" aria-label="image" src="assets/images/DSE12_09_L_G.png" alt="image" /></p>
+  </p>
+  <ol type="a">
+    <li>What would be observed if an iron nail in the above set-up
+      rusts?<p>(1 mark)</p>
+    </li>
+    <li>Suggest which of the iron nails in the above set-up would NOT rust
+      during the experiment. Explain your answer.<p>(3 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse13_03">DSE13_03</h2>
+  <p>Compound W contains carbon, hydrogen and oxygen only. The relative
+    molecular mass of W is 88.0. Complete combustion of 1.32 g of W gives
+    2.64 g of carbon dioxide and 1.08 g of water.</p>
+  <ol type="a">
+    <li>Deduce the molecular formula of W.
+      <p>(relative atomic masses: H = 1.0, C = 12.0, O = 16.0)</p>
+      <p>(3 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse13_07">DSE13_07</h2>
+  <p>Thermite reactions broadly refer to exothermic oxidation-reduction
+    reactions between a metal powder and a metal oxide. One example is the
+    reaction of finely divided iron(III) oxide with aluminium powder. This
+    reaction results in a very high temperature, and is commonly used in the
+    welding of rail tracks for trains. At this very high temperature, the
+    molten iron formed joins the rail tracks together.</p>
+  <ol type="a">
+    <li>
+      <ol type="i">
+        <li>Complete and balance the chemical equation for the following
+          thermite reaction.
+          <p>_Fe<sub>2</sub>O<sub>3</sub>(s) + _Al(s) → </p>
+          <p>(1 mark)</p>
+        </li>
+        <li>Sketch a labelled enthalpy level diagram for this reaction.
+          <p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+    <li>Copper powder CANNOT be used to replace aluminium powder in carrying
+      out the thermite reaction with iron(III) oxide. Explain why.
+      <p>(1 mark)</p>
+    </li>
+    <li>
+      <p>The extraction of iron from its ores also involves the reduction
+        of iron oxides.</p>
+      <ol type="i">
+        <li>
+          <p>Suggest why aluminium is NOT used as the reducing agent in iron
+            extraction.</p>
+          <p>(1 mark)</p>
+        </li>
+        <li>Suggest ONE reducing agent commonly used in iron extraction.
+          <p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="dse14_04">DSE14_04</h2>
+  <p>With reference to the methods of obtaining copper, magnesium and
+    silver from their oxides, deduce the order of reactivity of these three
+    metals.</p>
+  <p>(4 marks + 1 mark)</p>
+
+  <h2 id="dse15_03">DSE15_03</h2>
+  <p>Aluminium and iron are commonly used construction materials.</p>
+  <ol type="a">
+    <li>Suggest why iron was used earlier than aluminium in history.
+      <p>(1 mark)</p>
+    </li>
+    <li>
+      <p>A compound contains iron and oxygen only. In an experiment for
+        determining the empirical formula of this compound, 2.31 g of the
+        compound was heated with carbon monoxide. Upon complete reaction, carbon
+        dioxide and 1.67 g of iron were formed.</p>
+      <ol type="i">
+        <li>
+          <p>Calculate the empirical formula of this compound.</p>
+          <p>(2 marks)</p>
+        </li>
+        <li>
+          <p>Write the chemical equation for the reaction involved in the
+            experiment.</p>
+          <p>(1 mark)</p>
+        </li>
+        <li>As carbon monoxide is poisonous, suggest one necessary safety
+          precaution in carrying out the experiment.
+          <p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+    <li>Explain why a galvanized iron object does not easily rust even if
+      the zinc layer is broken.
+      <p>(2 marks)</p>
+    </li>
+    <li>Explain why anodization can prevent aluminum object from
+      corrosion.<p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse16_01">DSE16_01</h2>
+  <p>Refer to the following information of phosphorus (P) and chlorine
+    (Cl).</p>
+  <table>
+    <tbody>
+      <tr>
+        <td></td>
+        <td>P</td>
+        <td>Cl</td>
+      </tr>
+      <tr>
+        <td>Atomic number</td>
+        <td>15</td>
+        <td>17</td>
+      </tr>
+      <tr>
+        <td>Relative atomic mass</td>
+        <td>31.0</td>
+        <td>35.5</td>
+      </tr>
+    </tbody>
+  </table>
+  <ol start="3" type="a">
+    <li>
+      <p>A compound of phosphorus and chlorine has a relative molecular
+        mass smaller than 250. It contains 22.6% of phosphorus by mass.
+      </p>
+      <ol type="i">
+        <li>
+          <p>Deduce the molecular formula of the compound.</p>
+          <p>(2 marks)</p>
+        </li>
+        <li>Draw the electron diagram for the compound, showing electrons in the
+          outermost shells only.
+          <p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="dse17_02">DSE17_02</h2>
+  <p>Water pipes used to carry drinking water are commonly made of copper
+    instead of iron. Although lead-containing solder can be used to join
+    these water pipes, such use is prohibited.</p>
+  <ol type="a">
+    <li>Suggest one chemical property of copper that makes it more suitable than iron for making water pipes. Explain
+      your answer.<p>(2 marks)</p>
+    </li>
+    <li>
+      <ol type="i">
+        <li>Suggest one reason of adding lead to soldering materials.<p>(1 mark)</p>
+        </li>
+        <li>Explain why lead-containing solder is prohibited in joining these
+          water pipes.<p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="dse18_01">DSE18_01</h2>
+  <ol start="2" type="a">
+    <li>
+      <p>In an experiment, 1.25 g of lithium nitride is formed when a
+        piece of lithium is burnt in air.</p>
+      <ol type="i">
+        <li>
+          <p>Write a chemical equation for the reaction involved.</p>
+          <p>(1 mark)</p>
+        </li>
+        <li>Calculate the mass of lithium that reacted with nitrogen.
+          <p>(Relative atomic masses: Li = 6.9, N = 14.0)</p>
+          <p>(2 marks)</p>
+        </li>
+      </ol>
+    </li>
+    <li>Name another compound which will also be formed when lithium is
+      burnt in air.
+      <p>(1 mark)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse18_05">DSE18_05</h2>
+  <p>Electroplating and rust prevention are common applications of
+    electrochemistry.</p>
+  <ol start="2" type="a">
+    <li>Suggest a method, besides painting or electroplating, that can
+      prevent underground iron-made pipelines from rusting. Explain your
+      answer.
+      <p>(2 marks)</p>
+    </li>
+  </ol>
+
+  <h2 id="dse19_02">DSE19_02</h2>
+  <p>Sodium chloride crystal has a giant ionic structure.</p>
+  <ol type="a">
+    <li>The diagram below shows a part of the structure of sodium chloride
+      crystal with some ions missing.
+        <p><img role="img" aria-label="image" src="assets/images/DSE19_02_L_G.png" alt="image" width="30%"/></p>
+      Complete the diagram by using • as Na<sup>+</sup> ion ○ as Cl<sup>-</sup> ion
+    </li>
+    <li>
+      <p>From an experiment, it was found that there are 4 Na<sup>+</sup> and 4 Cl<sup>-</sup> ions in a cube of sodium
+        chloride crystal of volume 1.80 x 10<sup>-22</sup> cm<sup>3</sup>.</p>
+      <ol type="i">
+        <li>
+          <p>Express the total mass of 4 Na<sup>+</sup> ions and 4 Cl<sup>-</sup> ions in terms of the Avogadro's
+            constant L. (Relative atomic masses: Na = 23.0, Cl = 35.5)</p>
+          </p>
+        </li>
+        <li>Hence, calculate the Avogadro's constant L, given that 1.00 cm<sup>3</sup> of sodium chloride crystal weighs
+          2.17 g.</li>
+      </ol>
+    </li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="dse19_09">DSE19_09</h2>
+  <p>Iron cans used to store food products are commonly coated with a thin
+    layer of tin.</p>
+  <ol type="a">
+    <li>
+      <p>The thin layer of tin prevents iron cans from corrosion.</p>
+      <ol type="i">
+        <li>
+          <p>Briefly describe the principle for this kind of corrosion
+            prevention.</p>
+          <p>(1 mark)</p>
+        </li>
+        <li>Explain whether these iron cans would corrode more readily once
+          their surfaces are damaged by scratching.
+          <p>(1 mark)</p>
+        </li>
+        <li>Suggest why galvanisation is not suitable to prevent corrosion in
+          iron cans that are used to store food products.
+          <p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+    <li>
+      <p>There is an increasing trend for manufacturers to use cans made
+        entirely of aluminium for storing food products.</p>
+      <ol type="i">
+        <li>
+          <p>Explain why aluminium is more resistant to corrosion than iron,
+            although it occupies a higher position than iron in the reactivity
+            series.</p>
+          <p>(1 mark)</p>
+        </li>
+        <li>Name the process that increases the corrosion resistance of
+          aluminium cans.<p>(1 mark)</p>
+        </li>
+        <li>Other than corrosion resistance, suggest one advantage of using
+          aluminium to make cans.<p>(1 mark)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="dse21_03">DSE21_03</h2>
+  <ol start="3" type="a">
+    <li>
+      <ol start="2" type="i">
+        <li>Under certain conditions, 1.0 g of SiO₂ is allowed to react with 1.0
+          g of Mg. The equation for the reaction is shown below:
+          <p>SiO<sub>2</sub> + 2Mg → 2MgO + Si</p>
+          <p>Calculate the theoretical mass of Si that can be formed. (Relative
+            atomic masses: O = 16.0, Mg = 24.3, Si = 28.1)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+  <h2 id="dse21_06">DSE21_06</h2>
+  <ol start="4" type="a">
+    <li>
+      <p>Lead can also be obtained from lead(II) oxide using
+        carbon.</p>
+      <ol type="i">
+        <li>
+          <p>Write a chemical equation for the reaction.</p>
+        </li>
+        <li>The diagram below shows an incomplete set-up for performing the
+          reaction:</li>
+         <p><img role="img" aria-label="image" src="assets/images/DSE21_06_L_G.png" alt="image" width="70%"/></p> 
+        <ol type="1">
+          <li>
+            <p>Add suitable drawing (with label) to the diagram for completing
+              the set-up.</p>
+          </li>
+          <li>
+            <p>Name apparatus W.</p>
+          </li>
+        </ol>
+      </ol>
+    </li>
+  </ol>
+  <p>(3 marks)</p>
+
+  <h2 id="dse22_08">DSE22_08</h2>
+  <p>Describe and explain the similarities and differences between the
+    chemical principles involved in tin-plating and galvanising in the
+    rusting prevention of iron-made objects.</p>
+  <p>(6 marks)</p>
+
+  <h2 id="dse22_01">DSE22_01</h2>
+  <ol start="3" type="a">
+    <li>The chemical kinetics of the following reaction at a certain
+      temperature was studied:
+      <p>S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) + 2 H<sup>+</sup>(aq) → SO<sub>2</sub>(g) + S(s) +
+        H<sub>2</sub>O(l) </p>
+      <p>Several trials of an experiment were performed under the same experimental conditions, except varying the
+        initial concentration of
+        S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) (represented by
+        [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)<sub>0</sub>], to measure the initial rate of formation of S(s)
+        (represented by r<sub>0</sub>). The following graph shows the experimental results obtained from
+        these trials:
+      </p>
+      <p><img role="img" aria-label="image" src="assets/images/DSE22_01_L_G.png" alt="image"/></p>
+      <ol type="i">
+        <li>What is meant by the term 'initial rate'? <p>(1 mark)</p>
+        </li>
+        <li>The rate equation for the reaction is shown below :
+          <p>Rate = k [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)]<sup>a</sup> [H<sup>+</sup>(aq)]<sup>b</sup></p>
+          <p>where k is the rate constant, a is the order of reaction with respect to
+            S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)
+            and b is the order of reaction with respect to H<sup>+</sup>(aq).
+          </p>
+          <p>Given that the concentration of H<sup>+</sup>(aq) used was much higher than that of
+            S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) in each trial, explain why the above rate equation can be
+            modified as
+            shown below:
+          </p>
+          <p>Rate = k' [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)]<sup>a</sup> where k' is regarded as a
+            constant. </p>
+          <p>(2 marks)</p>
+        </li>
+        <li>By using the dotted lines in the graph above, deduce the order of
+          reaction with respect to S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)
+          <p>(3 marks)</p>
+        </li>
+        <li>The experiment was repeated at 25°C and 35°C separately, while other experimental conditions were the
+          same. The rate
+          constant of the reaction at 25°C is k<sub>1</sub> and the rate constant of the reaction at 35°C is
+          k<sub>2</sub>. The ratio of k<sub>2</sub> to k<sub>1</sub> is 1.9 : 1.0. Calculate the activation energy
+          of the reaction, in kJ mol.
+          <p>(Gas constant R = 8.31 J K<sup>-1</sup> mol<sup>-1</sup>; <br>Arrhenius equation: log k = constant -
+            E<sub>a</sub> / 2.3RT)
+          </p>
+          <p>(2 marks)</p>
+        </li>
+      </ol>
+    </li>
+  </ol>
+
+</body>
+
+</html>

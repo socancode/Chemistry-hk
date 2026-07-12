@@ -309,7 +309,7 @@
     "year": "1993",
     "question_no": "46",
     "topic": "Metals",
-    "sub_topic": "Compounds of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Multiple-Choice",
     "question_text": "**1st statement:** Sodium carbonate is not decomposed by heat.\n\n**2nd statement:** Sodium carbonate is an ionic compound.",
     "options": {
@@ -357,7 +357,7 @@
     "year": "1994",
     "question_no": "44",
     "topic": "Metals",
-    "sub_topic": "Compounds of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Multiple-Choice",
     "question_text": "Which of the following methods can be used to distinguish between solid sodium carbonate and calcium carbonate?\n\n(1) Heating the solid and testing the gaseous product with lime water.\n\n(2) Testing the solubility of the solid in water.\n\n(3) Conducting a flame test on the solid.",
     "options": {
@@ -757,7 +757,7 @@
     "year": "1999",
     "question_no": "46",
     "topic": "Metals",
-    "sub_topic": "Properties of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Multiple-Choice",
     "question_text": "**1st statement:** Metals have good thermal conductivity.\n\n**2nd statement:** Metals are composed of giant lattices of positive ions surrounded by valence electrons which are free to move throughout the lattices.",
     "options": {
@@ -1013,7 +1013,7 @@
     "year": "2003",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Compounds of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Multiple-Choice",
     "question_text": "Which of the following substances, upon heating in a test tube, would undergo a chemical change?",
     "options": {
@@ -1093,7 +1093,7 @@
     "year": "2003",
     "question_no": "42",
     "topic": "Metals",
-    "sub_topic": "Properties of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Multiple-Choice",
     "question_text": "Iron pyrite (FeS<sub>2</sub>) looks like gold and its common name is \"fool's gold\". Which of the following methods can be used to distinguish iron pyrite from gold?\n\n(1) comparing their densities\n\n(2) comparing their electrical conductivity\n\n(3) comparing the effect of heat on them",
     "options": {
@@ -1319,7 +1319,7 @@
     "topic": "Metals",
     "sub_topic": "Reacting masses",
     "question_type": "Multiple-Choice",
-    "question_text": "Consider the following equation:\n\n<b>x</b> VO<sub>2</sub><sup>+</sup>(aq) + <b>y</b> H<sup>+</sup>(aq})+ 2 I<sup>-</sup>(aq) $\\longrightarrow$ <b>x</b> VO<sup>2+</sup>(aq) + <b>z</b> H<sub>2</sub>O(l) + I<sub>2</sub>(aq)\n\n(V is the symbol for the element vanadium.)\n\nWhich of the following combinations is correct?",
+    "question_text": "Consider the following equation:\n\n<b>x</b> VO<sub>2</sub><sup>+</sup>(aq) + <b>y</b> H<sup>+</sup>(aq})+ 2 I<sup>-</sup>(aq) → <b>x</b> VO<sup>2+</sup>(aq) + <b>z</b> H<sub>2</sub>O(l) + I<sub>2</sub>(aq)\n\n(V is the symbol for the element vanadium.)\n\nWhich of the following combinations is correct?",
     "options": {
       "A": "<b>x</b>: 1, <b>y</b>: 2, <b>z</b>: 1",
       "B": "<b>x</b>: 1, <b>y</b>: 4, <b>z</b>: 2",
@@ -1447,7 +1447,7 @@
     "topic": "Metals",
     "sub_topic": "Reacting masses",
     "question_type": "Multiple-Choice",
-    "question_text": "D, J, R and Y represent four different compounds. D and J react according to the following equation:\n\nD + 2J $\\longrightarrow$ R + 2Y\n\nd grams of D react with j grams of J to give r grams of R and y grams of Y. What is the value of y?",
+    "question_text": "D, J, R and Y represent four different compounds. D and J react according to the following equation:\n\nD + 2J → R + 2Y\n\nd grams of D react with j grams of J to give r grams of R and y grams of Y. What is the value of y?",
     "options": {
       "A": "d + j - r",
       "B": "d + 2j - r",
@@ -1477,7 +1477,7 @@
     "year": "2007",
     "question_no": "38",
     "topic": "Metals",
-    "sub_topic": "Compounds of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Multiple-Choice",
     "question_text": "Which of the following methods is most suitable for preparing a sample of lead(II) sulphate?",
     "options": {
@@ -1511,7 +1511,7 @@
     "topic": "Metals",
     "sub_topic": "Reacting masses",
     "question_type": "Multiple-Choice",
-    "question_text": "Consider the ionic equation below:\n\n2MnO<sub>4</sub><sup>-</sup> + xSn<sup>2+</sup> + yH<sup>+</sup> $\\longrightarrow$ 2Mn<sup>2+</sup> + xSn<sup>4+</sup> + 8H<sub>2</sub>O\n\nWhat is the value of x?",
+    "question_text": "Consider the ionic equation below:\n\n2MnO<sub>4</sub><sup>-</sup> + xSn<sup>2+</sup> + yH<sup>+</sup> → 2Mn<sup>2+</sup> + xSn<sup>4+</sup> + 8H<sub>2</sub>O\n\nWhat is the value of x?",
     "options": {
       "A": "2",
       "B": "4",
@@ -1719,7 +1719,7 @@
     "topic": "Metals",
     "sub_topic": "Corrosion and Protection",
     "question_type": "Multiple-Choice",
-    "question_text": "Which of the following half equations are involved when iron rusts?\n\n(1) Fe $\\longrightarrow$ Fe<sup>3+</sup> + 3e<sup>-</sup>\n\n(2) Fe $\\longrightarrow$ Fe<sup>2+</sup> + 2e<sup>-</sup>\n\n(3) Fe<sup>2+</sup> $\\longrightarrow$ Fe<sup>3+</sup> + e<sup>-</sup>",
+    "question_text": "Which of the following half equations are involved when iron rusts?\n\n(1) Fe → Fe<sup>3+</sup> + 3e<sup>-</sup>\n\n(2) Fe → Fe<sup>2+</sup> + 2e<sup>-</sup>\n\n(3) Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>-</sup>",
     "options": {
       "A": "(1) and (2) only",
       "B": "(1) and (3) only",
@@ -1797,7 +1797,7 @@
     "year": "2010",
     "question_no": "03",
     "topic": "Metals",
-    "sub_topic": "Compounds of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Multiple-Choice",
     "question_text": "X<sup>2+</sup> ion has an electronic arrangement of 2.8.8. Which of the following statements concerning this carbonate of X is INCORRECT?",
     "options": {
@@ -1893,7 +1893,7 @@
     "year": "2010",
     "question_no": "21",
     "topic": "Metals",
-    "sub_topic": "Compounds of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Multiple-Choice",
     "question_text": "Which of the following substances contain(s) mainly calcium carbonate?\n\n(1) rock salt\n\n(2) limestone\n\n(3) oyster shell",
     "options": {
@@ -2263,7 +2263,7 @@
     "topic": "Metals",
     "sub_topic": "Reacting Masses",
     "question_type": "Multiple-Choice",
-    "question_text": "Refer to the following chemical equation: \n\nFe<sub>2</sub>O<sub>3</sub>(s) + 3CO(g) $\\longrightarrow$ 2Fe(s) + 3CO<sub>2</sub>(g)\n\n N moles of Fe<sub>2</sub>O<sub>3</sub> are allowed to react with 2 N moles of CO under suitable conditions until the reaction stops. How many moles of Fe are formed?",
+    "question_text": "Refer to the following chemical equation: \n\nFe<sub>2</sub>O<sub>3</sub>(s) + 3CO(g) → 2Fe(s) + 3CO<sub>2</sub>(g)\n\n N moles of Fe<sub>2</sub>O<sub>3</sub> are allowed to react with 2 N moles of CO under suitable conditions until the reaction stops. How many moles of Fe are formed?",
     "options": {
       "A": "N",
       "B": "2 N",
@@ -2617,10 +2617,10 @@
     "question_type": "Multiple-Choice",
     "question_text": "2.53g of NaHCO<sub>3</sub>(s) was heated until no further changes and 1.59g of a solid remained. Which of the following equations matches with the experimental result? (Relative atomic masses: H = 1.0, C = 12.0, O = 16.0, Na = 23.0)",
     "options": {
-      "A": "NaHCO<sub>3</sub>(s) $\\longrightarrow$ NaOH(s) + CO<sub>2</sub>(g)",
-      "B": "2NaHCO<sub>3</sub>(s) $\\longrightarrow$ Na<sub>2</sub>O<sub>2</sub>(s) + 2CO<sub>2</sub>(g) + H<sub>2</sub>(g)",
-      "C": "2NaHCO<sub>3</sub>(s) $\\longrightarrow$ Na<sub>2</sub>CO<sub>3</sub>(s) + H<sub>2</sub>O(g) + CO<sub>2</sub>(g)",
-      "D": "2NaHCO<sub>3</sub>(s) $\\longrightarrow$ Na<sub>2</sub>O(s) + H<sub>2</sub>O(g) + 2CO<sub>2</sub>(g)"
+      "A": "NaHCO<sub>3</sub>(s) → NaOH(s) + CO<sub>2</sub>(g)",
+      "B": "2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>O<sub>2</sub>(s) + 2CO<sub>2</sub>(g) + H<sub>2</sub>(g)",
+      "C": "2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>CO<sub>3</sub>(s) + H<sub>2</sub>O(g) + CO<sub>2</sub>(g)",
+      "D": "2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>O(s) + H<sub>2</sub>O(g) + 2CO<sub>2</sub>(g)"
     }
   },
   {
@@ -2827,7 +2827,7 @@
     "year": "1991",
     "question_no": "04a",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>A student used the following set-up to determine the empirical formula of an oxide of iron.</p>\n\n<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/CE91_04a_L_G.png\" alt=\"image\" width=\"100%\" /></p>\n\n<p>Before the experiment, the student was instructed to see whether the iron powder was rusty and to remove any rust from it.</p>\n\n<p>After weighing a sample of pure iron powder, the student then heated it strongly in a crucible, opening and closing the lid from time to time until the reaction was complete. He then reweighed the content after cooling.</p>\n\n<p>The following results were obtained:</p>\n\n<table>\n<tbody>\n<tr>\n<td>Mass of crucible + lid</td>\n<td>25.27g</td>\n</tr>\n<tr>\n<td>Mass of crucible + lid + iron powder before heating</td>\n<td>26.16g</td>\n</tr>\n<tr>\n<td>Mass of crucible + lid + content after cooling</td>\n<td>26.50g</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"i\">\n<li><p>If the iron powder were rusty, describe briefly how the rust could be removed chemically, Write an appropriate equation for the reaction.</p></li>\n<li><p>Give TWO reasons why the crucible lid was opened and closed from time to time during heating.</p></li>\n<li><p>Calculate the empirical formula of the oxide of iron from the above data. (Relative atomic mass: O = 16.0, Fe = 56.0)</p></li>\n</ol>\n<p><span class=\"marks\">(9 marks)</span></p>",
     "options": {}
@@ -2838,7 +2838,7 @@
     "year": "1992",
     "question_no": "01b",
     "topic": "Metals",
-    "sub_topic": "Properties and Uses",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>The table below gives some information about three metals A, B and C:</p>\n\n<table>\n<tbody>\n<tr>\n<td>Metal</td>\n<td>Rate of corrosion in moist air</td>\n<td>Electrical conductivity</td>\n<td>Strength of metal</td>\n<td>Cost per tonne</td>\n</tr>\n<tr>\n<td>A</td>\n<td>Fast</td>\n<td>Very good</td>\n<td>Moderate</td>\n<td>$13400</td>\n</tr>\n<tr>\n<td>B</td>\n<td>Fast</td>\n<td>Good</td>\n<td>Good</td>\n<td>$13800</td>\n</tr>\n<tr>\n<td>C</td>\n<td>Slow</td>\n<td>Very good</td>\n<td>Moderate</td>\n<td>$37000</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"i\">\n<li>Based on the information given above, explain which metal is most suitable for making\n<ol type=\"1\"><li><p>electrical cable.</p></li><li><p>window frames.</p></li></ol></li>\n<li><p>Suggest one method to reduce the rate of corrosion of metal in moist air.</p></li>\n<li><p>Why can metals conduct electricity?</p></li>\n</ol>\n<p><span class=\"marks\">(7 marks)</span></p>",
     "options": {}
@@ -2849,7 +2849,7 @@
     "year": "1992",
     "question_no": "04b",
     "topic": "Metals",
-    "sub_topic": "Reactivity of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>Silvery metal A reacts vigorously with water to form colourless solution B. When B is subjected to the flame test, it gives a persistent yellow flame. When B is added to copper(II) nitrate solution, precipitate C is formed. C changes into black solid D upon strong heating.</p>\n\n<ol type=\"i\">\n<li><p>What is metal A? Write a balanced equation for the reaction between A and water.</p></li>\n<li><p>Describe how the flame test on B can be carried out in the laboratory.</p></li>\n<li><p>Write an ionic equation for the formation of C.</p></li>\n<li><p>Give the name for D.</p></li>\n</ol>\n<p><span class=\"marks\">(6 marks)</span></p>",
     "options": {}
@@ -2860,7 +2860,7 @@
     "year": "1993",
     "question_no": "01a",
     "topic": "Metals",
-    "sub_topic": "Reactivity and Corrosion",
+    "sub_topic": "Corrosion and Protection",
     "question_type": "Structured Question",
     "question_text": "<p>Aluminium and iron can be used in making window frames.</p>\n\n<ol type=\"i\">\n<li><p>Describe an experiment to show that aluminium is more reactive than iron.</p></li>\n<li><p>Although aluminium is more reactive than iron, explain why most window frames are now made of anodized aluminium instead of painted iron.</p></li>\n</ol>\n<p><span class=\"marks\">(5 marks)</span></p>",
     "options": {}
@@ -2871,7 +2871,7 @@
     "year": "1993",
     "question_no": "05a",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metal Ions",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>The following table lists some reactions of iron(III) nitrate solution:</p>\n\n<table>\n<tbody>\n<tr>\n<td>Reaction</td>\n<td>Observation</td>\n<td>Equation</td>\n</tr>\n<tr>\n<td>(1) Zinc powder was added to<br> iron(III) nitrate solution.</td>\n<td>-</td>\n<td>Zn(s) + 2Fe<sub>3+</sub>(aq) → <br>Zn<sup>2+</sup>(aq) + 2Fe<sup>2+</sup>(aq)</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"i\">\n<li>What would be observed in reaction (1)? Explain your answer.</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -2882,7 +2882,7 @@
     "year": "1994",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Reactivity Series",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>The table below lists some information about three metals X, Y and Z.</p>\n\n<table>\n<tbody>\n<tr>\n<td>Metal</td>\n<td>X</td>\n<td>Y</td>\n<td>Z</td>\n</tr>\n<tr>\n<td>Atomic number</td>\n<td>12</td>\n<td>20</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Action of cold water</td>\n<td>No apparent change</td>\n<td>A colourless gas slowly evolves</td>\n<td>No apparent change</td>\n</tr>\n<tr>\n<td>Action of 0.1M hydrochloric acid</td>\n<td>A colourless gas evolves</td>\n<td>—</td>\n<td>No apparent change</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"a\">\n<li><p>To which group in the Periodic Table does Y belong?</p></li>\n<li><ol type=\"i\"><li>Write an equation for the reaction between X and 0.1M hydrochloric acid. (An ionic equation will NOT be accepted for this question.)</li><li><p>Draw electronic structures for the TWO products formed in (i) above, showing electrons in the outermost shell ONLY.</p></li></ol></li>\n<li><p>What would be observed when Y is added to 0.1M hydrochloric acid?</p></li>\n<li><p>Based on the results of the reaction given in the above table, arrange the three metals in descending order of reactivity. Explain your answer.</p></li>\n</ol>\n<p><span class=\"marks\">(8 marks)</span></p>",
     "options": {}
@@ -2893,7 +2893,7 @@
     "year": "1994",
     "question_no": "06a",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>The following experiment set-up was used to determine the empirical formula of an oxide of copper.</p>\n\n<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/CE94_06a_L_G.png\" alt=\"image\" width=\"60%\" /></p>\n\n<p>In the experiment, 8.58 g of an oxide of copper, after complete reaction, produced 7.62 g of copper.</p>\n\n<ol type=\"i\">\n<li><p>Deduce the empirical formula of the oxide of copper.</p></li>\n<li><p>Write an equation for the reaction that occurred in the combustion tube.</p></li>\n<li><p>State TWO potential hazards associated with this experiment, and suggest a safety precaution for each hazard.</p></li>\n<li><p>At the end of the reaction, heating was stopped. However, it was necessary to continue pass the town gas through the combustion tube until the tube had cooled down. Explain why.</p></li>\n</ol>\n<p>(Relative atomic masses: Cu = 63.5, O = 16.0)</p>\n<p><span class=\"marks\">(8 marks)</span></p>",
     "options": {}
@@ -2904,7 +2904,7 @@
     "year": "1995",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Group I Elements",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>Rubidium (Rb) and potassium belong to the same group in the Periodic Table. The relative atomic mass of rubidium is larger than that of potassium.</p>\n\n<ol type=\"a\">\n<li><p>Explain whether rubidium is more reactive than potassium.</p></li>\n<li><p>Write a chemical equation for the reaction between rubidium and water. (State symbols should be given.)</p></li>\n<li><p>Suggest how rubidium can be stored safely in the laboratory.</p></li>\n<li><p>Suggest ONE safety precaution for handling rubidium in the laboratory.</p></li>\n</ol>\n<p><span class=\"marks\">(5 marks)</span></p>",
     "options": {}
@@ -2915,7 +2915,7 @@
     "year": "1995",
     "question_no": "06b",
     "topic": "Metals",
-    "sub_topic": "Properties and Uses",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>The table below gives some information about five metals.</p>\n\n<table>\n<tbody>\n<tr>\n<td>Metal</td>\n<td>Abundance in the earth&#39;s crust (%)</td>\n<td>Price per kg ($)</td>\n<td>Relative resistance of corrosion<br>(1 = least resistant 4 = most resistant)</td>\n<td>Relative strength of metal<br>(1= lowest 3= highest)</td>\n</tr>\n<tr>\n<td>Al</td>\n<td>8.1</td>\n<td>170</td>\n<td>3</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Cu</td>\n<td>0.0055</td>\n<td>140</td>\n<td>3</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Au</td>\n<td>0.0000004</td>\n<td>1100000</td>\n<td>4</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Fe</td>\n<td>5.0</td>\n<td>20</td>\n<td>1</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Zn</td>\n<td>0.007</td>\n<td>160</td>\n<td>2</td>\n<td>2</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"i\">\n<li><p>Although gold has a very low abundance in the earth’s crust, gold was discovered by man a long time ago. Why?</p></li>\n<li><p>Which of the metals in the above table is the most suitable to make pipes for hot water? Explain your answer.</p></li>\n<li><ol type=\"1\"><li>Aluminium does not corrode easily. Why?</li><li>Aluminium is a principal material for making aircraft but its strength is relatively low. Suggest how the strength of aluminium can be improved to make it suitable for making aircraft.</li></ol></li>\n<li><ol type=\"1\"><li>Based on the information given in the table, suggest ONE factor that affect the price of a metal.</li><li>Suggest ONE other factor (not indicated in the table) that can also affect the price of a metal.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(9 marks)</span></p>",
     "options": {}
@@ -2948,7 +2948,7 @@
     "year": "1998",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Group I Elements",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>Lithium is a group I element in the Periodic Table. It occurs naturally in two isotopic forms. The relative abundance of each of these isotopes is shown in the table below:</p>\n\n<table>\n<tbody>\n<tr>\n<td>Isotope</td>\n<td><sup>6</sup>Li</td>\n<td><sup>7</sup>Li</td>\n</tr>\n<tr>\n<td>Relative abundance (%)</td>\n<td>7.4</td>\n<td>92.6</td>\n</tr>\n</tbody>\n</table>\n\n<ol start=\"3\" type=\"a\">\n<li><p>A piece of freshly cut lithium metal is placed in air.</p><ol type=\"i\"><li><p>What would be observed on the surface of the metal after some time? Write the relevant chemical equation.</p></li><li>Draw the electronic diagram of the product in (i), showing electrons in the outermost shells only.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -2970,7 +2970,7 @@
     "year": "1999",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>For each of the following experiments, state ONE observable change and write a chemical equation for the reaction involved.</p>\n\n<ol start=\"2\" type=\"a\">\n<li><p>A small piece of calcium is placed in a Bunsen flame.</p></li>\n<li><p>A mixture of copper(II) oxide and carbon powder is heated in a test tube.</p></li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -2981,7 +2981,7 @@
     "year": "2000",
     "question_no": "03",
     "topic": "Metals",
-    "sub_topic": "Properties and Uses",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>Consider the following materials:</p>\n\n<p>Aluminium, bronze, copper, lead, mild steel and titanium</p>\n\n<p>For each of the tasks listed below, choose the ONE material which is best to accomplish the task. Explain your choice in each case.</p>\n\n<ol type=\"a\">\n<li><p>making electrical wiring</p></li>\n<li><p>making overhead high voltage cables</p></li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -2992,7 +2992,7 @@
     "year": "2000",
     "question_no": "09a",
     "topic": "Metals",
-    "sub_topic": "Reactivity Series",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>X, Y and Z are three different metals. The table below shows the results of two experiments carried out using the metals or their oxides.</p>\n\n<table>\n<tbody>\n<tr>\n<td>Experiment</td>\n<td>X</td>\n<td>Y</td>\n<td>Z</td>\n</tr>\n<tr>\n<td>Adding the metal to water</td>\n<td>Effervescence</td>\n<td>No observable change</td>\n<td>No observable change</td>\n</tr>\n<tr>\n<td>Heating the metal oxide</td>\n<td>No observable change</td>\n<td>Metal produced</td>\n<td>No observable change</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"i\">\n<li>Based on the above information, arrange the three metals in order of increasing reactivity. Explain your answer.</li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3013,8 +3013,8 @@
     "exam": "CE",
     "year": "2001",
     "question_no": "07a",
-    "topic": "Metals",
-    "sub_topic": "Properties and Uses",
+    "topic": "Chemistry Basics",
+    "sub_topic": "Structure and Properties",
     "question_type": "Structured Question",
     "question_text": "<p>The photograph below shows a diamond ring:</p>\n\n<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/CE01_07a_L_G.png\" alt=\"image\" width=\"50%\" /></p>\n\n<ol type=\"i\">\n<li><p>Explain why gold and diamond each has a high melting point.</p></li>\n<li><p>18-carat gold is an alloy of gold. Suggest ONE reason why 18-carat gold instead of pure gold is used in making the ring.<br>(You are NOT required to consider the price of the materials.)</p></li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3024,7 +3024,7 @@
     "exam": "CE",
     "year": "2001",
     "question_no": "08a",
-    "topic": "Metals",
+    "topic": "Chemistry Basics",
     "sub_topic": "Periodic Table",
     "question_type": "Structured Question",
     "question_text": "<ol start=\"2\" type=\"i\">\n<li>A part of the Periodic Table is shown below:\n<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/CE01_08a_L_G.png\" alt=\"image\" width=\"70%\" /></p></li>\n</ol>\n<p>For each of the following pairs of elements, suggest ONE reaction in which both elements behave similarly. In each case, write a chemical equation for the reaction involving either one of the elements.</p>\n<ol type=\"1\">\n<li>magnesium and calcium</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
@@ -3036,7 +3036,7 @@
     "year": "2002",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Fertilizers",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Both ammonium dihydrogenphosphate and ammonium sulphate are nitrogenous fertilizers.</p>\n\n<ol start=\"2\" type=\"a\">\n<li>List all the elements in ammonium dihydrogenphosphate.</li>\n</ol>\n<p><span class=\"marks\">(1 mark)</span></p>\n\n<ol start=\"3\" type=\"a\">\n<li><ol type=\"i\"><li>Calculate the percentage by mass of nitrogen in ammonium sulphate.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3047,7 +3047,7 @@
     "year": "2002",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>For each of the following experiments, state an expected observation and write a chemical equation for the reaction involved.</p>\n\n<ol type=\"a\">\n<li>A magnesium ribbon is placed in a Bunsen flame.</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3058,7 +3058,7 @@
     "year": "2002",
     "question_no": "06a",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>Magnesium can be extracted from sea water which contains magnesium ions. The extraction of magnesium from sea water involves three stages.</p>\n\n<p>Stage 1: Add slaked lime to sea water to precipitate magnesium ions as magnesium hydroxide.</p>\n\n<p>Stage 2: Heat the magnesium hydroxide obtained in a stream of hydrogen chloride gas to give magnesium chloride.</p>\n\n<p>Stage 3: Extract magnesium by electrolysis of the molten magnesium chloride.</p>\n\n<ol type=\"i\">\n<li><p>What substance is mainly present in slaked lime?</p></li>\n<li><p>Write a chemical equation, with state symbols, for the reaction in Stage 2.</p></li>\n<li><p>Explain why molten magnesium chloride can conduct electricity.</p></li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3069,7 +3069,7 @@
     "year": "2002",
     "question_no": "07a",
     "topic": "Metals",
-    "sub_topic": "Qualitative Analysis",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Calcite is a mineral which contains mainly calcium carbonate. An experiment, consisting of the following five stages, was conducted to determine the percentage by mass of calcium carbonate in a sample of calcite.</p>\n\n<p>Stage 1: Weigh the sample. Add dilute nitric acid to it until the acid is in excess.</p>\n\n<p>Stage 2: Filter the mixture obtained in Stage 1 to remove any undissolved solid.</p>\n\n<p>Stage 3: Add excess sodium sulphate solution to the filtrate to precipitate out calcium sulphate.</p>\n\n<p>Stage 4: Collect the calcium sulphate precipitate and wash it with distilled water.</p>\n\n<p>Stage 5: Allow the calcium sulphate to dry and weigh it.</p>\n\n<ol type=\"i\">\n<li><p>Write a chemical equation for the reaction of calcium carbonate with dilute nitric acid. Suggest how one can know that excess acid has been added in Stage 1.</p></li>\n<li><p>Draw a labelled diagram of the set-up used in the filtration process in Stage 2.</p></li>\n<li><p>Write the ionic equation for the reaction in Stage 3.</p></li>\n<li><p>Explain why it is necessary to wash the precipitate with distilled water in Stage 4.</p></li>\n<li><p>The results obtained in the experiment are listed below:</p><p>Mass of the calcite sample = 7.98g</p><p>Mass of the calcium sulphate obtained = 10.52g</p><ol type=\"1\"><li><p>Calculate the percentage by mass of calcium carbonate in the sample of calcite.</p></li><li><p>State ONE assumption in the calculation.</p></li></ol></li>\n</ol>\n<p>(Relative atomic masses: C = 12.0, O = 16.0, S = 32.0, Ca = 40.0)</p>\n<p><span class=\"marks\">(10 marks)</span></p>",
     "options": {}
@@ -3080,7 +3080,7 @@
     "year": "2002",
     "question_no": "08b",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>Both carbon and silicon are Group IV elements in the Periodic Table.</p>\n\n<ol start=\"4\" type=\"i\">\n<li>Silicon can be obtained by heating silicon dioxide with carbon strongly.</li>\n</ol>\n<ol type=\"1\">\n<li><p>Write a chemical equation for the reaction involved.</p></li>\n<li><p>Suggest ONE use of silicon.</p></li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3091,7 +3091,7 @@
     "year": "2003",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Reactivity Series",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>X, Y and Z are three different metals. The table below lists the results of three experiments carried out using the metals or their oxides.</p>\n\n<table>\n<tbody>\n<tr>\n<td>Experiment</td>\n<td>X</td>\n<td>Y</td>\n<td>Z</td>\n</tr>\n<tr>\n<td>Adding metal to cold water</td>\n<td>Formation of a colourless gas</td>\n<td>No observable change</td>\n<td>No observable change</td>\n</tr>\n<tr>\n<td>Adding metal to copper(II) sulphate solution</td>\n<td>Formation of a colourless gas and a reddish brown solid</td>\n<td>Formation of reddish brown solid</td>\n<td>No observable change</td>\n</tr>\n<tr>\n<td>Heating metal oxide with carbon powder</td>\n<td>No observable change</td>\n<td>Formation of a solid with metallic lustre</td>\n<td>Formation of a solid with metallic lustre</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"a\">\n<li><p>What is the colourless gas formed when X is added to cold water? Suggest a test for the gas.</p></li>\n<li><p>Name the type of reaction that occurs when the oxide of Y is heated with carbon powder.</p></li>\n<li><p>Arrange the three metals in order of increasing reactivity. Explain your answer.</p></li>\n<li><p>Why is a colourless gas formed when X is added to copper(II) sulphate solution?</p></li>\n</ol>\n<p><span class=\"marks\">(7 marks)</span></p>",
     "options": {}
@@ -3102,7 +3102,7 @@
     "year": "2004",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>Calcium reacts with cold water to give a colourless gas.</p>\n\n<ol type=\"a\">\n<li><p>Write a chemical equation for the reaction.</p></li>\n<li><p>In a practical lesson, a student added a few pieces of calcium granules into a beaker of cold water.</p><ol type=\"i\"><li><p>Draw a labelled diagram to show how the student could collect the gas produced.</p></li><li>The student recorded the following observation in his laboratory report:<p>'Evolution of the colourless gas was at first slow but became faster after some time.'' Suggest an explanation for the student's observation.</p></li></ol></li>\n<li>Potassium also reacts with cold water. State TWO differences in observation when potassium and calcium are added separately to cold water.</li>\n</ol>\n<p><span class=\"marks\">(7 marks)</span></p>",
     "options": {}
@@ -3124,7 +3124,7 @@
     "year": "2005",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metal Oxides",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<ol type=\"a\">\n<li>Upon strong heating, silver oxide (Ag₂O) undergoes decomposition as represented by the following word equation:<p>silver oxide → silver + oxygen</p><ol type=\"i\"><li><p>Transcribe the word equation into a chemical equation.</p></li><li><p>Explain why the decomposition is a redox reaction.</p></li><li><p>Calculate the mass of silver that would be obtained when 3.50g of silver oxide undergoes complete decomposition.</p></li></ol></li>\n<li><p>Copper(II) oxide can be reduced to copper using the set-up shown below:</p><p><img role=\"img\" aria-label=\"image\" src=\"assets/images/CE05_02_L_G.png\" alt=\"image\" width=\"70%\" /></p><ol type=\"i\"><li><p>State an expected observation change in this experiment.</p></li><li><p>Suggest ONE way to show that a metal is formed in this experiment.</p></li><li><p>Write a chemical equation for the reaction of copper(II) oxide with hydrogen.</p></li><li><p>Suggest why it is necessary to burn the residual hydrogen in the set-up.</p></li></ol></li>\n<li>Is it possible to deduce from the results of the experiments in (a) and (b) that copper occupies a higher position in the metal reactivity series than silver does? Explain your answer.</li>\n</ol>\n<p><span class=\"marks\">(10 marks)</span></p>",
     "options": {}
@@ -3135,7 +3135,7 @@
     "year": "2005",
     "question_no": "08",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Lead (Pb) is an element in Group IV of the Periodic Table.</p>\n\n<ol type=\"a\">\n<li>An oxide of lead, X, contains 90.6% of lead by mass. Calculate the empirical formula of X.</li>\n<li><p>X is known to be a mixed oxide composed of PbO and PbO<sub>2</sub>. Based on your answer in (a), deduce the mole ratio of PbO to PbO<sub>2</sub> in X.</p></li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -3146,7 +3146,7 @@
     "year": "2007",
     "question_no": "06",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>Read the paragraph below and answer the questions that follow.</p>\n\n<p>Magnesium is a useful metal. Scientists adopt different methods to extract magnesium from magnesium oxide. In 1828, a scientist obtained magnesium in two steps. In the first step, magnesium oxide recats with chlorine and carbon to form magnesium chloride. In the second step, the magnesium chloride formed reacts with potassium to give magnesium. In 1951, some scientists adopted another chemical process to obtain magnesium from magnesium chloride. Potassium is not used in this process, and there is even no need to use any other chemicals.</p>\n\n<ol type=\"a\">\n<li>Write a chemical equation for the reaction that occurred in the first step of the method used by the scientist in 1828.</li>\n<li>Name the type of reaction between potassium and magnesium chloride. Why can potassium react with magnesium chloride to give magnesium?</li>\n<li><ol type=\"i\"><li>What would be the chemical process that can obtain magnesium from magnesium chloride, without using potassium or other chemicals, in 1951?</li><li>What property does magnesium chloride possess so as to make the chemical process possible?</li></ol></li>\n<li>Suggest one use of magnesium in daily life.</li>\n</ol>\n<p><span class=\"marks\">(6 marks)</span></p>",
     "options": {}
@@ -3168,7 +3168,7 @@
     "year": "2009",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<ol type=\"a\">\n<li><p>Magnesium can burn in air under strong heating.</p><ol type=\"i\"><li><p>State the expected observation when magnesium burns in air.</p></li><li>Magnesium nitride is also formed when magnesium burns in air.<ol type=\"1\"><li><p>State the chemical formula of magnesium nitride.</p></li><li><p>Draw the electronic diagram of magnesium nitride, showing electrons in the outermost shells only.</p></li></ol></li></ol></li>\n<li><p>Carbon can be used to extract metals from certain metal oxides.</p><ol type=\"i\"><li><p>Suggest how copper can be extracted from copper(II) oxide using carbon. State the expected observation.</p></li><li>Explain whether carbon can also be used to extract magnesium from magnesium oxide.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(6 marks)</span></p>",
     "options": {}
@@ -3200,7 +3200,7 @@
     "exam": "CE",
     "year": "2010",
     "question_no": "01",
-    "topic": "Metals",
+    "topic": "Chemistry Basics",
     "sub_topic": "Periodic Table",
     "question_type": "Structured Question",
     "question_text": "<p>Both bromine (Br) and chlorine (Cl) are Group VII elements in the Periodic Table.</p>\n\n<ol type=\"a\">\n<li>What is the name commonly given to this group of elements?</li>\n<li>The electronic arrangement of bromine is 2, 8, p, q. p is _; q is_.</li>\n<li>Explain, in terms of bonding and structure, why the boiling point of bromine is higher than that of chlorine.</li>\n<li><p>Rubidium (Rb) is a Group I element in the Periodic Table. It reacts with bromine to form an ionic compound,</p><ol type=\"i\"><li><p>Write a chemical equation for the reaction involved.</p></li><li>Write the electronic arrangement of a rubidium ion.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(6 marks)</span></p>",
@@ -3212,7 +3212,7 @@
     "year": "2010",
     "question_no": "04",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metal Oxides",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>Mg<sub>2</sub>O is an oxide of metal M. Upon heating, Mg<sub>2</sub>O decomposes to give M and oxygen only.</p>\n\n<ol type=\"a\">\n<li>Suggest a method for testing oxygen, and state the expected observation.</li>\n<li>In an experiment, 3.48g of Mg<sub>2</sub>O completely decomposes to give 3.24g of M. Calculate the relative atomic mass of M.</li>\n<li>Explain whether M can react with dilute hydrochloric acid.</li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -3223,7 +3223,7 @@
     "year": "2011",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>Under same experimental conditions, the same mass of ‘expired’ and ‘fresh’ calcium granules were separately put into water as shown in the diagrams below. The ‘expired’ calcium granules have been exposed in air for a long time, while the ‘fresh’ calcium granules are newly brought.</p>\n\n<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/CE11_02_L_G.png\" alt=\"image\" /></p>\n\n<ol type=\"a\">\n<li>Name the gas collected, and write a chemical equation for the reaction involved.</li>\n<li>Suggest why less gas was collected in the set-up of Diagram I than in that of Diagram 2.</li>\n<li>Would the pH of the content in the beaker increase, decrease or remain unchanged after the calcium granules were put into the water in Diagram 2? Explain your answer.</li>\n<li>Suggest TWO potential hazards in performing the above experiment.</li>\n</ol>\n<p><span class=\"marks\">(7 marks)</span></p>",
     "options": {}
@@ -3234,7 +3234,7 @@
     "year": "2002",
     "question_no": "II_01",
     "topic": "Metals",
-    "sub_topic": "Water of Crystallization",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Devise an experiment, using chemicals and apparatus commonly available in a school laboratory, to determine the number of water of crystallization per formula unit of CaSO<sub>4</sub> in the sample of blackboard chalk.</p>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -3245,7 +3245,7 @@
     "year": "2004",
     "question_no": "I_08d",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<ol type=\"i\">\n<li>Explain why carbon dioxide extinguishers must not be used to put out a piece of burning sodium.</li>\n<li>Suggest a proper way to put out a piece of burning sodium in the laboratory.</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3256,7 +3256,7 @@
     "year": "2004",
     "question_no": "II_01",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>A gaseous compound A has the following composition by mass:</p>\n\n<p>N 21.6%, O 49.2% and F 29.2%</p>\n\n<ol type=\"a\">\n<li>Deduce the empirical formula of A.</li>\n<li>If the molecular mass of A is in the range of 60 to 70 and hence deduce its molecular formula.</li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -3267,7 +3267,7 @@
     "year": "2011",
     "question_no": "I_07",
     "topic": "Metals",
-    "sub_topic": "Water of Crystallization",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<ol type=\"a\">\n<li><p>Copper(II) sulphate(VI) crystallizes from its aqueous solution as CuSO<sub>4</sub>·5H<sub>2</sub>O(s),</p><ol type=\"i\"><li><p>The water of crystallization of the salt can be liberated upon heating. Suggest a chemical test to show that water is being liberated.</p></li><li>Outline an experimental method to establish that the salt is pentahydrate.</li><li>When CuSO<sub>4</sub>·5H<sub>2</sub>O(s) is heated slowly such that the temperature rises steadily, it will lose four water molecules at about 110 °C, and then the last water molecule at about 250 °C.<p>Using the axes below, sketch the change of mass when a sample of CuSO<sub>4</sub>·5H<sub>2</sub>O(s) is heated slowly.</p><p><img role=\"img\" aria-label=\"image\" src=\"assets/images/AL11I_07_L_G.png\" alt=\"image\" width=\"70%\" /></p></li></ol></li>\n</ol>\n<p><span class=\"marks\">(6 marks)</span></p>",
     "options": {}
@@ -3278,7 +3278,7 @@
     "year": "2012",
     "question_no": "I_01",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>The potassium salt of the iron(III) ethanedioate (ethanedioate: C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) complex has the following composition by mass:</p>\n\n<p>K, 26.8%; Fe, 12.8%; C, 16.5%; O, 43.9%</p>\n\n<p>Calculate the empirical formula of this potassium salt.</p>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3289,7 +3289,7 @@
     "year": "2012",
     "question_no": "II_02",
     "topic": "Metals",
-    "sub_topic": "Gravimetric Analysis",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Metal M forms a water-soluble bromide MBr<sub>2</sub>. The following gravimetric analysis experiment was conducted to determine the formula mass of MBr<sub>2</sub>.</p>\n\n<p>A solution of MBr<sub>2</sub> was prepared by dissolving 0.400g MBr<sub>2</sub>(s) completely in deionized water. The solution was acidified with HNO<sub>3</sub>(aq) and then treated with excess AgNO<sub>3</sub>(aq). The AgBr(s) formed was separated from the mixture by filtration, washed and dried. Its mass was found to be 0.816g.</p>\n\n<ol type=\"a\">\n<li>Given that the cation of M in MBr<sub>2</sub> does not react with Ag<sup>+</sup> ions, calculate the formula mass of MBr<sub>2</sub>.</li>\n<li>Calculate the relative atomic mass of M, and deduce what M is.</li>\n</ol>\n<p><span class=\"marks\">(5 marks)</span></p>",
     "options": {}
@@ -3300,7 +3300,7 @@
     "year": "2013",
     "question_no": "II_05",
     "topic": "Metals",
-    "sub_topic": "Group II Elements",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<ol start=\"2\" type=\"a\">\n<li>Account for the difference in reactivity of Ca(s) and Ra(s) with water.</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3311,7 +3311,7 @@
     "year": "2011",
     "question_no": "SP_03",
     "topic": "Metals",
-    "sub_topic": "Reactivity Series",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>X, Y and Z are three different metals. The table below lists the results of three experiments carried out using the metals or their oxides.</p>\n\n<table>\n<tbody>\n<tr>\n<td>Experiment</td>\n<td>X</td>\n<td>Y</td>\n<td>Z</td>\n</tr>\n<tr>\n<td>Adding metal to cold water</td>\n<td>formation of a colorless gas</td>\n<td>no observable change</td>\n<td>no observable change</td>\n</tr>\n<tr>\n<td>Adding metal to copper(II) sulphate solution</td>\n<td>formation of a colorless gas and a reddish brown solid</td>\n<td>formation of a reddish brown solid</td>\n<td>no observable change</td>\n</tr>\n<tr>\n<td>Heating metal oxide with carbon powder</td>\n<td>no observable change</td>\n<td>formation of a solid with metallic lustre</td>\n<td>formation of a solid with metallic lustre</td>\n</tr>\n</tbody>\n</table>\n\n<ol type=\"a\">\n<li><p>What is the colourless gas formed when X is added to cold water? Suggest a test for the gas.</p></li>\n<li><p>Name the type of reaction that occurs when the oxide of Y is heated with carbon powder.</p></li>\n<li><p>Arrange the three metals in order of increasing reactivity. Explain your answer.</p></li>\n<li><p>Why is a colorless gas formed when X is added to copper(II) sulphate solution?</p></li>\n</ol>\n<p><span class=\"marks\">(7 marks)</span></p>",
     "options": {}
@@ -3322,7 +3322,7 @@
     "year": "2011",
     "question_no": "SP_08",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>For each of the following experiments, state an expected observation and write a chemical equation for the reaction involved.</p>\n\n<ol type=\"a\">\n<li>adding dilute hydrochloric acid to zinc granules</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3333,7 +3333,7 @@
     "year": "2012",
     "question_no": "PP_05",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>The fuel used in the torch for the Beijing 2008 Olympic Games was an alkane X with the following composition by mass:</p>\n\n<p>C: 81.8%; H: 18.2%</p>\n\n<ol type=\"a\">\n<li>Deduce what X could be.</li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3344,7 +3344,7 @@
     "year": "2012",
     "question_no": "05",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<p>In order to prepare 50 dm<sup>3</sup> of 0.1 M CuSO<sub>4</sub>(aq), an inexperienced electroplating worker added the required exact amount of CuSO<sub>4</sub>⋅5H<sub>2</sub>O(s) to water in a plastic container. He then stirred the mixture with an iron rod until the CuSO<sub>4</sub>⋅5H<sub>2</sub>O(s) dissolved completely. Finally, he sent a sample of the solution to the Quality Control Laboratory for analysis, but found that the concentration of CuSO<sub>4</sub>(aq) was lower than 0.1 M.</p>\n\n<ol type=\"a\">\n<li>With the aid of a chemical equation, explain why the concentration of the CuSO<sub>4</sub>(aq) prepared was lower than 0.1 M.</li>\n</ol>\n<p><span class=\"marks\">(2 marks)</span></p>",
     "options": {}
@@ -3366,7 +3366,7 @@
     "year": "2013",
     "question_no": "03",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Compound W contains carbon, hydrogen and oxygen only. The relative molecular mass of W is 88.0. Complete combustion of 1.32 g of W gives 2.64 g of carbon dioxide and 1.08 g of water.</p>\n\n<ol type=\"a\">\n<li>Deduce the molecular formula of W.<p>(relative atomic masses: H = 1.0, C = 12.0, O = 16.0)</p></li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3377,7 +3377,7 @@
     "year": "2013",
     "question_no": "07",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>Thermite reactions broadly refer to exothermic oxidation-reduction reactions between a metal powder and a metal oxide. One example is the reaction of finely divided iron(III) oxide with aluminium powder. This reaction results in a very high temperature, and is commonly used in the welding of rail tracks for trains. At this very high temperature, the molten iron formed joins the rail tracks together.</p>\n\n<ol type=\"a\">\n<li><ol type=\"i\"><li>Complete and balance the chemical equation for the following thermite reaction.<p>_Fe<sub>2</sub>O<sub>3</sub>(s) + _Al(s) → </p></li><li>Sketch a labelled enthalpy level diagram for this reaction.</li></ol></li>\n<li>Copper powder CANNOT be used to replace aluminium powder in carrying out the thermite reaction with iron(III) oxide. Explain why.</li>\n<li><p>The extraction of iron from its ores also involves the reduction of iron oxides.</p><ol type=\"i\"><li><p>Suggest why aluminium is NOT used as the reducing agent in iron extraction.</p></li><li>Suggest ONE reducing agent commonly used in iron extraction.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(5 marks)</span></p>",
     "options": {}
@@ -3388,7 +3388,7 @@
     "year": "2014",
     "question_no": "04",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>With reference to the methods of obtaining copper, magnesium and silver from their oxides, deduce the order of reactivity of these three metals.</p>\n<p><span class=\"marks\">(5 marks)</span></p>",
     "options": {}
@@ -3399,7 +3399,7 @@
     "year": "2015",
     "question_no": "03",
     "topic": "Metals",
-    "sub_topic": "Corrosion and Protection",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Aluminium and iron are commonly used construction materials.</p>\n\n<ol type=\"a\">\n<li>Suggest why iron was used earlier than aluminium in history.</li>\n<li><p>A compound contains iron and oxygen only. In an experiment for determining the empirical formula of this compound, 2.31 g of the compound was heated with carbon monoxide. Upon complete reaction, carbon dioxide and 1.67 g of iron were formed.</p><ol type=\"i\"><li><p>Calculate the empirical formula of this compound.</p></li><li><p>Write the chemical equation for the reaction involved in the experiment.</p></li><li>As carbon monoxide is poisonous, suggest one necessary safety precaution in carrying out the experiment.</li></ol></li>\n<li>Explain why a galvanized iron object does not easily rust even if the zinc layer is broken.</li>\n<li>Explain why anodization can prevent aluminum object from corrosion.</li>\n</ol>\n<p><span class=\"marks\">(9 marks)</span></p>",
     "options": {}
@@ -3410,7 +3410,7 @@
     "year": "2016",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Empirical Formula",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<p>Refer to the following information of phosphorus (P) and chlorine (Cl).</p>\n\n<table>\n<tbody>\n<tr>\n<td></td>\n<td>P</td>\n<td>Cl</td>\n</tr>\n<tr>\n<td>Atomic number</td>\n<td>15</td>\n<td>17</td>\n</tr>\n<tr>\n<td>Relative atomic mass</td>\n<td>31.0</td>\n<td>35.5</td>\n</tr>\n</tbody>\n</table>\n\n<ol start=\"3\" type=\"a\">\n<li><p>A compound of phosphorus and chlorine has a relative molecular mass smaller than 250. It contains 22.6% of phosphorus by mass.</p><ol type=\"i\"><li><p>Deduce the molecular formula of the compound.</p></li><li>Draw the electron diagram for the compound, showing electrons in the outermost shells only.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3421,7 +3421,7 @@
     "year": "2017",
     "question_no": "02",
     "topic": "Metals",
-    "sub_topic": "Properties and Uses",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<p>Water pipes used to carry drinking water are commonly made of copper instead of iron. Although lead-containing solder can be used to join these water pipes, such use is prohibited.</p>\n\n<ol type=\"a\">\n<li>Suggest one chemical property of copper that makes it more suitable than iron for making water pipes. Explain your answer.</li>\n<li><ol type=\"i\"><li>Suggest one reason of adding lead to soldering materials.</li><li>Explain why lead-containing solder is prohibited in joining these water pipes.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -3432,7 +3432,7 @@
     "year": "2018",
     "question_no": "01",
     "topic": "Metals",
-    "sub_topic": "Reactions of Metals",
+    "sub_topic": "Reactivity",
     "question_type": "Structured Question",
     "question_text": "<ol start=\"2\" type=\"a\">\n<li><p>In an experiment, 1.25 g of lithium nitride is formed when a piece of lithium is burnt in air.</p><ol type=\"i\"><li><p>Write a chemical equation for the reaction involved.</p></li><li>Calculate the mass of lithium that reacted with nitrogen.<p>(Relative atomic masses: Li = 6.9, N = 14.0)</p></li></ol></li>\n<li>Name another compound which will also be formed when lithium is burnt in air.</li>\n</ol>\n<p><span class=\"marks\">(4 marks)</span></p>",
     "options": {}
@@ -3453,8 +3453,8 @@
     "exam": "DSE",
     "year": "2019",
     "question_no": "02",
-    "topic": "Metals",
-    "sub_topic": "Structure and Bonding",
+    "topic": "Chemistry Basics",
+    "sub_topic": "Structure and Properties",
     "question_type": "Structured Question",
     "question_text": "<p>Sodium chloride crystal has a giant ionic structure.</p>\n\n<ol type=\"a\">\n<li>The diagram below shows a part of the structure of sodium chloride crystal with some ions missing.<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/DSE19_02_L_G.png\" alt=\"image\" width=\"30%\"/></p>Complete the diagram by using • as Na<sup>+</sup> ion ○ as Cl<sup>-</sup> ion</li>\n<li><p>From an experiment, it was found that there are 4 Na<sup>+</sup> and 4 Cl<sup>-</sup> ions in a cube of sodium chloride crystal of volume 1.80 x 10<sup>-22</sup> cm<sup>3</sup>.</p><ol type=\"i\"><li><p>Express the total mass of 4 Na<sup>+</sup> ions and 4 Cl<sup>-</sup> ions in terms of the Avogadro's constant L. (Relative atomic masses: Na = 23.0, Cl = 35.5)</p></li><li>Hence, calculate the Avogadro's constant L, given that 1.00 cm<sup>3</sup> of sodium chloride crystal weighs 2.17 g.</li></ol></li>\n</ol>\n<p><span class=\"marks\">(5 marks)</span></p>",
     "options": {}
@@ -3476,7 +3476,7 @@
     "year": "2021",
     "question_no": "03",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Reacting Masses",
     "question_type": "Structured Question",
     "question_text": "<ol start=\"3\" type=\"a\">\n<li><ol start=\"2\" type=\"i\"><li>Under certain conditions, 1.0 g of SiO₂ is allowed to react with 1.0 g of Mg. The equation for the reaction is shown below:<p>SiO<sub>2</sub> + 2Mg → 2MgO + Si</p><p>Calculate the theoretical mass of Si that can be formed. (Relative atomic masses: O = 16.0, Mg = 24.3, Si = 28.1)</p></li></ol></li>\n</ol>",
     "options": {}
@@ -3487,7 +3487,7 @@
     "year": "2021",
     "question_no": "06",
     "topic": "Metals",
-    "sub_topic": "Extraction of Metals",
+    "sub_topic": "Occurrence and Extraction",
     "question_type": "Structured Question",
     "question_text": "<ol start=\"4\" type=\"a\">\n<li><p>Lead can also be obtained from lead(II) oxide using carbon.</p><ol type=\"i\"><li><p>Write a chemical equation for the reaction.</p></li><li>The diagram below shows an incomplete set-up for performing the reaction:<p><img role=\"img\" aria-label=\"image\" src=\"assets/images/DSE21_06_L_G.png\" alt=\"image\" width=\"70%\"/></p><ol type=\"1\"><li><p>Add suitable drawing (with label) to the diagram for completing the set-up.</p></li><li><p>Name apparatus W.</p></li></ol></li></ol></li>\n</ol>\n<p><span class=\"marks\">(3 marks)</span></p>",
     "options": {}
@@ -3508,8 +3508,8 @@
     "exam": "DSE",
     "year": "2022",
     "question_no": "01",
-    "topic": "Metals",
-    "sub_topic": "Chemical Kinetics",
+    "topic": "Rate of Reaction",
+    "sub_topic": "Rate of Reaction",
     "question_type": "Structured Question",
     "question_text": "<ol start=\"3\" type=\"a\">\n<li>The chemical kinetics of the following reaction at a certain temperature was studied:<p>S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) + 2 H<sup>+</sup>(aq) → SO<sub>2</sub>(g) + S(s) + H<sub>2</sub>O(l) </p><p>Several trials of an experiment were performed under the same experimental conditions, except varying the initial concentration of S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) (represented by [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)<sub>0</sub>], to measure the initial rate of formation of S(s) (represented by r<sub>0</sub>). The following graph shows the experimental results obtained from these trials:</p><p><img role=\"img\" aria-label=\"image\" src=\"assets/images/DSE22_01_L_G.png\" alt=\"image\"/></p><ol type=\"i\"><li>What is meant by the term 'initial rate'?</li><li>The rate equation for the reaction is shown below :<p>Rate = k [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)]<sup>a</sup> [H<sup>+</sup>(aq)]<sup>b</sup></p><p>where k is the rate constant, a is the order of reaction with respect to S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) and b is the order of reaction with respect to H<sup>+</sup>(aq).</p><p>Given that the concentration of H<sup>+</sup>(aq) used was much higher than that of S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) in each trial, explain why the above rate equation can be modified as shown below:</p><p>Rate = k' [S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)]<sup>a</sup> where k' is regarded as a constant.</p></li><li>By using the dotted lines in the graph above, deduce the order of reaction with respect to S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq)</li><li>The experiment was repeated at 25°C and 35°C separately, while other experimental conditions were the same. The rate constant of the reaction at 25°C is k<sub>1</sub> and the rate constant of the reaction at 35°C is k<sub>2</sub>. The ratio of k<sub>2</sub> to k<sub>1</sub> is 1.9 : 1.0. Calculate the activation energy of the reaction, in kJ mol.<p>(Gas constant R = 8.31 J K<sup>-1</sup> mol<sup>-1</sup>; <br>Arrhenius equation: log k = constant - E<sub>a</sub> / 2.3RT)</p></li></ol></li>\n</ol>\n<p><span class=\"marks\">(8 marks)</span></p>",
     "options": {}
